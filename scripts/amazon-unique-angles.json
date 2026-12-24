@@ -11,7 +11,9 @@
     "amazon-japan-lightning-deal-2026-jul": "라이트닝딜/쿠폰의 할인폭·재고·리뷰 리스크 균형. 프라임데이 전체 런북과 분리.",
     "amazon-japan-atoz-claim-defense-2026-jul": "A-to-Z 클레임 사유별 CS·증빙 템플릿. 반품 운영 2026 글의 리뷰 리스크 프레임 반복 금지.",
     "amazon-japan-search-ranking-2026-jul": "Amazon 검색 랭킹을 위한 타이틀/백엔드키워드/CVR 동기화. 라쿠텐 SEO 규칙 전용 표 금지.",
-    "amazon-japan-sponsored-ads-roi-2026-jul": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지."
+    "amazon-japan-sponsored-ads-roi-2026-jul": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지.",
+    "amazon-japan-buy-box-defense-2026-dec": "Buy Box 점유율 방어를 위한 가격·재고·배송 SLA 삼각 운영. 프라임 세일 런북·FBA 입고 가이드 반복 금지.",
+    "amazon-japan-sponsored-ads-roi-2026-dec": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지."
   },
   "ASSIGNED_CASE_LABELS": {
     "amazon-japan-buy-box-defense-2026-jun": [
@@ -48,6 +50,12 @@
       "건강기능식품 브랜드"
     ],
     "amazon-japan-sponsored-ads-roi-2026-jul": [
+      "스킨케어 브랜드"
+    ],
+    "amazon-japan-buy-box-defense-2026-dec": [
+      "생활용품 브랜드"
+    ],
+    "amazon-japan-sponsored-ads-roi-2026-dec": [
       "스킨케어 브랜드"
     ]
   }
