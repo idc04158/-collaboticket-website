@@ -895,21 +895,24 @@
   color: var(--muted-foreground);
 }
 
-.insight-body ul:not(.contains-task-list) {
+/* Plain markdown bullets only. Article visual components (.article-visual: SummaryCard, Checklist,
+   ProsCons, InfoCardGrid, CaseStudies, BeforeAfter, PriorityMatrix …) render their own markers,
+   so never inject the default check/padding inside them — it stacked a ✓ on top of the component marker. */
+.insight-body ul:not(.contains-task-list):not(.article-visual *) {
   display: grid;
   gap: 0.625rem;
   padding-left: 0;
   list-style: none;
 }
 
-.insight-body ul:not(.contains-task-list) > li {
+.insight-body ul:not(.contains-task-list):not(.article-visual *) > li {
   position: relative;
   padding-left: 1.75rem;
   color: var(--muted-foreground);
 }
 
 /* Default green check — only for plain bullets without their own marker */
-.insight-body ul:not(.contains-task-list) > li:not(.insight-native-bullet):not(.task-list-item):not(:has(> input[type="checkbox"]))::before {
+.insight-body ul:not(.contains-task-list):not(.article-visual *) > li:not(.insight-native-bullet):not(.task-list-item):not(:has(> input[type="checkbox"]))::before {
   content: "✓";
   position: absolute;
   left: 0;
