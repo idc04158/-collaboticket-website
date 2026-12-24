@@ -9,14 +9,26 @@ import {
 } from "./_shell"
 import { cn } from "@/lib/utils"
 
+type ChainItem = string | Record<string, unknown>
+
 type Props = {
   title?: string
-  cause: string
+  cause?: string
   effect?: string
   impact?: string
   result?: string
   solution?: string
-  chain?: string[]
+  chain?: ChainItem[]
+}
+
+function asText(value: unknown) {
+  if (typeof value === "string") return value
+  if (value && typeof value === "object") {
+    return Object.values(value as Record<string, unknown>)
+      .filter((entry) => typeof entry === "string" && entry.trim())
+      .join(" → ")
+  }
+  return ""
 }
 
 export function CauseEffect({
@@ -30,7 +42,7 @@ export function CauseEffect({
 }: Props) {
   const items =
     chain && chain.length > 0
-      ? chain
+      ? chain.map(asText).filter(Boolean)
       : [cause, impact || effect, result, solution].filter((v): v is string => Boolean(v))
 
   return (

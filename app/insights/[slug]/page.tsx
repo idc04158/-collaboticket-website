@@ -24,6 +24,7 @@ import {
   getRelatedInsightsWithReasons,
   getTopicClusterLinks,
 } from "@/lib/insights"
+import { ensureInsightMidVisual } from "@/lib/ensure-insight-mid-visual"
 import { transformInsightCasesToComponent } from "@/lib/transform-insight-cases"
 import { transformInsightFaqToAccordion } from "@/lib/transform-insight-faq"
 import { transformInsightSectionHeadings } from "@/lib/insight-sections"
@@ -62,7 +63,7 @@ function prepareInsightContent(
   body = transformInsightCasesToComponent(body)
   const { body: withoutReferences, items: references } = extractInsightReferences(body)
   return {
-    body: transformInsightFaqToAccordion(withoutReferences),
+    body: ensureInsightMidVisual(transformInsightFaqToAccordion(withoutReferences)),
     references,
   }
 }

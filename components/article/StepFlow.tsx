@@ -1,7 +1,7 @@
 import { ArticleBlock, ArticleTitle, articleSpaceClass, articleTypeClass } from "./_shell"
 import { cn } from "@/lib/utils"
 
-type Step = string | { title: string; description?: string }
+type Step = string | { title: string; description?: string; body?: string; text?: string }
 
 type Props = {
   title?: string
@@ -10,7 +10,7 @@ type Props = {
 
 function normalize(step: Step) {
   if (typeof step === "string") return { title: step, description: undefined }
-  return step
+  return { title: step.title, description: step.description || step.body || step.text }
 }
 
 export function StepFlow({ title = "?? ??", steps = [] }: Props) {

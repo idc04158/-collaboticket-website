@@ -1,20 +1,30 @@
 import { ArticleBlock, ArticleBody, ArticleTitle, articleSpaceClass } from "./_shell"
 import { cn } from "@/lib/utils"
 
+type Point = string | { label?: string; body?: string; text?: string }
+
 type Props = {
   title?: string
-  points?: string[]
+  points?: Point[]
+  items?: Point[]
   children?: React.ReactNode
   body?: string
 }
 
-export function SummaryCard({ title = "? ?? ??", points = [], body, children }: Props) {
+function asPoint(point: Point) {
+  if (typeof point === "string") return point
+  return [point.label, point.body || point.text].filter(Boolean).join(": ")
+}
+
+export function SummaryCard({ title = "? ?? ??", points = [], items = [], body, children }: Props) {
+  const lines = (points.length > 0 ? points : items).map(asPoint).filter(Boolean)
+
   return (
     <ArticleBlock tone="brand">
       <ArticleTitle>{title}</ArticleTitle>
-      {points.length > 0 ? (
+      {lines.length > 0 ? (
         <ul className={cn("article-list", articleSpaceClass.mt2)}>
-          {points.map((point) => (
+          {lines.map((point) => (
             <li key={point} className="article-list-item">
               <span className="article-list-item__marker" aria-hidden="true">
                 <span className="size-1.5 rounded-full bg-brand" />
