@@ -41,6 +41,15 @@ export function SiteHeader() {
     setShowKakaoFab(shouldShowKakaoChannel(activity, visits))
   }, [pathname])
 
+  const handleKakaoClick = () => {
+    void sendServerTrackEvent({
+      visitorId: getOrCreateVisitorId(),
+      event: "floating_kakao_click",
+      funnel: "kakao",
+      path: typeof window !== "undefined" ? window.location.pathname : "/",
+    })
+  }
+
   return (
     <>
       <header className="sticky top-0 z-50 border-b border-border/60 bg-background/90 backdrop-blur-lg">
@@ -109,20 +118,14 @@ export function SiteHeader() {
         </div>
       </header>
 
-      <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2 md:bottom-8 md:right-8">
+      {/* Desktop: floating pills bottom-right */}
+      <div className="fixed bottom-8 right-8 z-40 hidden flex-col items-end gap-2 md:flex">
         {showKakaoFab && (
           <a
             href={kakaoChannelUrl}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => {
-              void sendServerTrackEvent({
-                visitorId: getOrCreateVisitorId(),
-                event: "floating_kakao_click",
-                funnel: "kakao",
-                path: typeof window !== "undefined" ? window.location.pathname : "/",
-              })
-            }}
+            onClick={handleKakaoClick}
             className="flex items-center gap-2 rounded-full bg-[#FEE500] px-4 py-3 text-sm font-bold text-[#191919] shadow-lg transition hover:bg-[#f4dc00]"
           >
             카카오 문의
@@ -134,6 +137,34 @@ export function SiteHeader() {
         >
           상담 신청
         </Link>
+      </div>
+
+      {/* Mobile: slim fixed bottom bar so body copy stays readable (no stacked floating pills) */}
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border/60 bg-background/95 px-3 pb-[calc(0.5rem+env(safe-area-inset-bottom))] pt-2 shadow-[0_-8px_24px_rgba(0,0,0,0.08)] backdrop-blur-lg md:hidden">
+        <div
+          className={cn(
+            "mx-auto grid max-w-lg gap-2",
+            showKakaoFab ? "grid-cols-2" : "grid-cols-1",
+          )}
+        >
+          {showKakaoFab && (
+            <a
+              href={kakaoChannelUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={handleKakaoClick}
+              className="flex h-11 items-center justify-center gap-2 rounded-xl bg-[#FEE500] px-3 text-sm font-bold text-[#191919] shadow-sm transition active:bg-[#f4dc00]"
+            >
+              카카오 문의
+            </a>
+          )}
+          <Link
+            href="/contact"
+            className="flex h-11 items-center justify-center gap-2 rounded-xl bg-brand px-3 text-sm font-bold text-white shadow-[0_4px_16px_var(--brand-glow)] transition active:bg-brand-dark"
+          >
+            상담 신청
+          </Link>
+        </div>
       </div>
     </>
   )
