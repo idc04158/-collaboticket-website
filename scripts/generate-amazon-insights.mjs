@@ -192,6 +192,7 @@ async function generateBody(item, relatedSlugs) {
 - FAQ 각 답변 200자 이상
 - 본문 ${MIN_BODY_CHARS}자 이상
 - 뉴스 요약·FACT/INSIGHT/ACTION·한 줄 나열 문체 금지
+- 문단은 1~2문장. "먼저 둡니다", "답이 흐리면", "매출은 잘 움직이지 않습니다" 같은 AI·번역투 금지
 - AI처럼 보이지 않게, CollaboTicket만 말할 수 있는 실무 관점으로
 
 이전 초고:
