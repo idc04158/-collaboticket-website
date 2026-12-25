@@ -41,6 +41,10 @@ function escapeRegExp(value: string) {
   return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
 }
 
+function toMetaDescription(description: string, fallback = "") {
+  return (description.trim() || fallback).replace(/\s+/g, " ").trim()
+}
+
 function prepareInsightContent(
   content: string,
   image?: string,
@@ -81,7 +85,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
   }
 
-  const description = result.aiSummary || result.description
+  const description = toMetaDescription(result.description, result.aiSummary)
   const images = result.image ? [{ url: result.image }] : undefined
 
   return {

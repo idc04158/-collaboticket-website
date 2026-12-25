@@ -125,7 +125,7 @@ function compactSummaryLines(text: string, max = 3): string[] {
 
   const sentences = cleaned
     .split(/(?<=다)\s+|(?<=요)\s+|(?<=다\.)\s+|(?<=요\.)\s+|\n+/)
-    .map((line) => line.replace(/^[-*•✓\d.]+\s*/, "").trim())
+    .map((line) => line.replace(/^(?:[-*•✓]+|\d+[.)])\s+/, "").trim())
     .filter((line) => {
       if (line.length < 12 || line.length > 110) return false
       if (/^(이 세 가지|오늘은|하지만)/.test(line)) return false

@@ -76,7 +76,7 @@ function FooterNav({
 export function SiteFooter() {
   return (
     <footer className="border-t border-white/10 bg-[var(--surface-dark)] text-white/70">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-20">
+      <div className="mx-auto max-w-7xl px-6 pt-16 pb-[calc(4.25rem+env(safe-area-inset-bottom))] md:pb-16 lg:px-8 lg:pt-20 lg:pb-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {/* 1. 회사 정보 */}
           <div className="flex flex-col gap-5 sm:col-span-2 xl:col-span-1">

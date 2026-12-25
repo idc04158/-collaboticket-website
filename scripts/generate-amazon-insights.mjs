@@ -199,6 +199,7 @@ async function generateBody(item, relatedSlugs) {
 - FAQ 각 답변 200자 이상
 - 본문 ${MIN_BODY_CHARS}자 이상
 - 뉴스 요약·FACT/INSIGHT/ACTION·한 줄 나열 문체 금지
+- 문단은 1~2문장. "먼저 둡니다", "답이 흐리면", "매출은 잘 움직이지 않습니다" 같은 AI·번역투 금지
 - 긴 본문 중간에 StepFlow / InfoCardGrid / Funnel 등 시각 컴포넌트를 넣고, Props는 visual-components 스키마만 사용
 - AI처럼 보이지 않게, CollaboTicket만 말할 수 있는 실무 관점으로
 
