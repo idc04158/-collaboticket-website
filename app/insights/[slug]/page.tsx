@@ -128,12 +128,13 @@ export default async function InsightDetailPage({ params }: PageProps) {
     meta.image,
     titleBySlug,
   )
-  const useArticleMdx = contentHasArticleComponents(preparedBody)
+  const renderBody = stripInsightRenderSections(preparedBody)
+  const useArticleMdx = contentHasArticleComponents(renderBody)
   const markdownResult = useArticleMdx
     ? null
-    : await renderInsightMarkdown(preparedBody, meta.slug, titleBySlug)
+    : await renderInsightMarkdown(renderBody, meta.slug, titleBySlug)
   const toc = useArticleMdx
-    ? extractInsightTocFromSource(preparedBody)
+    ? extractInsightTocFromSource(renderBody)
     : markdownResult!.toc
   const summaryBullets = splitSummaryBullets(meta.aiSummary)
   const visibleToc = toc.filter((item) => !isInsightRenderOnlyHeading(item.text))
@@ -219,7 +220,7 @@ export default async function InsightDetailPage({ params }: PageProps) {
           <div className="mt-[var(--article-space-3)]">
             {useArticleMdx ? (
               <InsightMdxBody
-                source={preparedBody}
+                source={renderBody}
                 midCta={<InsightMidCta slug={meta.slug} title={meta.title} />}
               />
             ) : (

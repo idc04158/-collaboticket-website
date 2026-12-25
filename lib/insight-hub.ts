@@ -112,6 +112,18 @@ export function estimateReadingTime(content: string, description: string) {
 
 export { extractSummaryParagraph }
 
+function cleanChecklistMarkdown(line: string) {
+  return line
+    .replace(/!\[([^\]]*)\]\([^)]+\)/g, "$1")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/__([^_]+)__/g, "$1")
+    .replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1$2")
+    .replace(/\s+/g, " ")
+    .trim()
+}
+
 export function extractChecklist(content: string) {
   const sectionMatch = content.match(
     /(?:^|\n)##\s+(?:바로 실행할 체크리스트|실무 체크리스트|실행 전 체크리스트|실행 체크리스트|체크리스트)\s*\n+([\s\S]*?)(?=\n##\s|$)/,
@@ -123,6 +135,7 @@ export function extractChecklist(content: string) {
     .map((line) => line.trim())
     .filter((line) => /^[-*]\s+(\[[ x]\]\s*)?/.test(line))
     .map((line) => line.replace(/^[-*]\s+\[[ x]\]\s*/, "").replace(/^[-*]\s+/, "").trim())
+    .map(cleanChecklistMarkdown)
     .filter((line) => line.length > 0 && !line.startsWith("#") && !line.startsWith("<"))
     .slice(0, 8)
 }
