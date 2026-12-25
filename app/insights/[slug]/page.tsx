@@ -30,6 +30,10 @@ import { transformInsightFaqToAccordion } from "@/lib/transform-insight-faq"
 import { transformInsightSectionHeadings } from "@/lib/insight-sections"
 import { sanitizeInsightBody } from "@/lib/sanitize-insight-content"
 import { extractInsightTocFromSource } from "@/lib/render-insight-mdx"
+import {
+  isInsightRenderOnlyHeading,
+  stripInsightRenderSections,
+} from "@/lib/strip-insight-render-sections"
 import { renderInsightMarkdown, splitSummaryBullets } from "@/lib/render-insight-markdown"
 import { cn } from "@/lib/utils"
 
@@ -64,6 +68,7 @@ function prepareInsightContent(
   }
 
   body = transformInsightSectionHeadings(body)
+  body = stripInsightRenderSections(body)
   body = transformInsightCasesToComponent(body)
   const { body: withoutReferences, items: references } = extractInsightReferences(body)
   return {
@@ -131,10 +136,11 @@ export default async function InsightDetailPage({ params }: PageProps) {
     ? extractInsightTocFromSource(preparedBody)
     : markdownResult!.toc
   const summaryBullets = splitSummaryBullets(meta.aiSummary)
+  const visibleToc = toc.filter((item) => !isInsightRenderOnlyHeading(item.text))
   const tocItems =
-    toc.filter((item) => item.level === 2).length > 0
-      ? toc.filter((item) => item.level === 2).slice(0, 8)
-      : toc.slice(0, 8)
+    visibleToc.filter((item) => item.level === 2).length > 0
+      ? visibleToc.filter((item) => item.level === 2).slice(0, 8)
+      : visibleToc.slice(0, 8)
   const related = getRelatedInsightsWithReasons(meta, allEnriched, 3)
   const clusterLinks = getTopicClusterLinks(meta)
 
