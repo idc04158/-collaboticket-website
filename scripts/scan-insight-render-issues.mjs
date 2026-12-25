@@ -25,16 +25,26 @@ function sanitizeInsightBody(content) {
 }
 
 function stripSectionsForRender(body) {
-  let next = body
-  next = next.replace(/^##\s+AI 30초 요약\s*\n+[\s\S]*?(?=\n##\s+|\n!\[|\n*$)/m, "")
-  next = next.replace(/^##\s+요약\s*\n+[\s\S]*?(?=\n##\s+|\n!\[|\n*$)/m, "")
-  next = next.replace(/^##\s+실행 체크리스트\s*\n+[\s\S]*?(?=\n##\s+|\n*$)/m, "")
-  next = next.replace(/^##\s+관련 리포트\s*\n+[\s\S]*?(?=\n##\s+|\n*$)/m, "")
+  const headings = [
+    "AI 30초 요약",
+    "요약",
+    "바로 실행할 체크리스트",
+    "실무 체크리스트",
+    "실행 전 체크리스트",
+    "실행 체크리스트",
+    "체크리스트",
+    "관련 리포트",
+  ]
+  let next = body.replace(/\r\n/g, "\n")
+  for (const heading of headings) {
+    const escaped = heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    next = next.replace(new RegExp(`(?:^|\\n)##\\s+${escaped}\\s*\\n[\\s\\S]*?(?=\\n##\\s+|$)`, "g"), "\n")
+  }
   next = next.replace(
     /^##\s+(?:참고\s*출처|참고한\s*자료|이\s*글의\s*근거\s*자료|References)[\s\S]*?(?=^##\s+|(?![\s\S]))/gim,
     "",
   )
-  return next.trim()
+  return next.replace(/\n{3,}/g, "\n\n").trim()
 }
 
 function escapeNumericRangeTildes(text) {
