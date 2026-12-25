@@ -2,7 +2,7 @@ import type { CSSProperties } from "react"
 import { ArticleBlock, ArticleCell, ArticleTitle, articleSpaceClass, articleTypeClass } from "./_shell"
 import { cn } from "@/lib/utils"
 
-type Stage = string | { label: string; note?: string }
+type Stage = string | { label?: string; name?: string; note?: string; check?: string; action?: string }
 
 type Props = {
   title?: string
@@ -11,7 +11,10 @@ type Props = {
 
 function normalize(stage: Stage) {
   if (typeof stage === "string") return { label: stage, note: undefined }
-  return stage
+  return {
+    label: stage.label || stage.name || "",
+    note: stage.note || [stage.check, stage.action].filter(Boolean).join(" "),
+  }
 }
 
 export function Funnel({ title = "??? ???? ??", stages = [] }: Props) {
