@@ -1,7 +1,7 @@
 import type { InsightMeta } from "@/lib/insights"
 import { getInsightCategoryLabel } from "@/lib/insight-categories"
 import { getFollowUpInsights, getFollowUpInsightsWithReasons } from "@/lib/insight-reading-paths"
-import { polishInsightCopy } from "@/lib/insight-plaintext-polish.mjs"
+import { extractSummaryParagraph } from "@/lib/insight-summary.mjs"
 
 export type InsightDifficulty = "입문" | "실무" | "전문가"
 
@@ -110,65 +110,7 @@ export function estimateReadingTime(content: string, description: string) {
   return Math.max(6, Math.min(22, Math.ceil(chars / 850)))
 }
 
-function stripMarkdownNoise(text: string) {
-  return text
-    .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-    .replace(/^[-*•✓]\s+/gm, "")
-    .replace(/^\d+\.\s+/gm, "")
-}
-
-/** Short lede lines for the AI 30s summary — never dump a whole section. */
-function compactSummaryLines(text: string, max = 3): string[] {
-  const cleaned = polishInsightCopy(stripMarkdownNoise(text)).trim()
-  if (!cleaned) return []
-
-  const sentences = cleaned
-    .split(/(?<=다)\s+|(?<=요)\s+|(?<=다\.)\s+|(?<=요\.)\s+|\n+/)
-    .map((line) => line.replace(/^(?:[-*•✓]+|\d+[.)])\s+/, "").trim())
-    .filter((line) => {
-      if (line.length < 12 || line.length > 110) return false
-      if (/^(이 세 가지|오늘은|하지만)/.test(line)) return false
-      return true
-    })
-
-  const unique: string[] = []
-  for (const line of sentences) {
-    if (unique.some((existing) => existing === line || existing.includes(line) || line.includes(existing))) {
-      continue
-    }
-    unique.push(line)
-    if (unique.length >= max) break
-  }
-  return unique
-}
-
-export function extractSummaryParagraph(content: string, description = "") {
-  const fromDescription = compactSummaryLines(description)
-  if (fromDescription.length >= 2) {
-    return fromDescription.join("\n")
-  }
-
-  const sectionPatterns = [
-    /(?:^|\n)##\s+결론(?:\s*\([^)]*\))?\s*\n+([\s\S]*?)(?=\n##|\n!\[|$)/,
-    /(?:^|\n)##\s+AI 30초 요약\s*\n+([\s\S]*?)(?=\n##|\n!\[|$)/,
-    /(?:^|\n)##\s+요약\s*\n+([\s\S]*?)(?=\n##|\n!\[|$)/,
-  ]
-
-  for (const pattern of sectionPatterns) {
-    const match = content.match(pattern)
-    if (!match) continue
-    const merged = [...fromDescription, ...compactSummaryLines(match[1])]
-    const unique: string[] = []
-    for (const line of merged) {
-      if (!unique.includes(line)) unique.push(line)
-      if (unique.length >= 3) break
-    }
-    if (unique.length > 0) return unique.join("\n")
-  }
-
-  return fromDescription.join("\n")
-}
+export { extractSummaryParagraph }
 
 export function extractChecklist(content: string) {
   const sectionMatch = content.match(
@@ -197,7 +139,7 @@ export function enrichInsight(meta: InsightMeta, content = ""): InsightEnriched 
     topics: matchGroup(text, TOPIC_KEYWORDS, INSIGHT_FILTER_GROUPS.topics),
     industries: matchGroup(text, INDUSTRY_KEYWORDS, INSIGHT_FILTER_GROUPS.industries),
     audience: AUDIENCE_BY_CATEGORY[meta.category] || "일본 진출 실무자",
-    aiSummary: summary || compactSummaryLines(meta.description).join("\n") || meta.description,
+    aiSummary: summary || meta.description,
     checklist: extractChecklist(content),
   }
 }
