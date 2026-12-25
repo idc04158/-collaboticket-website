@@ -180,7 +180,7 @@ export default async function InsightDetailPage({ params }: PageProps) {
             <ul className={cn("article-list", articleSpaceClass.mt2)}>
               {summaryBullets.map((line) => (
                 <li key={line} className="article-list-item">
-                  <span className="article-list-item__marker rounded-full bg-brand/15 text-[10px] font-bold text-brand">
+                  <span className="article-list-item__marker rounded-full bg-brand/15 text-xs font-bold text-brand">
                     ✓
                   </span>
                   <span className="article-list-item__title font-normal text-foreground/90">{line}</span>
