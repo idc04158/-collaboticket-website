@@ -471,8 +471,17 @@
   align-items: flex-start;
 }
 
+@layer components {
+  .article-card {
+    margin-block: 0;
+  }
+
+  .article-list {
+    margin: 0;
+  }
+}
+
 .article-card {
-  margin-block: 0;
   border: var(--article-card-border);
   border-radius: var(--article-card-radius);
   background: var(--article-card-bg);
@@ -559,7 +568,6 @@
 .article-list {
   display: grid;
   gap: var(--article-space-2);
-  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -578,7 +586,8 @@
   justify-content: center;
   width: var(--article-icon-md);
   height: var(--article-icon-md);
-  margin-top: 0.15em;
+  margin-top: calc((var(--article-caption-size) * 1.5 - var(--article-icon-md)) / 2);
+  font-size: 0.75rem;
 }
 
 .article-list-item__body {
