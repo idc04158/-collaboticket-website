@@ -29,6 +29,7 @@
     "fix:internal-links": "node scripts/fix-all-broken-internal-links.mjs",
     "fix:insight-internal-urls": "node scripts/fix-insight-internal-urls.mjs",
     "scan:insight-render": "node scripts/scan-insight-render-issues.mjs",
+    "scan:insight-checklist": "node scripts/scan-insight-checklist.mjs",
     "prune:insight-ops": "node scripts/prune-optional-insight-ops.mjs",
     "fix:insight-language": "node scripts/fix-insight-language.mjs",
     "scan:insight-language": "node scripts/scan-insight-language.mjs",
