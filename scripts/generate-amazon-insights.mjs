@@ -36,7 +36,8 @@ const ANGLES_PATCH = path.join(__dirname, "amazon-unique-angles.json")
 const MODEL = resolveInsightBodyModel()
 const DELAY_MS = Number(process.env.AMAZON_INSIGHT_DELAY_MS || 6000)
 const MIN_BODY_CHARS = Number(process.env.AMAZON_INSIGHT_MIN_CHARS || 3800)
-const REASONING_EFFORT = process.env.INSIGHT_REASONING_EFFORT || "high"
+// Default to "medium" to cut reasoning tokens. Override with INSIGHT_REASONING_EFFORT (e.g. "high" or "low").
+const REASONING_EFFORT = process.env.INSIGHT_REASONING_EFFORT || "medium"
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms))
