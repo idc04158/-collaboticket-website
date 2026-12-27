@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-24T08:21:14.828Z",
+  "generatedAt": "2026-12-27T01:50:45.289Z",
   "mode": "weekly",
   "count": 2,
   "items": [
     {
-      "slug": "amazon-japan-buy-box-defense-2026-dec",
-      "slugBase": "amazon-japan-buy-box-defense",
-      "title": "Amazon Japan Buy Box를 뺏겼다면 가격보다 먼저 볼 3가지",
+      "slug": "amazon-japan-prime-day-ops-2026-dec",
+      "slugBase": "amazon-japan-prime-day-ops",
+      "title": "Amazon Japan 프라임데이 전에 재고·딜·광고를 맞추는 운영 순서",
       "category": "Open Market",
       "tags": [
         "Amazon",
-        "Buy Box",
-        "운영"
+        "Prime",
+        "세일"
       ],
-      "angle": "Buy Box 점유율 방어를 위한 가격·재고·배송 SLA 삼각 운영. 프라임 세일 런북·FBA 입고 가이드 반복 금지.",
-      "metricFocus": "Buy Box 점유율",
-      "brandType": "생활용품",
+      "angle": "프라임데이·대형 딜의 준비-본편-후속 3구간. 2025 가을 Prime 글과 중복되는 재고 일반론 금지.",
+      "metricFocus": "딜 매출 비중",
+      "brandType": "가전소형",
       "date": "2026-12-21",
       "sourceTitles": [],
       "sourcePublishers": [],
@@ -23,18 +23,18 @@
       "newsScore": 0
     },
     {
-      "slug": "amazon-japan-sponsored-ads-roi-2026-dec",
-      "slugBase": "amazon-japan-sponsored-ads-roi",
-      "title": "Amazon Japan 광고비는 쓰는데 매출이 안 오를 때 예산 배분 순서",
-      "category": "Open Market",
+      "slug": "amazon-japan-fba-capacity-2026-dec",
+      "slugBase": "amazon-japan-fba-capacity",
+      "title": "Amazon Japan FBA 입고가 막혔을 때 SKU 우선순위를 정하는 법",
+      "category": "Logistics",
       "tags": [
         "Amazon",
-        "광고",
-        "ROAS"
+        "FBA",
+        "재고"
       ],
-      "angle": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지.",
-      "metricFocus": "ACOS",
-      "brandType": "스킨케어",
+      "angle": "FBA 용량/입고 제한 시 SKU 우선순위·대체 3PL 분기. 기본 FBA 온보딩 단계 반복 금지.",
+      "metricFocus": "결품일수",
+      "brandType": "리빙",
       "date": "2026-12-24",
       "sourceTitles": [],
       "sourcePublishers": [],
