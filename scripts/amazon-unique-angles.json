@@ -15,7 +15,9 @@
     "amazon-japan-buy-box-defense-2026-dec": "Buy Box 점유율 방어를 위한 가격·재고·배송 SLA 삼각 운영. 프라임 세일 런북·FBA 입고 가이드 반복 금지.",
     "amazon-japan-sponsored-ads-roi-2026-dec": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지.",
     "amazon-japan-prime-day-ops-2026-dec": "프라임데이·대형 딜의 준비-본편-후속 3구간. 2025 가을 Prime 글과 중복되는 재고 일반론 금지.",
-    "amazon-japan-fba-capacity-2026-dec": "FBA 용량/입고 제한 시 SKU 우선순위·대체 3PL 분기. 기본 FBA 온보딩 단계 반복 금지."
+    "amazon-japan-fba-capacity-2026-dec": "FBA 용량/입고 제한 시 SKU 우선순위·대체 3PL 분기. 기본 FBA 온보딩 단계 반복 금지.",
+    "amazon-japan-review-trust-ops-2026-dec": "Vine/사진리뷰/평점 방어의 주간 리듬. review-velocity 글의 30/60/90 목표표 재사용 금지.",
+    "amazon-japan-atoz-claim-defense-2026-dec": "A-to-Z 클레임 사유별 CS·증빙 템플릿. 반품 운영 2026 글의 리뷰 리스크 프레임 반복 금지."
   },
   "ASSIGNED_CASE_LABELS": {
     "amazon-japan-buy-box-defense-2026-jun": [
@@ -65,6 +67,12 @@
     ],
     "amazon-japan-fba-capacity-2026-dec": [
       "리빙 브랜드"
+    ],
+    "amazon-japan-review-trust-ops-2026-dec": [
+      "뷰티 브랜드"
+    ],
+    "amazon-japan-atoz-claim-defense-2026-dec": [
+      "패션 브랜드"
     ]
   }
 }
