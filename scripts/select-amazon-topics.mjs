@@ -357,6 +357,7 @@ function buildManifestItems({ count, weekly }) {
     const date = dates[selected.length] || dates[dates.length - 1]
     const slug = slugify(bucket.slugBase, date)
     if (existingSlugs.has(slug) || seen.has(slug)) continue
+    if (titleTooSimilar(bucket.title, existingTitles)) continue
     selected.push({
       slug,
       slugBase: bucket.slugBase,

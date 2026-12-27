@@ -1,5 +1,5 @@
 ---
-title: Amazon Japan A-to-Z 클레임이 늘 때 반품 사유별로 막는 방법
+title: Amazon Japan 패션 클레임은 주문별 배송·반품 기록부터 맞춰야 합니다
 description: 'Amazon Japan에서 A-to-Z 클레임이 늘었다면, “고객이 예민하다”로 보면 안 됩니다.'
 category: Logistics
 tags:
