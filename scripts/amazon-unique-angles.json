@@ -13,7 +13,9 @@
     "amazon-japan-search-ranking-2026-jul": "Amazon 검색 랭킹을 위한 타이틀/백엔드키워드/CVR 동기화. 라쿠텐 SEO 규칙 전용 표 금지.",
     "amazon-japan-sponsored-ads-roi-2026-jul": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지.",
     "amazon-japan-buy-box-defense-2026-dec": "Buy Box 점유율 방어를 위한 가격·재고·배송 SLA 삼각 운영. 프라임 세일 런북·FBA 입고 가이드 반복 금지.",
-    "amazon-japan-sponsored-ads-roi-2026-dec": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지."
+    "amazon-japan-sponsored-ads-roi-2026-dec": "Sponsored Products/Brands/Display 예산 배분과 ACOS 방어. 범용 Meta Ads 예산론 금지.",
+    "amazon-japan-prime-day-ops-2026-dec": "프라임데이·대형 딜의 준비-본편-후속 3구간. 2025 가을 Prime 글과 중복되는 재고 일반론 금지.",
+    "amazon-japan-fba-capacity-2026-dec": "FBA 용량/입고 제한 시 SKU 우선순위·대체 3PL 분기. 기본 FBA 온보딩 단계 반복 금지."
   },
   "ASSIGNED_CASE_LABELS": {
     "amazon-japan-buy-box-defense-2026-jun": [
@@ -57,6 +59,12 @@
     ],
     "amazon-japan-sponsored-ads-roi-2026-dec": [
       "스킨케어 브랜드"
+    ],
+    "amazon-japan-prime-day-ops-2026-dec": [
+      "가전소형 브랜드"
+    ],
+    "amazon-japan-fba-capacity-2026-dec": [
+      "리빙 브랜드"
     ]
   }
 }
