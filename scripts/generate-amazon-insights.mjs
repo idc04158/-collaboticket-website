@@ -14,9 +14,10 @@
 import fs from "fs"
 import path from "path"
 import matter from "gray-matter"
-import { fileURLToPath } from "url"
+import { fileURLToPath, pathToFileURL } from "url"
 import { PUBLISH_ORDER, pickRelatedSlugs } from "./insight-content-rules.mjs"
 import { normalizeInsightKorean } from "../lib/insight-language-rules.mjs"
+import { extractSummaryParagraph } from "../lib/insight-summary.mjs"
 import {
   buildInsightArticlePrompt,
   buildInsightResponsesPayload,
@@ -141,6 +142,19 @@ function buildPrompt(item, relatedSlugs) {
   })
 }
 
+/** One-line token usage summary so runs can be compared (no prompt/body content). */
+export function formatUsage(usage, withReasoning) {
+  if (!usage) return "(not reported)"
+  const reasoning = usage.output_tokens_details?.reasoning_tokens ?? usage.reasoning_tokens
+  const cached = usage.input_tokens_details?.cached_tokens
+  const parts = [`input=${usage.input_tokens ?? "?"}`, `output=${usage.output_tokens ?? "?"}`]
+  if (reasoning != null) parts.push(`reasoning=${reasoning}`)
+  if (cached != null) parts.push(`cached=${cached}`)
+  if (usage.total_tokens != null) parts.push(`total=${usage.total_tokens}`)
+  parts.push(`effort=${withReasoning ? REASONING_EFFORT : "off"}`)
+  return parts.join(" ")
+}
+
 async function callResponses(prompt, { withReasoning = true } = {}) {
   const payload = buildInsightResponsesPayload({
     model: MODEL,
@@ -165,6 +179,7 @@ async function callResponses(prompt, { withReasoning = true } = {}) {
     }
     throw new Error(msg)
   }
+  console.log(`  usage: ${formatUsage(data.usage, withReasoning)}`)
   return sanitizeBody(extractResponseText(data))
 }
 
@@ -211,35 +226,37 @@ ${body}`
   return body
 }
 
-async function generateDescription(title, body) {
-  const conclusion =
-    body.match(/##\s+결론[^\n]*\n+([\s\S]*?)(?=\n##\s+)/)?.[1]?.trim().slice(0, 500) ||
-    body.slice(0, 500)
-  const res = await fetch("https://api.openai.com/v1/chat/completions", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${process.env.OPENAI_API_KEY}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      model: MODEL,
-      temperature: 0.4,
-      max_tokens: 120,
-      messages: [
-        {
-          role: "user",
-          content: `CollaboTicket Insight Engine v2 카드용 description.
-규칙: 한국어 1문장, 90자 내외, 답이 먼저, 가짜 숫자 금지, 상담 톤, 일반론 금지.
-제목: ${title}
-결론 초고:
-${conclusion}`,
-        },
-      ],
-    }),
-  })
-  if (!res.ok) return null
-  const data = await res.json()
-  return data.choices?.[0]?.message?.content?.trim()
+const DESCRIPTION_MAX_CHARS = 90
+const DESCRIPTION_HARD_MAX_CHARS = 120
+
+/**
+ * Card / meta description built from the already-generated body — no extra API call.
+ * The old version called chat/completions with model gpt-5.5 + `max_tokens` + `temperature`,
+ * which GPT-5 family rejects, so it failed on every article (one wasted request per post)
+ * and silently fell back to the title. The 결론 section already opens with the answer, so we
+ * reuse the same summary extraction the site renders (extractSummaryParagraph).
+ */
+export function buildDescriptionFromBody(title, body) {
+  const sentences = extractSummaryParagraph(body)
+    .split("\n")
+    .map((line) => line.replace(/\s+/g, " ").trim())
+    .filter(Boolean)
+
+  let description = ""
+  for (const sentence of sentences) {
+    if (!description) {
+      description = sentence
+      continue
+    }
+    if (description.length + 1 + sentence.length > DESCRIPTION_MAX_CHARS) break
+    description = `${description} ${sentence}`
+  }
+
+  if (!description) return title
+  if (description.length > DESCRIPTION_HARD_MAX_CHARS) {
+    description = `${description.slice(0, DESCRIPTION_HARD_MAX_CHARS - 1).replace(/\s+\S*$/, "").trim()}…`
+  }
+  return description
 }
 
 function writeAnglesPatch(items) {
@@ -320,7 +337,7 @@ async function main() {
 
     console.log(`rewriting(AEO): ${item.slug}`)
     const body = await generateBody(item, relatedSlugs)
-    const description = (await generateDescription(item.title, body)) || item.title
+    const description = buildDescriptionFromBody(item.title, body)
 
     const frontmatter = {
       title: item.title,
@@ -345,7 +362,11 @@ async function main() {
   console.log(`Done. wrote=${written.length}`)
 }
 
-main().catch((err) => {
-  console.error(err.message || err)
-  process.exit(1)
-})
+const isDirectRun = process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url
+
+if (isDirectRun) {
+  main().catch((err) => {
+    console.error(err.message || err)
+    process.exit(1)
+  })
+}
