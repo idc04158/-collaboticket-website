@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T01:50:45.060Z",
+  "fetchedAt": "2026-12-27T19:28:20.355Z",
   "source": "google-news-rss-fallback",
   "queries": [
     "アマゾン",
@@ -12,28 +12,8 @@
     "ceid": "JP:ja"
   },
   "timeRange": "7d",
-  "count": 60,
+  "count": 59,
   "articles": [
-    {
-      "title": "AmazonのPrime Video（プライム・ビデオ）2027年1月に楽しめる新着配信コンテンツ",
-      "publisherName": "About Amazon Japan",
-      "publishedAt": "2026-12-25T00:56:03.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajkxMlNFeHRLU0FWY0dDMjltM084b2hZOXlfRzVoX1lKWE5uMjJPNGJCTW03bXEyVEY2ZzhidldzX05kMEhYTDZ5dDVXaldqeW9EdlRYR0dvVjJlUVdNZl9haFFhMlZ1TjBXSEluMjdzaXRXcC1xUGtNS3V2QU5iYmNSQ04yZ2NocllIaVVVQ3VBbXc?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNajkxMlNFeHRLU0FWY0dDMjltM084b2hZOXlfRzVoX1lKWE5uMjJPNGJCTW03bXEyVEY2ZzhidldzX05kMEhYTDZ5dDVXaldqeW9EdlRYR0dvVjJlUVdNZl9haFFhMlZ1TjBXSEluMjdzaXRXcC1xUGtNS3V2QU5iYmNSQ04yZ2NocllIaVVVQ3VBbXc?oc=5\" target=\"_blank\"&gt;AmazonのPrime Video（プライム・ビデオ）2027年1月に楽しめる新着配信コンテンツ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;About Amazon Japan&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajkxMlNFeHRLU0FWY0dDMjltM084b2hZOXlfRzVoX1lKWE5uMjJPNGJCTW03bXEyVEY2ZzhidldzX05kMEhYTDZ5dDVXaldqeW9EdlRYR0dvVjJlUVdNZl9haFFhMlZ1TjBXSEluMjdzaXRXcC1xUGtNS3V2QU5iYmNSQ04yZ2NocllIaVVVQ3VBbXc?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能?（MBSニュース）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T02:00:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc3FwV1BPVDA1enNCZk5uQ1pLVFp4b3JpZjVPQmRFQUhBV25sZVMyenI2OGo5U29sdEx5VlpnWDZVZ19fZU9mVjd4LUJhY3I3RXYzWC12N3hUcFN4TFZqOUY1QmFJM1ZlU1ZCWW0zUmpuX1h4TUVoa2FsVWJOZEU?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc3FwV1BPVDA1enNCZk5uQ1pLVFp4b3JpZjVPQmRFQUhBV25sZVMyenI2OGo5U29sdEx5VlpnWDZVZ19fZU9mVjd4LUJhY3I3RXYzWC12N3hUcFN4TFZqOUY1QmFJM1ZlU1ZCWW0zUmpuX1h4TUVoa2FsVWJOZEU?oc=5\" target=\"_blank\"&gt;【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能?（MBSニュース）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc3FwV1BPVDA1enNCZk5uQ1pLVFp4b3JpZjVPQmRFQUhBV25sZVMyenI2OGo5U29sdEx5VlpnWDZVZ19fZU9mVjd4LUJhY3I3RXYzWC12N3hUcFN4TFZqOUY1QmFJM1ZlU1ZCWW0zUmpuX1h4TUVoa2FsVWJOZEU?oc=5",
-      "articleId": ""
-    },
     {
       "title": "アマゾン、AI投資で7兆円超の資金不足 巨額の借金が招く株価半値のリスク",
       "publisherName": "Forbes JAPAN",
@@ -45,303 +25,13 @@
       "articleId": ""
     },
     {
-      "title": "ネットスーパー普及道半ば、生鮮管理課題 Amazonは日本で自前展開に",
-      "publisherName": "日本経済新聞",
-      "publishedAt": "2026-12-25T20:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQlg3Q3pQc2pHMlpWc09QLUxaajd5RHEzZjF6MjZWdjJ2VlBJc2lycWhFVnBRYzBvV3ZiUG91V0pVMWFoNGVQZGdmRHJneDJQVVlmakJkNGZxU2RITnpBSFRfeVRWVEZyUlNTSA?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQlg3Q3pQc2pHMlpWc09QLUxaajd5RHEzZjF6MjZWdjJ2VlBJc2lycWhFVnBRYzBvV3ZiUG91V0pVMWFoNGVQZGdmRHJneDJQVVlmakJkNGZxU2RITnpBSFRfeVRWVEZyUlNTSA?oc=5\" target=\"_blank\"&gt;ネットスーパー普及道半ば、生鮮管理課題 Amazonは日本で自前展開に&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;日本経済新聞&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQlg3Q3pQc2pHMlpWc09QLUxaajd5RHEzZjF6MjZWdjJ2VlBJc2lycWhFVnBRYzBvV3ZiUG91V0pVMWFoNGVQZGdmRHJneDJQVVlmakJkNGZxU2RITnpBSFRfeVRWVEZyUlNTSA?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン「Prime Video」、27年1月の新着は「マリオ」新作映画や「映画ラストマン」 那須川天心の再起戦など",
-      "publisherName": "ケータイ Watch",
-      "publishedAt": "2026-12-25T01:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReHRlUnA2MlZJaGJIZG05OHZjcnkyT3J3MEY1RS1uNGVWeUc5ZjJ5NE5hY01OZ2t3N3FWd0RxUFJ2blFzTG1ES1laMXViV2VLc3BwbUtjWEh1V25HN0NQYU9SS1ZJM1U?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReHRlUnA2MlZJaGJIZG05OHZjcnkyT3J3MEY1RS1uNGVWeUc5ZjJ5NE5hY01OZ2t3N3FWd0RxUFJ2blFzTG1ES1laMXViV2VLc3BwbUtjWEh1V25HN0NQYU9SS1ZJM1U?oc=5\" target=\"_blank\"&gt;アマゾン「Prime Video」、27年1月の新着は「マリオ」新作映画や「映画ラストマン」 那須川天心の再起戦など&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ケータイ Watch&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReHRlUnA2MlZJaGJIZG05OHZjcnkyT3J3MEY1RS1uNGVWeUc5ZjJ5NE5hY01OZ2t3N3FWd0RxUFJ2blFzTG1ES1laMXViV2VLc3BwbUtjWEh1V25HN0NQYU9SS1ZJM1U?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "Amazon のホームセキュリティブランドRing、神奈川県藤沢市と防犯ドアホンを活用した防犯対策の実証実験に関する協定を締結",
-      "publisherName": "ニコニコニュース",
-      "publishedAt": "2026-12-25T15:00:43.000Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpOTFOVUZEWDlmZEx5WFdSREd1aGJ2N2ttUmNMZUNuSmJXNEY2d19Zb2lFMURMdHk0LXZVWGR3Vkg0b251cWFod0szcXphN1h5WGp0ajlTaXVNenVjWXFqQjFRWGhjMjBFeEctQk4zLWRSOW1jZnUxR1ZfQQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBpOTFOVUZEWDlmZEx5WFdSREd1aGJ2N2ttUmNMZUNuSmJXNEY2d19Zb2lFMURMdHk0LXZVWGR3Vkg0b251cWFod0szcXphN1h5WGp0ajlTaXVNenVjWXFqQjFRWGhjMjBFeEctQk4zLWRSOW1jZnUxR1ZfQQ?oc=5\" target=\"_blank\"&gt;Amazon のホームセキュリティブランドRing、神奈川県藤沢市と防犯ドアホンを活用した防犯対策の実証実験に関する協定を締結&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ニコニコニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpOTFOVUZEWDlmZEx5WFdSREd1aGJ2N2ttUmNMZUNuSmJXNEY2d19Zb2lFMURMdHk0LXZVWGR3Vkg0b251cWFod0szcXphN1h5WGp0ajlTaXVNenVjWXFqQjFRWGhjMjBFeEctQk4zLWRSOW1jZnUxR1ZfQQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "MVPを獲ったのになぜ？米Amazonに入社した日本人が「上司に低評価された」意外なワケ | ニュースな本",
-      "publisherName": "ダイヤモンド・オンライン",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52YXpCaWxRaE9tbzFnUXlJVVlBeFpEb2o1ejZ0Z1BXZ3VaNFA0Z3FTYmktS3J4U1hDUFRHSGtqNGZGSVlzY1RUeWZXTmw?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE52YXpCaWxRaE9tbzFnUXlJVVlBeFpEb2o1ejZ0Z1BXZ3VaNFA0Z3FTYmktS3J4U1hDUFRHSGtqNGZGSVlzY1RUeWZXTmw?oc=5\" target=\"_blank\"&gt;MVPを獲ったのになぜ？米Amazonに入社した日本人が「上司に低評価された」意外なワケ | ニュースな本&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ダイヤモンド・オンライン&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52YXpCaWxRaE9tbzFnUXlJVVlBeFpEb2o1ejZ0Z1BXZ3VaNFA0Z3FTYmktS3J4U1hDUFRHSGtqNGZGSVlzY1RUeWZXTmw?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "50%オフも！Amazonタイムセールで「ミニキノコライト」や「アウトドアチェア」が今ならお買い得ですよ",
-      "publisherName": "ROOMIE（ルーミー）",
-      "publishedAt": "2026-12-25T01:00:48.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iT293MGt1TkN5NWxGbUY0RjJ3bGZWMktPc0g2Wkh2b2lrLUNpa3F2dUhkZ3gtbDZhcXl0cG1KODZubU5aS1dhZkJoUnE4SFk?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iT293MGt1TkN5NWxGbUY0RjJ3bGZWMktPc0g2Wkh2b2lrLUNpa3F2dUhkZ3gtbDZhcXl0cG1KODZubU5aS1dhZkJoUnE4SFk?oc=5\" target=\"_blank\"&gt;50%オフも！Amazonタイムセールで「ミニキノコライト」や「アウトドアチェア」が今ならお買い得ですよ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ROOMIE（ルーミー）&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iT293MGt1TkN5NWxGbUY0RjJ3bGZWMktPc0g2Wkh2b2lrLUNpa3F2dUhkZ3gtbDZhcXl0cG1KODZubU5aS1dhZkJoUnE4SFk?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "2026年に大規模削減の米企業、株価は明暗―アマゾン17%高、ナイキはほぼ半減",
-      "publisherName": "財経新聞",
-      "publishedAt": "2026-12-24T15:20:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcHVRR3FhUmFJNzVHTUYxeUo1a2VUbXNtemludVJ6ZzVpYm52OXMwYVpqYzlFeU1XV3NmYVRiWmZEOU5fakFjYTkzZlJTMEU3cVlmbUNXQTlPd2lzQkJsQUl3SdIBaEFVX3lxTFA2XzVWS25LXzJCSGVPMzJZdzBLQ1otNVpEaEZwdk9yMTlidEZHa2tWUzJUVzZub09VckhJT0d2SXYta0FuTFpVLXcwXzQ1OWs3bWxsRmRvQ0NUUm5YVnpxVGV3U3NBN2ho?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcHVRR3FhUmFJNzVHTUYxeUo1a2VUbXNtemludVJ6ZzVpYm52OXMwYVpqYzlFeU1XV3NmYVRiWmZEOU5fakFjYTkzZlJTMEU3cVlmbUNXQTlPd2lzQkJsQUl3SdIBaEFVX3lxTFA2XzVWS25LXzJCSGVPMzJZdzBLQ1otNVpEaEZwdk9yMTlidEZHa2tWUzJUVzZub09VckhJT0d2SXYta0FuTFpVLXcwXzQ1OWs3bWxsRmRvQ0NUUm5YVnpxVGV3U3NBN2ho?oc=5\" target=\"_blank\"&gt;2026年に大規模削減の米企業、株価は明暗―アマゾン17%高、ナイキはほぼ半減&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;財経新聞&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcHVRR3FhUmFJNzVHTUYxeUo1a2VUbXNtemludVJ6ZzVpYm52OXMwYVpqYzlFeU1XV3NmYVRiWmZEOU5fakFjYTkzZlJTMEU3cVlmbUNXQTlPd2lzQkJsQUl3SdIBaEFVX3lxTFA2XzVWS25LXzJCSGVPMzJZdzBLQ1otNVpEaEZwdk9yMTlidEZHa2tWUzJUVzZub09VckhJT0d2SXYta0FuTFpVLXcwXzQ1OWs3bWxsRmRvQ0NUUm5YVnpxVGV3U3NBN2ho?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンの電子書籍読み放題「Kindle+」が最初の3カ月99円 1月4日まで",
-      "publisherName": "Forbes JAPAN",
-      "publishedAt": "2026-12-26T08:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aNFN1UWhwVDZOOEN6bWFkdWRqUU1tZEdMSThDalZaRENGRHl4VHpyOUhvNXVWcFJnSTktVXY4YUN6dGZqNFVOYW84NkVKbEt1NzU2bVJuQ0VrQQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aNFN1UWhwVDZOOEN6bWFkdWRqUU1tZEdMSThDalZaRENGRHl4VHpyOUhvNXVWcFJnSTktVXY4YUN6dGZqNFVOYW84NkVKbEt1NzU2bVJuQ0VrQQ?oc=5\" target=\"_blank\"&gt;アマゾンの電子書籍読み放題「Kindle+」が最初の3カ月99円 1月4日まで&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Forbes JAPAN&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aNFN1UWhwVDZOOEN6bWFkdWRqUU1tZEdMSThDalZaRENGRHl4VHpyOUhvNXVWcFJnSTktVXY4YUN6dGZqNFVOYW84NkVKbEt1NzU2bVJuQ0VrQQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道",
-      "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-26T15:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42eldjbUU4RFg2R3NrZUQyM09zVmNDdXEtTWIwcWRldl9MM1gwR2tIZGI3eXJ0U1U5Nnkzdm4xMnhHZmlyd29VS0dIckhDcTEtNTlGOTdrUGZkZmVLaTlLaHNUYllvNzVVd05wcl91cmxRU2tv?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE42eldjbUU4RFg2R3NrZUQyM09zVmNDdXEtTWIwcWRldl9MM1gwR2tIZGI3eXJ0U1U5Nnkzdm4xMnhHZmlyd29VS0dIckhDcTEtNTlGOTdrUGZkZmVLaTlLaHNUYllvNzVVd05wcl91cmxRU2tv?oc=5\" target=\"_blank\"&gt;アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42eldjbUU4RFg2R3NrZUQyM09zVmNDdXEtTWIwcWRldl9MM1gwR2tIZGI3eXJ0U1U5Nnkzdm4xMnhHZmlyd29VS0dIckhDcTEtNTlGOTdrUGZkZmVLaTlLaHNUYllvNzVVd05wcl91cmxRU2tv?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放",
-      "publisherName": "Reuters",
-      "publishedAt": "2026-12-21T23:56:42.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5\" target=\"_blank\"&gt;アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Reuters&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンが予想外にも、競合するAIチャットボットに門戸を開放した。",
-      "publisherName": "Vietnam.vn",
-      "publishedAt": "2026-12-26T12:34:23.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oR2VST3NvMi1KNFdfQjZ2NXFOa0NGUVVSYjJZT3kydmtXM2hrb0luMmJhRzd2ZFdDT0Fqa0FzYjlyRExNdFhZNGFMZjBBMl9WVEhFY2JzZHU5Vk5uNGxsMDJlUmhhcDlYYV92RmRHZmtlRHpXMy1qQTdn?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5oR2VST3NvMi1KNFdfQjZ2NXFOa0NGUVVSYjJZT3kydmtXM2hrb0luMmJhRzd2ZFdDT0Fqa0FzYjlyRExNdFhZNGFMZjBBMl9WVEhFY2JzZHU5Vk5uNGxsMDJlUmhhcDlYYV92RmRHZmtlRHpXMy1qQTdn?oc=5\" target=\"_blank\"&gt;アマゾンが予想外にも、競合するAIチャットボットに門戸を開放した。&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Vietnam.vn&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oR2VST3NvMi1KNFdfQjZ2NXFOa0NGUVVSYjJZT3kydmtXM2hrb0luMmJhRzd2ZFdDT0Fqa0FzYjlyRExNdFhZNGFMZjBBMl9WVEhFY2JzZHU5Vk5uNGxsMDJlUmhhcDlYYV92RmRHZmtlRHpXMy1qQTdn?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "AIG、AWS を推奨クラウドプロバイダーに選定",
-      "publisherName": "PR TIMES",
-      "publishedAt": "2026-12-23T16:50:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTFp3NUJ1d3lORUdVNUY5NWpCcmN0OGkyanJ4TDRlSjRFU1Nlc0RQWnpaTWRKN3dsS0lNLUlKeUlvU2FIakN2eDF1eU4zNHUyYUMzUE1MQUdJMWNwSS1Na0gtWGVEcFFLWFV3?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTFp3NUJ1d3lORUdVNUY5NWpCcmN0OGkyanJ4TDRlSjRFU1Nlc0RQWnpaTWRKN3dsS0lNLUlKeUlvU2FIakN2eDF1eU4zNHUyYUMzUE1MQUdJMWNwSS1Na0gtWGVEcFFLWFV3?oc=5\" target=\"_blank\"&gt;AIG、AWS を推奨クラウドプロバイダーに選定&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;PR TIMES&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTFp3NUJ1d3lORUdVNUY5NWpCcmN0OGkyanJ4TDRlSjRFU1Nlc0RQWnpaTWRKN3dsS0lNLUlKeUlvU2FIakN2eDF1eU4zNHUyYUMzUE1MQUdJMWNwSS1Na0gtWGVEcFFLWFV3?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "おくやみ（12月27日付）",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T21:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEYnYxeVo1OE1mT2UxdHdCMk1PLVU1dFotY3Q2WDJTUXdoWDdWLUd6UnpSU2EyNy15SW5TdUdYVDV4ZFVWNEVZd3FvZG56TFNkWVVwY1FvOGNfY2RTVTd0enJVTklhWWE3SzZJUXJ0bmg?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBEYnYxeVo1OE1mT2UxdHdCMk1PLVU1dFotY3Q2WDJTUXdoWDdWLUd6UnpSU2EyNy15SW5TdUdYVDV4ZFVWNEVZd3FvZG56TFNkWVVwY1FvOGNfY2RTVTd0enJVTklhWWE3SzZJUXJ0bmg?oc=5\" target=\"_blank\"&gt;おくやみ（12月27日付）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEYnYxeVo1OE1mT2UxdHdCMk1PLVU1dFotY3Q2WDJTUXdoWDdWLUd6UnpSU2EyNy15SW5TdUdYVDV4ZFVWNEVZd3FvZG56TFNkWVVwY1FvOGNfY2RTVTd0enJVTklhWWE3SzZJUXJ0bmg?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能？ | MBSニュース | 関西の最新ニュースを分かりやすく。",
-      "publisherName": "TBS NEWS DIG",
-      "publishedAt": "2026-12-26T02:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaGlxT1Y0Xzd6X05LMk1jM3FXM2xGZUNhTS1VNEN6WVRVbG8yWWJJVHNjVDV4NGlaRXVsQ1czLWtjQUg2NEhoMHN2a2xnVWNjS2NzWFBreFJ5QQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaGlxT1Y0Xzd6X05LMk1jM3FXM2xGZUNhTS1VNEN6WVRVbG8yWWJJVHNjVDV4NGlaRXVsQ1czLWtjQUg2NEhoMHN2a2xnVWNjS2NzWFBreFJ5QQ?oc=5\" target=\"_blank\"&gt;【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能？ | MBSニュース | 関西の最新ニュースを分かりやすく。&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;TBS NEWS DIG&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaGlxT1Y0Xzd6X05LMk1jM3FXM2xGZUNhTS1VNEN6WVRVbG8yWWJJVHNjVDV4NGlaRXVsQ1czLWtjQUg2NEhoMHN2a2xnVWNjS2NzWFBreFJ5QQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン／米国でドローン事業者のZiplineと配送契約、当日配送などに活用",
-      "publisherName": "物流ニュースのLNEWS",
-      "publishedAt": "2026-12-21T08:24:44.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVDlUNGdUV2JJeHJVZzh2MXpFZ1k3aGl4c2taaTNGMXE3YkQ2dzYza1h2c0RhdVlKYV9maHJEY0NrZnZ0ZXgzYzZWNVdpeWdRRDNYdw?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVDlUNGdUV2JJeHJVZzh2MXpFZ1k3aGl4c2taaTNGMXE3YkQ2dzYza1h2c0RhdVlKYV9maHJEY0NrZnZ0ZXgzYzZWNVdpeWdRRDNYdw?oc=5\" target=\"_blank\"&gt;アマゾン／米国でドローン事業者のZiplineと配送契約、当日配送などに活用&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;物流ニュースのLNEWS&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVDlUNGdUV2JJeHJVZzh2MXpFZ1k3aGl4c2taaTNGMXE3YkQ2dzYza1h2c0RhdVlKYV9maHJEY0NrZnZ0ZXgzYzZWNVdpeWdRRDNYdw?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "オープンAIアルトマン氏描いた映画、なぜアマゾンは撤退したのか",
-      "publisherName": "WSJ",
-      "publishedAt": "2026-12-24T05:31:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnVRcEt5dzJ2WHlXalhHcjhzcFNuWFp3VTFKYkhWcHRIeFhxejZHenJDZVNOMGwxMDlxd0FPdlVUbVdqSk1tLWtZaWhzdmNiRksxdDlrTlI5SkJPb3FaYU1yMXF0T1lLSHB2d2hFNXJSQzN0dkNXOURYV3F2QzFxSFRKTUNOTmw0LTBwMjI3ZV9Yc09fVVc1SDJnMXo0ekY2QTVBU0lfam9JYUE?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnVRcEt5dzJ2WHlXalhHcjhzcFNuWFp3VTFKYkhWcHRIeFhxejZHenJDZVNOMGwxMDlxd0FPdlVUbVdqSk1tLWtZaWhzdmNiRksxdDlrTlI5SkJPb3FaYU1yMXF0T1lLSHB2d2hFNXJSQzN0dkNXOURYV3F2QzFxSFRKTUNOTmw0LTBwMjI3ZV9Yc09fVVc1SDJnMXo0ekY2QTVBU0lfam9JYUE?oc=5\" target=\"_blank\"&gt;オープンAIアルトマン氏描いた映画、なぜアマゾンは撤退したのか&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;WSJ&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnVRcEt5dzJ2WHlXalhHcjhzcFNuWFp3VTFKYkhWcHRIeFhxejZHenJDZVNOMGwxMDlxd0FPdlVUbVdqSk1tLWtZaWhzdmNiRksxdDlrTlI5SkJPb3FaYU1yMXF0T1lLSHB2d2hFNXJSQzN0dkNXOURYV3F2QzFxSFRKTUNOTmw0LTBwMjI3ZV9Yc09fVVc1SDJnMXo0ekY2QTVBU0lfam9JYUE?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンのLeo衛星展開が停滞：軌道上431基、スターリンクに1万1千基超の差",
-      "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-26T08:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTWVNYWcyN0tKejd5NVU4c2NrdW1hUlBXNUxkelBQXzlnTmFHU3cwUXEzS0NwLU4weUxHcmVOVFUwVWgwdzhSNXdIZzU3eGs5elIzT2hJUjRCdUwzM1NkODcySTI4QkF0M1owSG1LcmJpRUVC?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTWVNYWcyN0tKejd5NVU4c2NrdW1hUlBXNUxkelBQXzlnTmFHU3cwUXEzS0NwLU4weUxHcmVOVFUwVWgwdzhSNXdIZzU3eGs5elIzT2hJUjRCdUwzM1NkODcySTI4QkF0M1owSG1LcmJpRUVC?oc=5\" target=\"_blank\"&gt;アマゾンのLeo衛星展開が停滞：軌道上431基、スターリンクに1万1千基超の差&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTWVNYWcyN0tKejd5NVU4c2NrdW1hUlBXNUxkelBQXzlnTmFHU3cwUXEzS0NwLU4weUxHcmVOVFUwVWgwdzhSNXdIZzU3eGs5elIzT2hJUjRCdUwzM1NkODcySTI4QkF0M1owSG1LcmJpRUVC?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン、プライム特典を家族と共有「Amazonファミリー」",
-      "publisherName": "Impress Watch",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmNjB5QUlNRnIxaURxREtnOTdXMFd0X0o5U1Ztazh6MFpEY3M2SnF4YWxEeW5VcjVnd2N1dEk5NkJ1ZGJXY2ZEMmpQeWp1eXFhTnUtY0ljbDVTU1ZsSUdsQzJja18?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmNjB5QUlNRnIxaURxREtnOTdXMFd0X0o5U1Ztazh6MFpEY3M2SnF4YWxEeW5VcjVnd2N1dEk5NkJ1ZGJXY2ZEMmpQeWp1eXFhTnUtY0ljbDVTU1ZsSUdsQzJja18?oc=5\" target=\"_blank\"&gt;アマゾン、プライム特典を家族と共有「Amazonファミリー」&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmNjB5QUlNRnIxaURxREtnOTdXMFd0X0o5U1Ztazh6MFpEY3M2SnF4YWxEeW5VcjVnd2N1dEk5NkJ1ZGJXY2ZEMmpQeWp1eXFhTnUtY0ljbDVTU1ZsSUdsQzJja18?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "【COP31決裂】失望乗り越え対策強化を 化石燃料からの脱却が重要 地球環境戦略研究機関気候変動ユニット・リサーチディレクター 田村堅太郎",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-27T00:50:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHNE0xZGFaTDZ2MDVIdnJxbnJGXzhUMmxkQWI4MVdheXdKUGVld2lERnFaZTltb2cyRjFwWmM4WTlxYUdKTF9wZHJDU2VVQW9VTXk2R2E4LXR6U3lONGx0RmpvemxqVmY1WTJZ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBHNE0xZGFaTDZ2MDVIdnJxbnJGXzhUMmxkQWI4MVdheXdKUGVld2lERnFaZTltb2cyRjFwWmM4WTlxYUdKTF9wZHJDU2VVQW9VTXk2R2E4LXR6U3lONGx0RmpvemxqVmY1WTJZ?oc=5\" target=\"_blank\"&gt;【COP31決裂】失望乗り越え対策強化を 化石燃料からの脱却が重要 地球環境戦略研究機関気候変動ユニット・リサーチディレクター 田村堅太郎&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHNE0xZGFaTDZ2MDVIdnJxbnJGXzhUMmxkQWI4MVdheXdKUGVld2lERnFaZTltb2cyRjFwWmM4WTlxYUdKTF9wZHJDU2VVQW9VTXk2R2E4LXR6U3lONGx0RmpvemxqVmY1WTJZ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "ビストラとＸエナジー、米原発の共同開発契約 アマゾンが電力購入",
-      "publisherName": "Reuters",
-      "publishedAt": "2026-12-22T04:24:46.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUNkeGFfZUZuNHYzczBVcGhNRVVGbng3YlY5Ui1kQVhjUng1UWNRWFYxSTJNVmVSekFRNUc4WmlzZXRyTUZVY3o2RHR0OVZ2TjBJNVdFblNCcTRmREhYUzZhRTEwMFhidlBzSTBVSWJRQXRRZEtCWWtsRmFPT1FYRzB4RWZiN2NpWE5hRVJB?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUNkeGFfZUZuNHYzczBVcGhNRVVGbng3YlY5Ui1kQVhjUng1UWNRWFYxSTJNVmVSekFRNUc4WmlzZXRyTUZVY3o2RHR0OVZ2TjBJNVdFblNCcTRmREhYUzZhRTEwMFhidlBzSTBVSWJRQXRRZEtCWWtsRmFPT1FYRzB4RWZiN2NpWE5hRVJB?oc=5\" target=\"_blank\"&gt;ビストラとＸエナジー、米原発の共同開発契約 アマゾンが電力購入&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Reuters&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUNkeGFfZUZuNHYzczBVcGhNRVVGbng3YlY5Ui1kQVhjUng1UWNRWFYxSTJNVmVSekFRNUc4WmlzZXRyTUZVY3o2RHR0OVZ2TjBJNVdFblNCcTRmREhYUzZhRTEwMFhidlBzSTBVSWJRQXRRZEtCWWtsRmFPT1FYRzB4RWZiN2NpWE5hRVJB?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "日本海側で大雪の恐れ 東―西日本、警戒呼びかけ",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T23:18:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44REt3emJjRDBOUzh6ZU5wRjBqYl9La2p1M0F3UzMzNFJRX0kwdEhKcWVFVkJ6akhiekJ2eVFFa2JWbjVEX09GZmdLMmdvdE9kQ05xTUNFRUFjbXduZFNCX0xldUZzM3J4QUFj?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE44REt3emJjRDBOUzh6ZU5wRjBqYl9La2p1M0F3UzMzNFJRX0kwdEhKcWVFVkJ6akhiekJ2eVFFa2JWbjVEX09GZmdLMmdvdE9kQ05xTUNFRUFjbXduZFNCX0xldUZzM3J4QUFj?oc=5\" target=\"_blank\"&gt;日本海側で大雪の恐れ 東―西日本、警戒呼びかけ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44REt3emJjRDBOUzh6ZU5wRjBqYl9La2p1M0F3UzMzNFJRX0kwdEhKcWVFVkJ6akhiekJ2eVFFa2JWbjVEX09GZmdLMmdvdE9kQ05xTUNFRUFjbXduZFNCX0xldUZzM3J4QUFj?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン、AIエージェントの「Instinct」からショッピング可能に",
-      "publisherName": "Impress Watch",
-      "publishedAt": "2026-12-22T06:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTmJTb2xLVzU3QVBWZy1NTXRmd2lPRGVSZEhyejcxVWhkbVRWUUo0Q1dYZHZqYV9xOFp3RWl3MzJDRlBjcTVHaE9KN1dFNHJjZktoUXNmM3VydFdZZmNHb3lCeGQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTmJTb2xLVzU3QVBWZy1NTXRmd2lPRGVSZEhyejcxVWhkbVRWUUo0Q1dYZHZqYV9xOFp3RWl3MzJDRlBjcTVHaE9KN1dFNHJjZktoUXNmM3VydFdZZmNHb3lCeGQ?oc=5\" target=\"_blank\"&gt;アマゾン、AIエージェントの「Instinct」からショッピング可能に&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTmJTb2xLVzU3QVBWZy1NTXRmd2lPRGVSZEhyejcxVWhkbVRWUUo0Q1dYZHZqYV9xOFp3RWl3MzJDRlBjcTVHaE9KN1dFNHJjZktoUXNmM3VydFdZZmNHb3lCeGQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン、プライム特典を家族と共有「Amazonファミリー」（Impress Watch）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2hVUm9fSUZwYjZ3akh4Mm1uWVJjWTFEZV9HYk5GWm5SZ0pmeHNjelV5N2VGaHRLNDhMLWwwQUM4SFI2bUFVWkZEWkotbE55cWVoSFBDMFFWTUVWc3VsQ2gtaDFlQWRhTTg2d2V3bkNGX2lhZHJNUGk1eWllR28?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2hVUm9fSUZwYjZ3akh4Mm1uWVJjWTFEZV9HYk5GWm5SZ0pmeHNjelV5N2VGaHRLNDhMLWwwQUM4SFI2bUFVWkZEWkotbE55cWVoSFBDMFFWTUVWc3VsQ2gtaDFlQWRhTTg2d2V3bkNGX2lhZHJNUGk1eWllR28?oc=5\" target=\"_blank\"&gt;アマゾン、プライム特典を家族と共有「Amazonファミリー」（Impress Watch）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2hVUm9fSUZwYjZ3akh4Mm1uWVJjWTFEZV9HYk5GWm5SZ0pmeHNjelV5N2VGaHRLNDhMLWwwQUM4SFI2bUFVWkZEWkotbE55cWVoSFBDMFFWTUVWc3VsQ2gtaDFlQWRhTTg2d2V3bkNGX2lhZHJNUGk1eWllR28?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始",
-      "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-23T16:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSUprMFdib20zSVNfaFI2bDA4MFlic2Jna2FXWllUSXdfUU5jaldwMUYyY25HNV94dzBscV80T0gyeHRuMThVS09ZbVk3aFBUYk80Ykg1NTUzSWJJVWF2SGd2dTc1V2lCU0w0V3kzU3p4LVJ3?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSUprMFdib20zSVNfaFI2bDA4MFlic2Jna2FXWllUSXdfUU5jaldwMUYyY25HNV94dzBscV80T0gyeHRuMThVS09ZbVk3aFBUYk80Ykg1NTUzSWJJVWF2SGd2dTc1V2lCU0w0V3kzU3p4LVJ3?oc=5\" target=\"_blank\"&gt;アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSUprMFdib20zSVNfaFI2bDA4MFlic2Jna2FXWllUSXdfUU5jaldwMUYyY25HNV94dzBscV80T0gyeHRuMThVS09ZbVk3aFBUYk80Ykg1NTUzSWJJVWF2SGd2dTc1V2lCU0w0V3kzU3p4LVJ3?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "金正恩氏、地方振興に注力 温室農場や食品工場視察",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T23:52:24.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11azNRX0FsemJXVzZpcTQ3ZjNwdUREXzlFWEkwRWVCMDJPQmtOdlR0eURSa0lJZkpXZjU3SEY1d3h3SDZMd3BjMzZ3VU9vUzR3UmJ5MHhsOHNUb3U4Q09EX0ZvcmYwTmNfWFlj?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE11azNRX0FsemJXVzZpcTQ3ZjNwdUREXzlFWEkwRWVCMDJPQmtOdlR0eURSa0lJZkpXZjU3SEY1d3h3SDZMd3BjMzZ3VU9vUzR3UmJ5MHhsOHNUb3U4Q09EX0ZvcmYwTmNfWFlj?oc=5\" target=\"_blank\"&gt;金正恩氏、地方振興に注力 温室農場や食品工場視察&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11azNRX0FsemJXVzZpcTQ3ZjNwdUREXzlFWEkwRWVCMDJPQmtOdlR0eURSa0lJZkpXZjU3SEY1d3h3SDZMd3BjMzZ3VU9vUzR3UmJ5MHhsOHNUb3U4Q09EX0ZvcmYwTmNfWFlj?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "身体を動かし世界を感じる ＡＩが人間知性を凌駕する時代に 〈森田真生さん〉",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T20:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUWVkNWhhdjF5YmFyQzd6a1JhRjRQeWVpWk1VSTk5dXJ1eWhYbU1ENUlyQVEtZmliSUpkT2s3bDZCUVNmS3k3QUJ1LUpXa2YtekhYM0t5bWFhQ1NMQWtvdVFEbmxjTTd5QXBpbkRZMko?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUWVkNWhhdjF5YmFyQzd6a1JhRjRQeWVpWk1VSTk5dXJ1eWhYbU1ENUlyQVEtZmliSUpkT2s3bDZCUVNmS3k3QUJ1LUpXa2YtekhYM0t5bWFhQ1NMQWtvdVFEbmxjTTd5QXBpbkRZMko?oc=5\" target=\"_blank\"&gt;身体を動かし世界を感じる ＡＩが人間知性を凌駕する時代に 〈森田真生さん〉&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUWVkNWhhdjF5YmFyQzd6a1JhRjRQeWVpWk1VSTk5dXJ1eWhYbU1ENUlyQVEtZmliSUpkT2s3bDZCUVNmS3k3QUJ1LUpXa2YtekhYM0t5bWFhQ1NMQWtvdVFEbmxjTTd5QXBpbkRZMko?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンジャパン社長 ジャスパー・チャンのポッドキャスト、第4回ゲストは漫画編集者・林 士平氏",
+      "title": "AmazonのPrime Video（プライム・ビデオ）2027年1月に楽しめる新着配信コンテンツ",
       "publisherName": "About Amazon Japan",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONXljVjdhUUltZE1pNlFQRk5IRFQ5SFpfNkR6WUtTMmNsdG1VQXBfcG8tVjBLS0xyeWlXU3BjM3NqSWVuNS1SOU1CbmJpVHA5RlNBNkNzdDVqd2stMFc3ZmMyMWRJZXRGeEhKdW9yYVFPUUR0dHpULTk0YjRMSEpYeEFYOU9XcjVONEE?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxONXljVjdhUUltZE1pNlFQRk5IRFQ5SFpfNkR6WUtTMmNsdG1VQXBfcG8tVjBLS0xyeWlXU3BjM3NqSWVuNS1SOU1CbmJpVHA5RlNBNkNzdDVqd2stMFc3ZmMyMWRJZXRGeEhKdW9yYVFPUUR0dHpULTk0YjRMSEpYeEFYOU9XcjVONEE?oc=5\" target=\"_blank\"&gt;アマゾンジャパン社長 ジャスパー・チャンのポッドキャスト、第4回ゲストは漫画編集者・林 士平氏&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;About Amazon Japan&lt;/font&gt;",
+      "publishedAt": "2026-12-25T00:56:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajkxMlNFeHRLU0FWY0dDMjltM084b2hZOXlfRzVoX1lKWE5uMjJPNGJCTW03bXEyVEY2ZzhidldzX05kMEhYTDZ5dDVXaldqeW9EdlRYR0dvVjJlUVdNZl9haFFhMlZ1TjBXSEluMjdzaXRXcC1xUGtNS3V2QU5iYmNSQ04yZ2NocllIaVVVQ3VBbXc?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNajkxMlNFeHRLU0FWY0dDMjltM084b2hZOXlfRzVoX1lKWE5uMjJPNGJCTW03bXEyVEY2ZzhidldzX05kMEhYTDZ5dDVXaldqeW9EdlRYR0dvVjJlUVdNZl9haFFhMlZ1TjBXSEluMjdzaXRXcC1xUGtNS3V2QU5iYmNSQ04yZ2NocllIaVVVQ3VBbXc?oc=5\" target=\"_blank\"&gt;AmazonのPrime Video（プライム・ビデオ）2027年1月に楽しめる新着配信コンテンツ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;About Amazon Japan&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONXljVjdhUUltZE1pNlFQRk5IRFQ5SFpfNkR6WUtTMmNsdG1VQXBfcG8tVjBLS0xyeWlXU3BjM3NqSWVuNS1SOU1CbmJpVHA5RlNBNkNzdDVqd2stMFc3ZmMyMWRJZXRGeEhKdW9yYVFPUUR0dHpULTk0YjRMSEpYeEFYOU9XcjVONEE?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "防衛費43兆円から66.3兆円へ大幅増 党内世論を形成した自民国防族重鎮〈政界探見〉",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Nc01Qc0JiWXp2T25LbVV4WGV3RHgyNTd0T0N2ZzV0YXJzV1AxVGx1M0F1bEppaDFPbEoybEtXVTQzLUlaMnFRRHBTa1BuMlZZMk8yZ25uUGFEeUxSdDhCYmxaQUtWVVVDM2JlUzJ5OEY?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5Nc01Qc0JiWXp2T25LbVV4WGV3RHgyNTd0T0N2ZzV0YXJzV1AxVGx1M0F1bEppaDFPbEoybEtXVTQzLUlaMnFRRHBTa1BuMlZZMk8yZ25uUGFEeUxSdDhCYmxaQUtWVVVDM2JlUzJ5OEY?oc=5\" target=\"_blank\"&gt;防衛費43兆円から66.3兆円へ大幅増 党内世論を形成した自民国防族重鎮〈政界探見〉&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Nc01Qc0JiWXp2T25LbVV4WGV3RHgyNTd0T0N2ZzV0YXJzV1AxVGx1M0F1bEppaDFPbEoybEtXVTQzLUlaMnFRRHBTa1BuMlZZMk8yZ25uUGFEeUxSdDhCYmxaQUtWVVVDM2JlUzJ5OEY?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "衛星40機喪失も120回のロケット大量発注 アマゾンが衛星通信網の拡大を急ぐ理由",
-      "publisherName": "Impress Watch",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dFYtd3RCYnFtSW5CaHR4R3gybG9GUWc1YnRPOWNiQnUtWjEwbTRfSkRqNnpTeHZ0TnZiUTRucEd2aHpmay00dGJXMDJhNzBhQTFKZGVZNzZWcUFuMzlBaEV0VkViQQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dFYtd3RCYnFtSW5CaHR4R3gybG9GUWc1YnRPOWNiQnUtWjEwbTRfSkRqNnpTeHZ0TnZiUTRucEd2aHpmay00dGJXMDJhNzBhQTFKZGVZNzZWcUFuMzlBaEV0VkViQQ?oc=5\" target=\"_blank\"&gt;衛星40機喪失も120回のロケット大量発注 アマゾンが衛星通信網の拡大を急ぐ理由&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dFYtd3RCYnFtSW5CaHR4R3gybG9GUWc1YnRPOWNiQnUtWjEwbTRfSkRqNnpTeHZ0TnZiUTRucEd2aHpmay00dGJXMDJhNzBhQTFKZGVZNzZWcUFuMzlBaEV0VkViQQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンとアルファベットのアンソロピックへの5,750億ドル投資がビッグテック決算を揺るがす",
-      "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-22T12:55:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZ3ZSUmx4eGFwM0daX2g1YS1oQ1ZPS3pMZEEyX1h2Y2VZVy04QU1hZVpmbHlUcEwxeWRpbDZnNUFuYkFkVllRczFuQUZMcUhncl82UjR2SldXUGJoNktydDFRWXJraWhnVE5qaXo3TFFiMjRr?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZ3ZSUmx4eGFwM0daX2g1YS1oQ1ZPS3pMZEEyX1h2Y2VZVy04QU1hZVpmbHlUcEwxeWRpbDZnNUFuYkFkVllRczFuQUZMcUhncl82UjR2SldXUGJoNktydDFRWXJraWhnVE5qaXo3TFFiMjRr?oc=5\" target=\"_blank\"&gt;アマゾンとアルファベットのアンソロピックへの5,750億ドル投資がビッグテック決算を揺るがす&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZ3ZSUmx4eGFwM0daX2g1YS1oQ1ZPS3pMZEEyX1h2Y2VZVy04QU1hZVpmbHlUcEwxeWRpbDZnNUFuYkFkVllRczFuQUZMcUhncl82UjR2SldXUGJoNktydDFRWXJraWhnVE5qaXo3TFFiMjRr?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾンで「Vポイント」が利用可能に 三井住友カードで最大1.6%還元",
-      "publisherName": "Impress Watch",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xR1JodUk5N2x5WEVLTm1ITGhHMmtuREpZX1FwdUZGT1FJb1hUSVZvb29EVndHaTZfZnZ5UmI0SDFWYUhfUjg2eDBJUUlfMVVfc19zWWtwblFqMTd2VGpIR1BNcGg?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xR1JodUk5N2x5WEVLTm1ITGhHMmtuREpZX1FwdUZGT1FJb1hUSVZvb29EVndHaTZfZnZ5UmI0SDFWYUhfUjg2eDBJUUlfMVVfc19zWWtwblFqMTd2VGpIR1BNcGg?oc=5\" target=\"_blank\"&gt;アマゾンで「Vポイント」が利用可能に 三井住友カードで最大1.6%還元&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xR1JodUk5N2x5WEVLTm1ITGhHMmtuREpZX1FwdUZGT1FJb1hUSVZvb29EVndHaTZfZnZ5UmI0SDFWYUhfUjg2eDBJUUlfMVVfc19zWWtwblFqMTd2VGpIR1BNcGg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajkxMlNFeHRLU0FWY0dDMjltM084b2hZOXlfRzVoX1lKWE5uMjJPNGJCTW03bXEyVEY2ZzhidldzX05kMEhYTDZ5dDVXaldqeW9EdlRYR0dvVjJlUVdNZl9haFFhMlZ1TjBXSEluMjdzaXRXcC1xUGtNS3V2QU5iYmNSQ04yZ2NocllIaVVVQ3VBbXc?oc=5",
       "articleId": ""
     },
     {
@@ -355,6 +45,286 @@
       "articleId": ""
     },
     {
+      "title": "ネットスーパー普及道半ば、生鮮管理課題 Amazonは日本で自前展開に",
+      "publisherName": "日本経済新聞",
+      "publishedAt": "2026-12-25T20:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQlg3Q3pQc2pHMlpWc09QLUxaajd5RHEzZjF6MjZWdjJ2VlBJc2lycWhFVnBRYzBvV3ZiUG91V0pVMWFoNGVQZGdmRHJneDJQVVlmakJkNGZxU2RITnpBSFRfeVRWVEZyUlNTSA?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQlg3Q3pQc2pHMlpWc09QLUxaajd5RHEzZjF6MjZWdjJ2VlBJc2lycWhFVnBRYzBvV3ZiUG91V0pVMWFoNGVQZGdmRHJneDJQVVlmakJkNGZxU2RITnpBSFRfeVRWVEZyUlNTSA?oc=5\" target=\"_blank\"&gt;ネットスーパー普及道半ば、生鮮管理課題 Amazonは日本で自前展開に&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;日本経済新聞&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQlg3Q3pQc2pHMlpWc09QLUxaajd5RHEzZjF6MjZWdjJ2VlBJc2lycWhFVnBRYzBvV3ZiUG91V0pVMWFoNGVQZGdmRHJneDJQVVlmakJkNGZxU2RITnpBSFRfeVRWVEZyUlNTSA?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能？",
+      "publisherName": "ライブドアニュース",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4cldBUVFQZUF4SXRUUzUzRGVSWmcwUmhnQzJnSnFRaXhxYW41MWcxaV9SaWxzZW8wRVA0cWFhdXlLa3p2YThneXhpcWlWVVJVU04xWTNRanBWVF9XQTVr?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4cldBUVFQZUF4SXRUUzUzRGVSWmcwUmhnQzJnSnFRaXhxYW41MWcxaV9SaWxzZW8wRVA0cWFhdXlLa3p2YThneXhpcWlWVVJVU04xWTNRanBWVF9XQTVr?oc=5\" target=\"_blank\"&gt;【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能？&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ライブドアニュース&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4cldBUVFQZUF4SXRUUzUzRGVSWmcwUmhnQzJnSnFRaXhxYW41MWcxaV9SaWxzZW8wRVA0cWFhdXlLa3p2YThneXhpcWlWVVJVU04xWTNRanBWVF9XQTVr?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "50%オフも！Amazonタイムセールで「ミニキノコライト」や「アウトドアチェア」が今ならお買い得ですよ",
+      "publisherName": "ROOMIE（ルーミー）",
+      "publishedAt": "2026-12-25T01:00:48.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iT293MGt1TkN5NWxGbUY0RjJ3bGZWMktPc0g2Wkh2b2lrLUNpa3F2dUhkZ3gtbDZhcXl0cG1KODZubU5aS1dhZkJoUnE4SFk?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iT293MGt1TkN5NWxGbUY0RjJ3bGZWMktPc0g2Wkh2b2lrLUNpa3F2dUhkZ3gtbDZhcXl0cG1KODZubU5aS1dhZkJoUnE4SFk?oc=5\" target=\"_blank\"&gt;50%オフも！Amazonタイムセールで「ミニキノコライト」や「アウトドアチェア」が今ならお買い得ですよ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ROOMIE（ルーミー）&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iT293MGt1TkN5NWxGbUY0RjJ3bGZWMktPc0g2Wkh2b2lrLUNpa3F2dUhkZ3gtbDZhcXl0cG1KODZubU5aS1dhZkJoUnE4SFk?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "Amazon、年始のお得なセール「Amazon 初売り」を2027年1月3日（日）から5日間開催",
+      "publisherName": "About Amazon Japan",
+      "publishedAt": "2026-12-27T03:00:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaMXI2cTlnR0FZV2lkYnZFbndNYTMwU2lSd0txc2k2OEtDbjV6anZ0SjhqNEg1REhRVkFIdFUtX1pTb2tjOXBpRGdYd2RlRDNLdmpOdWRObTZGV0lLWFE5N01rODR0ZlA1UjBjZFEwQ0podw?oc=5",
+      "snippet": "&lt;ol&gt;&lt;li&gt;&lt;a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBaMXI2cTlnR0FZV2lkYnZFbndNYTMwU2lSd0txc2k2OEtDbjV6anZ0SjhqNEg1REhRVkFIdFUtX1pTb2tjOXBpRGdYd2RlRDNLdmpOdWRObTZGV0lLWFE5N01rODR0ZlA1UjBjZFEwQ0podw?oc=5\" target=\"_blank\"&gt;Amazon、年始のお得なセール「Amazon 初売り」を2027年1月3日（日）から5日間開催&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;About Amazon Japan&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1lU2pxc3kwOWVUbHhJQ01lRUFXLXhieXdwZkl2RWw4TFJlSUdzTlgxVXBUQVBfSks3eGxyejAzMFlPcjhfd29yQmFLN01yb1JyRTJ4c19yM290V2UxNmJHQWdTQnNzQWxNM0FoRkNpeW9RN042RWI1c3pMb2ZRRjg?oc=5\" target=\"_blank\"&gt;「Amazon 初売り」1月3日9時から 福袋やポイントアップキャンペーンも（ケータイ Watch）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMVUdza1JrUkVwM0F3N3BXR3dsaTAxNE1wNHlCLUtlZXJzUUR0V0diMF9SMjBUSURaUUZ3RkpyblNWTzM1TzBlNDBwaFNaNzdQTjZj?oc=5\" target=\"_blank\"&gt;Amazon初売り2027、1月3日9時から5日間。福袋と最大5,000ポイント上乗せ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ゴリミー&lt;/font&gt;&lt;/li&gt;&lt;/ol&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaMXI2cTlnR0FZV2lkYnZFbndNYTMwU2lSd0txc2k2OEtDbjV6anZ0SjhqNEg1REhRVkFIdFUtX1pTb2tjOXBpRGdYd2RlRDNLdmpOdWRObTZGV0lLWFE5N01rODR0ZlA1UjBjZFEwQ0podw?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "2026年に大規模削減の米企業、株価は明暗―アマゾン17%高、ナイキはほぼ半減",
+      "publisherName": "財経新聞",
+      "publishedAt": "2026-12-24T15:20:25.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcHVRR3FhUmFJNzVHTUYxeUo1a2VUbXNtemludVJ6ZzVpYm52OXMwYVpqYzlFeU1XV3NmYVRiWmZEOU5fakFjYTkzZlJTMEU3cVlmbUNXQTlPd2lzQkJsQUl3SdIBaEFVX3lxTFA2XzVWS25LXzJCSGVPMzJZdzBLQ1otNVpEaEZwdk9yMTlidEZHa2tWUzJUVzZub09VckhJT0d2SXYta0FuTFpVLXcwXzQ1OWs3bWxsRmRvQ0NUUm5YVnpxVGV3U3NBN2ho?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcHVRR3FhUmFJNzVHTUYxeUo1a2VUbXNtemludVJ6ZzVpYm52OXMwYVpqYzlFeU1XV3NmYVRiWmZEOU5fakFjYTkzZlJTMEU3cVlmbUNXQTlPd2lzQkJsQUl3SdIBaEFVX3lxTFA2XzVWS25LXzJCSGVPMzJZdzBLQ1otNVpEaEZwdk9yMTlidEZHa2tWUzJUVzZub09VckhJT0d2SXYta0FuTFpVLXcwXzQ1OWs3bWxsRmRvQ0NUUm5YVnpxVGV3U3NBN2ho?oc=5\" target=\"_blank\"&gt;2026年に大規模削減の米企業、株価は明暗―アマゾン17%高、ナイキはほぼ半減&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;財経新聞&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcHVRR3FhUmFJNzVHTUYxeUo1a2VUbXNtemludVJ6ZzVpYm52OXMwYVpqYzlFeU1XV3NmYVRiWmZEOU5fakFjYTkzZlJTMEU3cVlmbUNXQTlPd2lzQkJsQUl3SdIBaEFVX3lxTFA2XzVWS25LXzJCSGVPMzJZdzBLQ1otNVpEaEZwdk9yMTlidEZHa2tWUzJUVzZub09VckhJT0d2SXYta0FuTFpVLXcwXzQ1OWs3bWxsRmRvQ0NUUm5YVnpxVGV3U3NBN2ho?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン「Prime Video」、27年1月の新着は「マリオ」新作映画や「映画ラストマン」 那須川天心の再起戦など",
+      "publisherName": "ケータイ Watch",
+      "publishedAt": "2026-12-25T01:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReHRlUnA2MlZJaGJIZG05OHZjcnkyT3J3MEY1RS1uNGVWeUc5ZjJ5NE5hY01OZ2t3N3FWd0RxUFJ2blFzTG1ES1laMXViV2VLc3BwbUtjWEh1V25HN0NQYU9SS1ZJM1U?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReHRlUnA2MlZJaGJIZG05OHZjcnkyT3J3MEY1RS1uNGVWeUc5ZjJ5NE5hY01OZ2t3N3FWd0RxUFJ2blFzTG1ES1laMXViV2VLc3BwbUtjWEh1V25HN0NQYU9SS1ZJM1U?oc=5\" target=\"_blank\"&gt;アマゾン「Prime Video」、27年1月の新着は「マリオ」新作映画や「映画ラストマン」 那須川天心の再起戦など&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ケータイ Watch&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReHRlUnA2MlZJaGJIZG05OHZjcnkyT3J3MEY1RS1uNGVWeUc5ZjJ5NE5hY01OZ2t3N3FWd0RxUFJ2blFzTG1ES1laMXViV2VLc3BwbUtjWEh1V25HN0NQYU9SS1ZJM1U?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンの電子書籍読み放題「Kindle+」が最初の3カ月99円 1月4日まで",
+      "publisherName": "Forbes JAPAN",
+      "publishedAt": "2026-12-26T08:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aNFN1UWhwVDZOOEN6bWFkdWRqUU1tZEdMSThDalZaRENGRHl4VHpyOUhvNXVWcFJnSTktVXY4YUN6dGZqNFVOYW84NkVKbEt1NzU2bVJuQ0VrQQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aNFN1UWhwVDZOOEN6bWFkdWRqUU1tZEdMSThDalZaRENGRHl4VHpyOUhvNXVWcFJnSTktVXY4YUN6dGZqNFVOYW84NkVKbEt1NzU2bVJuQ0VrQQ?oc=5\" target=\"_blank\"&gt;アマゾンの電子書籍読み放題「Kindle+」が最初の3カ月99円 1月4日まで&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Forbes JAPAN&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aNFN1UWhwVDZOOEN6bWFkdWRqUU1tZEdMSThDalZaRENGRHl4VHpyOUhvNXVWcFJnSTktVXY4YUN6dGZqNFVOYW84NkVKbEt1NzU2bVJuQ0VrQQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放",
+      "publisherName": "Reuters",
+      "publishedAt": "2026-12-21T23:56:42.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5\" target=\"_blank\"&gt;アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Reuters&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RaUdGUUtLVW95RXlvVmR3dTJHbnVURERHWUxpdDBjN1dCbk9vMTVoeGVqR29iaEcxT2RlQ1VqY2owQVdZdGxFMUQzNS14eHBTM1JMLXFxdW1PdjBiUVc5aUhNVnk5YzNqcW83RnhWM1p6aVJwRVdnTVU2RS1RSGc?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンのLeo衛星展開が停滞：軌道上431基、スターリンクに1万1千基超の差",
+      "publisherName": "BigGo ファイナンス",
+      "publishedAt": "2026-12-26T08:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTWVNYWcyN0tKejd5NVU4c2NrdW1hUlBXNUxkelBQXzlnTmFHU3cwUXEzS0NwLU4weUxHcmVOVFUwVWgwdzhSNXdIZzU3eGs5elIzT2hJUjRCdUwzM1NkODcySTI4QkF0M1owSG1LcmJpRUVC?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTWVNYWcyN0tKejd5NVU4c2NrdW1hUlBXNUxkelBQXzlnTmFHU3cwUXEzS0NwLU4weUxHcmVOVFUwVWgwdzhSNXdIZzU3eGs5elIzT2hJUjRCdUwzM1NkODcySTI4QkF0M1owSG1LcmJpRUVC?oc=5\" target=\"_blank\"&gt;アマゾンのLeo衛星展開が停滞：軌道上431基、スターリンクに1万1千基超の差&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTWVNYWcyN0tKejd5NVU4c2NrdW1hUlBXNUxkelBQXzlnTmFHU3cwUXEzS0NwLU4weUxHcmVOVFUwVWgwdzhSNXdIZzU3eGs5elIzT2hJUjRCdUwzM1NkODcySTI4QkF0M1owSG1LcmJpRUVC?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能？ | MBSニュース | 関西の最新ニュースを分かりやすく。",
+      "publisherName": "TBS NEWS DIG",
+      "publishedAt": "2026-12-26T02:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaGlxT1Y0Xzd6X05LMk1jM3FXM2xGZUNhTS1VNEN6WVRVbG8yWWJJVHNjVDV4NGlaRXVsQ1czLWtjQUg2NEhoMHN2a2xnVWNjS2NzWFBreFJ5QQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaGlxT1Y0Xzd6X05LMk1jM3FXM2xGZUNhTS1VNEN6WVRVbG8yWWJJVHNjVDV4NGlaRXVsQ1czLWtjQUg2NEhoMHN2a2xnVWNjS2NzWFBreFJ5QQ?oc=5\" target=\"_blank\"&gt;【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能？ | MBSニュース | 関西の最新ニュースを分かりやすく。&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;TBS NEWS DIG&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaGlxT1Y0Xzd6X05LMk1jM3FXM2xGZUNhTS1VNEN6WVRVbG8yWWJJVHNjVDV4NGlaRXVsQ1czLWtjQUg2NEhoMHN2a2xnVWNjS2NzWFBreFJ5QQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン、プライム特典を家族と共有「Amazonファミリー」",
+      "publisherName": "Impress Watch",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmNjB5QUlNRnIxaURxREtnOTdXMFd0X0o5U1Ztazh6MFpEY3M2SnF4YWxEeW5VcjVnd2N1dEk5NkJ1ZGJXY2ZEMmpQeWp1eXFhTnUtY0ljbDVTU1ZsSUdsQzJja18?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmNjB5QUlNRnIxaURxREtnOTdXMFd0X0o5U1Ztazh6MFpEY3M2SnF4YWxEeW5VcjVnd2N1dEk5NkJ1ZGJXY2ZEMmpQeWp1eXFhTnUtY0ljbDVTU1ZsSUdsQzJja18?oc=5\" target=\"_blank\"&gt;アマゾン、プライム特典を家族と共有「Amazonファミリー」&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmNjB5QUlNRnIxaURxREtnOTdXMFd0X0o5U1Ztazh6MFpEY3M2SnF4YWxEeW5VcjVnd2N1dEk5NkJ1ZGJXY2ZEMmpQeWp1eXFhTnUtY0ljbDVTU1ZsSUdsQzJja18?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道",
+      "publisherName": "BigGo ファイナンス",
+      "publishedAt": "2026-12-26T15:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42eldjbUU4RFg2R3NrZUQyM09zVmNDdXEtTWIwcWRldl9MM1gwR2tIZGI3eXJ0U1U5Nnkzdm4xMnhHZmlyd29VS0dIckhDcTEtNTlGOTdrUGZkZmVLaTlLaHNUYllvNzVVd05wcl91cmxRU2tv?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE42eldjbUU4RFg2R3NrZUQyM09zVmNDdXEtTWIwcWRldl9MM1gwR2tIZGI3eXJ0U1U5Nnkzdm4xMnhHZmlyd29VS0dIckhDcTEtNTlGOTdrUGZkZmVLaTlLaHNUYllvNzVVd05wcl91cmxRU2tv?oc=5\" target=\"_blank\"&gt;アマゾンCEOアンディ・ジャシー氏、OpenAI題材の映画『Artificial』の配給中止を自ら指示＝WSJ報道&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42eldjbUU4RFg2R3NrZUQyM09zVmNDdXEtTWIwcWRldl9MM1gwR2tIZGI3eXJ0U1U5Nnkzdm4xMnhHZmlyd29VS0dIckhDcTEtNTlGOTdrUGZkZmVLaTlLaHNUYllvNzVVd05wcl91cmxRU2tv?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能?（MBSニュース）",
+      "publisherName": "Yahoo!ニュース",
+      "publishedAt": "2026-12-26T02:00:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc3FwV1BPVDA1enNCZk5uQ1pLVFp4b3JpZjVPQmRFQUhBV25sZVMyenI2OGo5U29sdEx5VlpnWDZVZ19fZU9mVjd4LUJhY3I3RXYzWC12N3hUcFN4TFZqOUY1QmFJM1ZlU1ZCWW0zUmpuX1h4TUVoa2FsVWJOZEU?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc3FwV1BPVDA1enNCZk5uQ1pLVFp4b3JpZjVPQmRFQUhBV25sZVMyenI2OGo5U29sdEx5VlpnWDZVZ19fZU9mVjd4LUJhY3I3RXYzWC12N3hUcFN4TFZqOUY1QmFJM1ZlU1ZCWW0zUmpuX1h4TUVoa2FsVWJOZEU?oc=5\" target=\"_blank\"&gt;【関西最大のアマゾン巨大倉庫】物流拠点の新設から見える“物流危機”「ドライバー不足」「再配達で宅配ブルー」年間50億個超の荷物いかに捌くか…自動運転輸送は実現可能?（MBSニュース）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc3FwV1BPVDA1enNCZk5uQ1pLVFp4b3JpZjVPQmRFQUhBV25sZVMyenI2OGo5U29sdEx5VlpnWDZVZ19fZU9mVjd4LUJhY3I3RXYzWC12N3hUcFN4TFZqOUY1QmFJM1ZlU1ZCWW0zUmpuX1h4TUVoa2FsVWJOZEU?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "Amazon のホームセキュリティブランドRing、神奈川県藤沢市と防犯ドアホンを活用した防犯対策の実証実験に関する協定を締結",
+      "publisherName": "PR TIMES",
+      "publishedAt": "2026-12-25T05:00:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNkVjNkd0R2J1UzdWN3JWWlg3eEExMkdCOHlOZDRzd0xxbFRnY3dpeXEtTE9wNDg5NVFWZ0JWZy1zZlprR3p1bFFsbDB6WmwwbFc5ODRtQmFfUHU0RTVyaUhxSE9INjVTUy00?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNkVjNkd0R2J1UzdWN3JWWlg3eEExMkdCOHlOZDRzd0xxbFRnY3dpeXEtTE9wNDg5NVFWZ0JWZy1zZlprR3p1bFFsbDB6WmwwbFc5ODRtQmFfUHU0RTVyaUhxSE9INjVTUy00?oc=5\" target=\"_blank\"&gt;Amazon のホームセキュリティブランドRing、神奈川県藤沢市と防犯ドアホンを活用した防犯対策の実証実験に関する協定を締結&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;PR TIMES&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNkVjNkd0R2J1UzdWN3JWWlg3eEExMkdCOHlOZDRzd0xxbFRnY3dpeXEtTE9wNDg5NVFWZ0JWZy1zZlprR3p1bFFsbDB6WmwwbFc5ODRtQmFfUHU0RTVyaUhxSE9INjVTUy00?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "AIG、AWS を推奨クラウドプロバイダーに選定",
+      "publisherName": "PR TIMES",
+      "publishedAt": "2026-12-23T16:50:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTFp3NUJ1d3lORUdVNUY5NWpCcmN0OGkyanJ4TDRlSjRFU1Nlc0RQWnpaTWRKN3dsS0lNLUlKeUlvU2FIakN2eDF1eU4zNHUyYUMzUE1MQUdJMWNwSS1Na0gtWGVEcFFLWFV3?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTFp3NUJ1d3lORUdVNUY5NWpCcmN0OGkyanJ4TDRlSjRFU1Nlc0RQWnpaTWRKN3dsS0lNLUlKeUlvU2FIakN2eDF1eU4zNHUyYUMzUE1MQUdJMWNwSS1Na0gtWGVEcFFLWFV3?oc=5\" target=\"_blank\"&gt;AIG、AWS を推奨クラウドプロバイダーに選定&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;PR TIMES&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTFp3NUJ1d3lORUdVNUY5NWpCcmN0OGkyanJ4TDRlSjRFU1Nlc0RQWnpaTWRKN3dsS0lNLUlKeUlvU2FIakN2eDF1eU4zNHUyYUMzUE1MQUdJMWNwSS1Na0gtWGVEcFFLWFV3?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "「Amazon 初売り」1月3日9時から 福袋やポイントアップキャンペーンも",
+      "publisherName": "ケータイ Watch",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XWDFuTDJEREs2ZHZ0TlBZLTloRWZvMHE2a1lqeEJVZ0F2Ukx1b1Y2LUQyd1h6XzBJR1M2NERSQ0MwUW5uOHo5NlEwOGRvRm5oSWdwOGIwWkFLODVtWVNUV1QzTldXNGM?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XWDFuTDJEREs2ZHZ0TlBZLTloRWZvMHE2a1lqeEJVZ0F2Ukx1b1Y2LUQyd1h6XzBJR1M2NERSQ0MwUW5uOHo5NlEwOGRvRm5oSWdwOGIwWkFLODVtWVNUV1QzTldXNGM?oc=5\" target=\"_blank\"&gt;「Amazon 初売り」1月3日9時から 福袋やポイントアップキャンペーンも&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ケータイ Watch&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XWDFuTDJEREs2ZHZ0TlBZLTloRWZvMHE2a1lqeEJVZ0F2Ukx1b1Y2LUQyd1h6XzBJR1M2NERSQ0MwUW5uOHo5NlEwOGRvRm5oSWdwOGIwWkFLODVtWVNUV1QzTldXNGM?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン、プライム特典を家族と共有「Amazonファミリー」（Impress Watch）",
+      "publisherName": "Yahoo!ニュース",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2hVUm9fSUZwYjZ3akh4Mm1uWVJjWTFEZV9HYk5GWm5SZ0pmeHNjelV5N2VGaHRLNDhMLWwwQUM4SFI2bUFVWkZEWkotbE55cWVoSFBDMFFWTUVWc3VsQ2gtaDFlQWRhTTg2d2V3bkNGX2lhZHJNUGk1eWllR28?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2hVUm9fSUZwYjZ3akh4Mm1uWVJjWTFEZV9HYk5GWm5SZ0pmeHNjelV5N2VGaHRLNDhMLWwwQUM4SFI2bUFVWkZEWkotbE55cWVoSFBDMFFWTUVWc3VsQ2gtaDFlQWRhTTg2d2V3bkNGX2lhZHJNUGk1eWllR28?oc=5\" target=\"_blank\"&gt;アマゾン、プライム特典を家族と共有「Amazonファミリー」（Impress Watch）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2hVUm9fSUZwYjZ3akh4Mm1uWVJjWTFEZV9HYk5GWm5SZ0pmeHNjelV5N2VGaHRLNDhMLWwwQUM4SFI2bUFVWkZEWkotbE55cWVoSFBDMFFWTUVWc3VsQ2gtaDFlQWRhTTg2d2V3bkNGX2lhZHJNUGk1eWllR28?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "衛星40機喪失も120回のロケット大量発注 アマゾンが衛星通信網の拡大を急ぐ理由",
+      "publisherName": "Impress Watch",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dFYtd3RCYnFtSW5CaHR4R3gybG9GUWc1YnRPOWNiQnUtWjEwbTRfSkRqNnpTeHZ0TnZiUTRucEd2aHpmay00dGJXMDJhNzBhQTFKZGVZNzZWcUFuMzlBaEV0VkViQQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dFYtd3RCYnFtSW5CaHR4R3gybG9GUWc1YnRPOWNiQnUtWjEwbTRfSkRqNnpTeHZ0TnZiUTRucEd2aHpmay00dGJXMDJhNzBhQTFKZGVZNzZWcUFuMzlBaEV0VkViQQ?oc=5\" target=\"_blank\"&gt;衛星40機喪失も120回のロケット大量発注 アマゾンが衛星通信網の拡大を急ぐ理由&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dFYtd3RCYnFtSW5CaHR4R3gybG9GUWc1YnRPOWNiQnUtWjEwbTRfSkRqNnpTeHZ0TnZiUTRucEd2aHpmay00dGJXMDJhNzBhQTFKZGVZNzZWcUFuMzlBaEV0VkViQQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンで「Vポイント」が利用可能に 三井住友カードで最大1.6%還元",
+      "publisherName": "Impress Watch",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xR1JodUk5N2x5WEVLTm1ITGhHMmtuREpZX1FwdUZGT1FJb1hUSVZvb29EVndHaTZfZnZ5UmI0SDFWYUhfUjg2eDBJUUlfMVVfc19zWWtwblFqMTd2VGpIR1BNcGg?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xR1JodUk5N2x5WEVLTm1ITGhHMmtuREpZX1FwdUZGT1FJb1hUSVZvb29EVndHaTZfZnZ5UmI0SDFWYUhfUjg2eDBJUUlfMVVfc19zWWtwblFqMTd2VGpIR1BNcGg?oc=5\" target=\"_blank\"&gt;アマゾンで「Vポイント」が利用可能に 三井住友カードで最大1.6%還元&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xR1JodUk5N2x5WEVLTm1ITGhHMmtuREpZX1FwdUZGT1FJb1hUSVZvb29EVndHaTZfZnZ5UmI0SDFWYUhfUjg2eDBJUUlfMVVfc19zWWtwblFqMTd2VGpIR1BNcGg?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始",
+      "publisherName": "BigGo ファイナンス",
+      "publishedAt": "2026-12-23T16:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSUprMFdib20zSVNfaFI2bDA4MFlic2Jna2FXWllUSXdfUU5jaldwMUYyY25HNV94dzBscV80T0gyeHRuMThVS09ZbVk3aFBUYk80Ykg1NTUzSWJJVWF2SGd2dTc1V2lCU0w0V3kzU3p4LVJ3?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSUprMFdib20zSVNfaFI2bDA4MFlic2Jna2FXWllUSXdfUU5jaldwMUYyY25HNV94dzBscV80T0gyeHRuMThVS09ZbVk3aFBUYk80Ykg1NTUzSWJJVWF2SGd2dTc1V2lCU0w0V3kzU3p4LVJ3?oc=5\" target=\"_blank\"&gt;アマゾンの「アレクサ」がホリデーシーズンの司令塔に、生成AI版「Alexa+」が日本で展開開始&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xSUprMFdib20zSVNfaFI2bDA4MFlic2Jna2FXWllUSXdfUU5jaldwMUYyY25HNV94dzBscV80T0gyeHRuMThVS09ZbVk3aFBUYk80Ykg1NTUzSWJJVWF2SGd2dTc1V2lCU0w0V3kzU3p4LVJ3?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "卵かけごはんに合うしょうゆ開発 松本城天守をイメージした商品第1弾",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T10:22:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xcUFpSlhreXhZWmt3UkZNZnB3R1hMOUpiajdJVXZqYi1jS3RWc2Z5eEJpdXlsdlpaeXkzNzJrc1QtYy1hbHY4MDZScjFLQWpEam5hM3R4c25pamplYjBQVGlHMUlMNFJVNy00YUNpbHQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5xcUFpSlhreXhZWmt3UkZNZnB3R1hMOUpiajdJVXZqYi1jS3RWc2Z5eEJpdXlsdlpaeXkzNzJrc1QtYy1hbHY4MDZScjFLQWpEam5hM3R4c25pamplYjBQVGlHMUlMNFJVNy00YUNpbHQ?oc=5\" target=\"_blank\"&gt;卵かけごはんに合うしょうゆ開発 松本城天守をイメージした商品第1弾&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xcUFpSlhreXhZWmt3UkZNZnB3R1hMOUpiajdJVXZqYi1jS3RWc2Z5eEJpdXlsdlpaeXkzNzJrc1QtYy1hbHY4MDZScjFLQWpEam5hM3R4c25pamplYjBQVGlHMUlMNFJVNy00YUNpbHQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン、AIエージェントの「Instinct」からショッピング可能に",
+      "publisherName": "Impress Watch",
+      "publishedAt": "2026-12-22T06:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTmJTb2xLVzU3QVBWZy1NTXRmd2lPRGVSZEhyejcxVWhkbVRWUUo0Q1dYZHZqYV9xOFp3RWl3MzJDRlBjcTVHaE9KN1dFNHJjZktoUXNmM3VydFdZZmNHb3lCeGQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTmJTb2xLVzU3QVBWZy1NTXRmd2lPRGVSZEhyejcxVWhkbVRWUUo0Q1dYZHZqYV9xOFp3RWl3MzJDRlBjcTVHaE9KN1dFNHJjZktoUXNmM3VydFdZZmNHb3lCeGQ?oc=5\" target=\"_blank\"&gt;アマゾン、AIエージェントの「Instinct」からショッピング可能に&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Impress Watch&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uTmJTb2xLVzU3QVBWZy1NTXRmd2lPRGVSZEhyejcxVWhkbVRWUUo0Q1dYZHZqYV9xOFp3RWl3MzJDRlBjcTVHaE9KN1dFNHJjZktoUXNmM3VydFdZZmNHb3lCeGQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンジャパン社長 ジャスパー・チャンのポッドキャスト、第4回ゲストは漫画編集者・林 士平氏",
+      "publisherName": "About Amazon Japan",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONXljVjdhUUltZE1pNlFQRk5IRFQ5SFpfNkR6WUtTMmNsdG1VQXBfcG8tVjBLS0xyeWlXU3BjM3NqSWVuNS1SOU1CbmJpVHA5RlNBNkNzdDVqd2stMFc3ZmMyMWRJZXRGeEhKdW9yYVFPUUR0dHpULTk0YjRMSEpYeEFYOU9XcjVONEE?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxONXljVjdhUUltZE1pNlFQRk5IRFQ5SFpfNkR6WUtTMmNsdG1VQXBfcG8tVjBLS0xyeWlXU3BjM3NqSWVuNS1SOU1CbmJpVHA5RlNBNkNzdDVqd2stMFc3ZmMyMWRJZXRGeEhKdW9yYVFPUUR0dHpULTk0YjRMSEpYeEFYOU9XcjVONEE?oc=5\" target=\"_blank\"&gt;アマゾンジャパン社長 ジャスパー・チャンのポッドキャスト、第4回ゲストは漫画編集者・林 士平氏&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;About Amazon Japan&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONXljVjdhUUltZE1pNlFQRk5IRFQ5SFpfNkR6WUtTMmNsdG1VQXBfcG8tVjBLS0xyeWlXU3BjM3NqSWVuNS1SOU1CbmJpVHA5RlNBNkNzdDVqd2stMFc3ZmMyMWRJZXRGeEhKdW9yYVFPUUR0dHpULTk0YjRMSEpYeEFYOU9XcjVONEE?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン／米国でドローン事業者のZiplineと配送契約、当日配送などに活用",
+      "publisherName": "物流ニュースのLNEWS",
+      "publishedAt": "2026-12-21T08:24:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVDlUNGdUV2JJeHJVZzh2MXpFZ1k3aGl4c2taaTNGMXE3YkQ2dzYza1h2c0RhdVlKYV9maHJEY0NrZnZ0ZXgzYzZWNVdpeWdRRDNYdw?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVDlUNGdUV2JJeHJVZzh2MXpFZ1k3aGl4c2taaTNGMXE3YkQ2dzYza1h2c0RhdVlKYV9maHJEY0NrZnZ0ZXgzYzZWNVdpeWdRRDNYdw?oc=5\" target=\"_blank\"&gt;アマゾン／米国でドローン事業者のZiplineと配送契約、当日配送などに活用&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;物流ニュースのLNEWS&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EVDlUNGdUV2JJeHJVZzh2MXpFZ1k3aGl4c2taaTNGMXE3YkQ2dzYza1h2c0RhdVlKYV9maHJEY0NrZnZ0ZXgzYzZWNVdpeWdRRDNYdw?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "幻の古代都市「Z」を探し、アマゾンの密林に消えた探検家 100年経っても解けない謎",
+      "publisherName": "AERA DIGITAL",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zUHdXUEVMRXJJc3UwWFhwaTRaNlpqZ0dtcTkwV1RhM1kxcFc0Wi1taUR1SjBpcmxSTTZGV21QMlZGQW54a20yQmQ4Qi1wOXdyaHBSSHE2a0s?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zUHdXUEVMRXJJc3UwWFhwaTRaNlpqZ0dtcTkwV1RhM1kxcFc0Wi1taUR1SjBpcmxSTTZGV21QMlZGQW54a20yQmQ4Qi1wOXdyaHBSSHE2a0s?oc=5\" target=\"_blank\"&gt;幻の古代都市「Z」を探し、アマゾンの密林に消えた探検家 100年経っても解けない謎&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;AERA DIGITAL&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zUHdXUEVMRXJJc3UwWFhwaTRaNlpqZ0dtcTkwV1RhM1kxcFc0Wi1taUR1SjBpcmxSTTZGV21QMlZGQW54a20yQmQ4Qi1wOXdyaHBSSHE2a0s?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "上田市で困窮者に食品や生活用品を無料配布 年越し控え121人集まる",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T09:58:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CX3M5RUU1Zm5HeU9BMG5MRHl2NktiRWM2NEpXd1pMT19kV1pjS2lkdTROeVUzS0YxSGRzSUgwb0NUdG82d0oyczBiTElzZzJjQlNyOTlNT0ZzT0pmVmJ4cGJDbVFqa0w1UlhfNC1HS2U?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5CX3M5RUU1Zm5HeU9BMG5MRHl2NktiRWM2NEpXd1pMT19kV1pjS2lkdTROeVUzS0YxSGRzSUgwb0NUdG82d0oyczBiTElzZzJjQlNyOTlNT0ZzT0pmVmJ4cGJDbVFqa0w1UlhfNC1HS2U?oc=5\" target=\"_blank\"&gt;上田市で困窮者に食品や生活用品を無料配布 年越し控え121人集まる&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CX3M5RUU1Zm5HeU9BMG5MRHl2NktiRWM2NEpXd1pMT19kV1pjS2lkdTROeVUzS0YxSGRzSUgwb0NUdG82d0oyczBiTElzZzJjQlNyOTlNT0ZzT0pmVmJ4cGJDbVFqa0w1UlhfNC1HS2U?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "渡辺柚乃や松本紗季ら8強入り 全日本バドミントン第3日",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T07:32:31.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMnhKZDdPQzRFa2xUMEpIb0pHbXg5OVpIbDZCaEdQZkNkd3MwaW1vdXp3YUpwOS1ZTDltTW54Vmo2N0FvbG5iQlhCRGRTNkQwcm53WXpXLUpoc2lsQVJNQVpoVGVPQTRjQUNZ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMnhKZDdPQzRFa2xUMEpIb0pHbXg5OVpIbDZCaEdQZkNkd3MwaW1vdXp3YUpwOS1ZTDltTW54Vmo2N0FvbG5iQlhCRGRTNkQwcm53WXpXLUpoc2lsQVJNQVpoVGVPQTRjQUNZ?oc=5\" target=\"_blank\"&gt;渡辺柚乃や松本紗季ら8強入り 全日本バドミントン第3日&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMnhKZDdPQzRFa2xUMEpIb0pHbXg5OVpIbDZCaEdQZkNkd3MwaW1vdXp3YUpwOS1ZTDltTW54Vmo2N0FvbG5iQlhCRGRTNkQwcm53WXpXLUpoc2lsQVJNQVpoVGVPQTRjQUNZ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾンとアルファベットのアンソロピックへの5,750億ドル投資がビッグテック決算を揺るがす",
+      "publisherName": "BigGo ファイナンス",
+      "publishedAt": "2026-12-22T12:55:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZ3ZSUmx4eGFwM0daX2g1YS1oQ1ZPS3pMZEEyX1h2Y2VZVy04QU1hZVpmbHlUcEwxeWRpbDZnNUFuYkFkVllRczFuQUZMcUhncl82UjR2SldXUGJoNktydDFRWXJraWhnVE5qaXo3TFFiMjRr?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZ3ZSUmx4eGFwM0daX2g1YS1oQ1ZPS3pMZEEyX1h2Y2VZVy04QU1hZVpmbHlUcEwxeWRpbDZnNUFuYkFkVllRczFuQUZMcUhncl82UjR2SldXUGJoNktydDFRWXJraWhnVE5qaXo3TFFiMjRr?oc=5\" target=\"_blank\"&gt;アマゾンとアルファベットのアンソロピックへの5,750億ドル投資がビッグテック決算を揺るがす&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIZ3ZSUmx4eGFwM0daX2g1YS1oQ1ZPS3pMZEEyX1h2Y2VZVy04QU1hZVpmbHlUcEwxeWRpbDZnNUFuYkFkVllRczFuQUZMcUhncl82UjR2SldXUGJoNktydDFRWXJraWhnVE5qaXo3TFFiMjRr?oc=5",
+      "articleId": ""
+    },
+    {
       "title": "アマゾンの米DC投資、製造業雇用5倍超",
       "publisherName": "LOGISTICS TODAY",
       "publishedAt": "2026-12-24T22:23:52.000Z",
@@ -362,46 +332,6 @@
       "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KUkdOLXVray1DSGJGWkhDMVE1Q0pDWlJYUnlBNG1LWkxlNFN2M1YyUFE2bGdGUXRxdFRVbEtKalBxT19tOFplYmpB?oc=5\" target=\"_blank\"&gt;アマゾンの米DC投資、製造業雇用5倍超&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;LOGISTICS TODAY&lt;/font&gt;",
       "query": "アマゾン",
       "googleNewsUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KUkdOLXVray1DSGJGWkhDMVE1Q0pDWlJYUnlBNG1LWkxlNFN2M1YyUFE2bGdGUXRxdFRVbEtKalBxT19tOFplYmpB?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "米アマゾン、AI買い物支援で初の提携－新興企業インスティンクトと | TBS CROSS DIG with Bloomberg",
-      "publisherName": "TBS NEWS DIG",
-      "publishedAt": "2026-12-21T16:06:32.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNF9GMjktbkJUa2hBaHkxc1JVaVdtc2FxMVdqdjhTTmMwN3VLZUc5ZnRSUG5yRi1nakxseW41WjRDdVNDVTRUank4Y2xoS2gzLVQxV3Bmal9TTTR4UzljSHFFeVpzWW8?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNF9GMjktbkJUa2hBaHkxc1JVaVdtc2FxMVdqdjhTTmMwN3VLZUc5ZnRSUG5yRi1nakxseW41WjRDdVNDVTRUank4Y2xoS2gzLVQxV3Bmal9TTTR4UzljSHFFeVpzWW8?oc=5\" target=\"_blank\"&gt;米アマゾン、AI買い物支援で初の提携－新興企業インスティンクトと | TBS CROSS DIG with Bloomberg&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;TBS NEWS DIG&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNF9GMjktbkJUa2hBaHkxc1JVaVdtc2FxMVdqdjhTTmMwN3VLZUc5ZnRSUG5yRi1nakxseW41WjRDdVNDVTRUank4Y2xoS2gzLVQxV3Bmal9TTTR4UzljSHFFeVpzWW8?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "米アマゾン、AI買い物支援で初の提携-新興企業インスティンクトと（TBS CROSS DIG with Bloomberg）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-21T17:02:14.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cy12QWJhSWphRmE3WEpCQ09DclR6S21DTFVOZExrcFFaeG9OUXRGZVFjZDdMSmFLdjVuWk54b3dYOFhyTHI4RXVJQTNENXN0X0xfdzRSZW5UazI2X1ZNV2pXblFnRWtwb2pDMlc5NmRrbG5xelZEaVBoNnJlZTQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cy12QWJhSWphRmE3WEpCQ09DclR6S21DTFVOZExrcFFaeG9OUXRGZVFjZDdMSmFLdjVuWk54b3dYOFhyTHI4RXVJQTNENXN0X0xfdzRSZW5UazI2X1ZNV2pXblFnRWtwb2pDMlc5NmRrbG5xelZEaVBoNnJlZTQ?oc=5\" target=\"_blank\"&gt;米アマゾン、AI買い物支援で初の提携-新興企業インスティンクトと（TBS CROSS DIG with Bloomberg）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cy12QWJhSWphRmE3WEpCQ09DclR6S21DTFVOZExrcFFaeG9OUXRGZVFjZDdMSmFLdjVuWk54b3dYOFhyTHI4RXVJQTNENXN0X0xfdzRSZW5UazI2X1ZNV2pXblFnRWtwb2pDMlc5NmRrbG5xelZEaVBoNnJlZTQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "幻の古代都市「Z」を探し、アマゾンの密林に消えた探検家 100年経っても解けない謎（AERA DIGITAL）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-24T22:00:39.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96eUdkR0tqUmlNdk5GeC00bXJuMEN2ZWkzYThvR3pxRFRFb0poZHREMGNpR0QxQVpUdEVrZmhsNk9JWktZOW9BalFLa2M3UzIxYTBWSWNOZ3V5V19KNmJ4RTFyVXVxeE1WQnYyRllZT0VkTzdTRXlsU3lTbEJKSjQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE96eUdkR0tqUmlNdk5GeC00bXJuMEN2ZWkzYThvR3pxRFRFb0poZHREMGNpR0QxQVpUdEVrZmhsNk9JWktZOW9BalFLa2M3UzIxYTBWSWNOZ3V5V19KNmJ4RTFyVXVxeE1WQnYyRllZT0VkTzdTRXlsU3lTbEJKSjQ?oc=5\" target=\"_blank\"&gt;幻の古代都市「Z」を探し、アマゾンの密林に消えた探検家 100年経っても解けない謎（AERA DIGITAL）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96eUdkR0tqUmlNdk5GeC00bXJuMEN2ZWkzYThvR3pxRFRFb0poZHREMGNpR0QxQVpUdEVrZmhsNk9JWktZOW9BalFLa2M3UzIxYTBWSWNOZ3V5V19KNmJ4RTFyVXVxeE1WQnYyRllZT0VkTzdTRXlsU3lTbEJKSjQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "1月4日～10日のニュース",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T04:27:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HX01odzJnczFNdGNOb2l0NGFjaWd0MDBzMldudU0zSU5Ib25ZTWw4OFlrSXBXaVlMMG1PQ1g2RUpXSjdUdzJnR1JINkdpeTBBbHZnZjNKZXlZWkhTMkZ4MVRwcHJUNEF5SWxz?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1HX01odzJnczFNdGNOb2l0NGFjaWd0MDBzMldudU0zSU5Ib25ZTWw4OFlrSXBXaVlMMG1PQ1g2RUpXSjdUdzJnR1JINkdpeTBBbHZnZjNKZXlZWkhTMkZ4MVRwcHJUNEF5SWxz?oc=5\" target=\"_blank\"&gt;1月4日～10日のニュース&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HX01odzJnczFNdGNOb2l0NGFjaWd0MDBzMldudU0zSU5Ib25ZTWw4OFlrSXBXaVlMMG1PQ1g2RUpXSjdUdzJnR1JINkdpeTBBbHZnZjNKZXlZWkhTMkZ4MVRwcHJUNEF5SWxz?oc=5",
       "articleId": ""
     },
     {
@@ -415,43 +345,143 @@
       "articleId": ""
     },
     {
-      "title": "ワイヤレス全盛のいま、あえて有線！ Boseの「充電いらず」USB-C接続ノイキャンイヤホンが売れている",
-      "publisherName": "ASCII.jp",
-      "publishedAt": "2026-12-26T12:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsSkFmREt2b0RtOUg4Q09yNExYRjFrTTRQaFpzbFppYXVFWGtWWV9URUJDanYyUGVnZm5URENhaEllWFdDeldxeXhXeWFlLWJ3clZIU0NNSGh0UQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsSkFmREt2b0RtOUg4Q09yNExYRjFrTTRQaFpzbFppYXVFWGtWWV9URUJDanYyUGVnZm5URENhaEllWFdDeldxeXhXeWFlLWJ3clZIU0NNSGh0UQ?oc=5\" target=\"_blank\"&gt;ワイヤレス全盛のいま、あえて有線！ Boseの「充電いらず」USB-C接続ノイキャンイヤホンが売れている&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ASCII.jp&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsSkFmREt2b0RtOUg4Q09yNExYRjFrTTRQaFpzbFppYXVFWGtWWV9URUJDanYyUGVnZm5URENhaEllWFdDeldxeXhXeWFlLWJ3clZIU0NNSGh0UQ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "Amazon.co.jp、「Amazonディズニーコーナー」をオープン",
-      "publisherName": "PR TIMES",
-      "publishedAt": "2026-12-22T12:40:40.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdnptdVVxNFBqYmF0T2RhNm4wdl90TXBuS0VUM2VDSmNOd1pvSVlRRXcwdDU5Tkw2WnNIUFNkcHhVUGVZcGNwWFZQOVkyOVJia0tlZ2xzY1NFSDlQOVR5cjBsY0VyQW83b1pn?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdnptdVVxNFBqYmF0T2RhNm4wdl90TXBuS0VUM2VDSmNOd1pvSVlRRXcwdDU5Tkw2WnNIUFNkcHhVUGVZcGNwWFZQOVkyOVJia0tlZ2xzY1NFSDlQOVR5cjBsY0VyQW83b1pn?oc=5\" target=\"_blank\"&gt;Amazon.co.jp、「Amazonディズニーコーナー」をオープン&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;PR TIMES&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdnptdVVxNFBqYmF0T2RhNm4wdl90TXBuS0VUM2VDSmNOd1pvSVlRRXcwdDU5Tkw2WnNIUFNkcHhVUGVZcGNwWFZQOVkyOVJia0tlZ2xzY1NFSDlQOVR5cjBsY0VyQW83b1pn?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "米アマゾン、スタートアップInstinctのAIエージェントにストアを開放 外部ショッピングボット禁止を撤回",
+      "title": "アマゾン、3兆ドルクラブ入り目前 AWSの勢いと独自チップが強気シナリオを後押し",
       "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-21T15:05:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZmxtdVRJRzVwWlllWF8wZzhfYUdEZXVDY3QxcXBUTkZlZk1ieTJGb1FjWnQyMkVpZjFmQnczTHZRc20wZGNXQnhZWGZHaEdjS01NMTRqNEZoSGQ0M2UtZ0VvbFZPQ0FKTEFlZGhjVU1MQ1Rm?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZmxtdVRJRzVwWlllWF8wZzhfYUdEZXVDY3QxcXBUTkZlZk1ieTJGb1FjWnQyMkVpZjFmQnczTHZRc20wZGNXQnhZWGZHaEdjS01NMTRqNEZoSGQ0M2UtZ0VvbFZPQ0FKTEFlZGhjVU1MQ1Rm?oc=5\" target=\"_blank\"&gt;米アマゾン、スタートアップInstinctのAIエージェントにストアを開放 外部ショッピングボット禁止を撤回&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
+      "publishedAt": "2026-12-23T18:55:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUeURmS3pVZXc2RTU0VnhualZsUExZbXhITHo2SjZaaHlrZkd0Yi1DLWpNY0dKQkR6a0lyblhmSlBJT2hIVVppb1FJT2JmdC1lNXJGRktzR2FMRTJEZzlmcXZWMVN2blpYMEpiZ0VZbVhHeEVD?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBUeURmS3pVZXc2RTU0VnhualZsUExZbXhITHo2SjZaaHlrZkd0Yi1DLWpNY0dKQkR6a0lyblhmSlBJT2hIVVppb1FJT2JmdC1lNXJGRktzR2FMRTJEZzlmcXZWMVN2blpYMEpiZ0VZbVhHeEVD?oc=5\" target=\"_blank\"&gt;アマゾン、3兆ドルクラブ入り目前 AWSの勢いと独自チップが強気シナリオを後押し&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZmxtdVRJRzVwWlllWF8wZzhfYUdEZXVDY3QxcXBUTkZlZk1ieTJGb1FjWnQyMkVpZjFmQnczTHZRc20wZGNXQnhZWGZHaEdjS01NMTRqNEZoSGQ0M2UtZ0VvbFZPQ0FKTEFlZGhjVU1MQ1Rm?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUeURmS3pVZXc2RTU0VnhualZsUExZbXhITHo2SjZaaHlrZkd0Yi1DLWpNY0dKQkR6a0lyblhmSlBJT2hIVVppb1FJT2JmdC1lNXJGRktzR2FMRTJEZzlmcXZWMVN2blpYMEpiZ0VZbVhHeEVD?oc=5",
       "articleId": ""
     },
     {
-      "title": "今年もサンタが船でやってきた アマゾンの子どもらにプレゼント（AP通信）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-22T02:50:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNzg4cDFlNUpCRlYwTzBvc3lzbXVFaWhkM0RjdUxOOF9haEk3NG9GR2tvT05fNUhNd3B1ajlEdWRvRU43d2RxeFI5U1NNZGE4TzB2ZmNlakNmc0k2ajJwUVZnTk54aVROX1BERDZRLVFXRDBkVXJ0NHF2d0ZudFU?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNzg4cDFlNUpCRlYwTzBvc3lzbXVFaWhkM0RjdUxOOF9haEk3NG9GR2tvT05fNUhNd3B1ajlEdWRvRU43d2RxeFI5U1NNZGE4TzB2ZmNlakNmc0k2ajJwUVZnTk54aVROX1BERDZRLVFXRDBkVXJ0NHF2d0ZudFU?oc=5\" target=\"_blank\"&gt;今年もサンタが船でやってきた アマゾンの子どもらにプレゼント（AP通信）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
+      "title": "Amazon、外部AIエージェントにショッピングの門戸を開放…OpenAI・Metaと連携交渉",
+      "publisherName": "BigGo ファイナンス",
+      "publishedAt": "2026-12-26T23:25:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxOTRjeHRwTGt3bVRaLWx2SlJhbjVGOTFHOVhHOXJtalNIdzRpOElSRzRERm5OaE1uaTh1SDZqemdaazJCZUpMUUx6clhSb1NPVFJVWDhhWDUxWnFyUTlIX3h5THp2Z3BibzhEX2JUcTg5LUJ2?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBxOTRjeHRwTGt3bVRaLWx2SlJhbjVGOTFHOVhHOXJtalNIdzRpOElSRzRERm5OaE1uaTh1SDZqemdaazJCZUpMUUx6clhSb1NPVFJVWDhhWDUxWnFyUTlIX3h5THp2Z3BibzhEX2JUcTg5LUJ2?oc=5\" target=\"_blank\"&gt;Amazon、外部AIエージェントにショッピングの門戸を開放…OpenAI・Metaと連携交渉&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNzg4cDFlNUpCRlYwTzBvc3lzbXVFaWhkM0RjdUxOOF9haEk3NG9GR2tvT05fNUhNd3B1ajlEdWRvRU43d2RxeFI5U1NNZGE4TzB2ZmNlakNmc0k2ajJwUVZnTk54aVROX1BERDZRLVFXRDBkVXJ0NHF2d0ZudFU?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxOTRjeHRwTGt3bVRaLWx2SlJhbjVGOTFHOVhHOXJtalNIdzRpOElSRzRERm5OaE1uaTh1SDZqemdaazJCZUpMUUx6clhSb1NPVFJVWDhhWDUxWnFyUTlIX3h5THp2Z3BibzhEX2JUcTg5LUJ2?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "今年の個人情報漏えい6億件に 過去最多、昨年の19倍に激増",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T07:42:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUXh6SHo5el84MzExUkZKT3I2OGg1N3lLNlhoSW8tSWhxbm83dV8zcm5mRnpnU0tzUzBBTzk1dC1kaVdEQklSWjhGWTdYTXpHY0FibUw3WWxYQkVmalF2di1KS2IySmhXYjVv?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUXh6SHo5el84MzExUkZKT3I2OGg1N3lLNlhoSW8tSWhxbm83dV8zcm5mRnpnU0tzUzBBTzk1dC1kaVdEQklSWjhGWTdYTXpHY0FibUw3WWxYQkVmalF2di1KS2IySmhXYjVv?oc=5\" target=\"_blank\"&gt;今年の個人情報漏えい6億件に 過去最多、昨年の19倍に激増&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWUXh6SHo5el84MzExUkZKT3I2OGg1N3lLNlhoSW8tSWhxbm83dV8zcm5mRnpnU0tzUzBBTzk1dC1kaVdEQklSWjhGWTdYTXpHY0FibUw3WWxYQkVmalF2di1KS2IySmhXYjVv?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "熊本地震5カ月、道半ばで越年へ 避難所に586人",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T09:04:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZXJOUEwwd3d0R1ZGT0Nia3J4aVkyWEtNT0lmQ0dleWNNQkdBSVZteE9DUFEzN1N1Wm1FbUtsa1U5ZVlJRDhONVNHUTRFYS1FOVM5SFBYamNaSGlpSzJxeDJxa01ET2hHazBz?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZXJOUEwwd3d0R1ZGT0Nia3J4aVkyWEtNT0lmQ0dleWNNQkdBSVZteE9DUFEzN1N1Wm1FbUtsa1U5ZVlJRDhONVNHUTRFYS1FOVM5SFBYamNaSGlpSzJxeDJxa01ET2hHazBz?oc=5\" target=\"_blank\"&gt;熊本地震5カ月、道半ばで越年へ 避難所に586人&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PZXJOUEwwd3d0R1ZGT0Nia3J4aVkyWEtNT0lmQ0dleWNNQkdBSVZteE9DUFEzN1N1Wm1FbUtsa1U5ZVlJRDhONVNHUTRFYS1FOVM5SFBYamNaSGlpSzJxeDJxa01ET2hHazBz?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アマゾン（AMZN.US）はInstinctのモデルを複製し、メタ（META.US）およびOpenAIとAIショッピングに関する提携交渉を進める方針です。",
+      "publisherName": "Moomoo",
+      "publishedAt": "2026-12-27T05:58:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFMDlRWU8xZzUtcnpfREwteWYwZlFWZzg4NlhXLWZVTGRzRWxFS21NOTUwTmVISndBRHlESzNMYlFxSWxpemF1aHFGLThicmhJSVNVWEtKcmowUQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFMDlRWU8xZzUtcnpfREwteWYwZlFWZzg4NlhXLWZVTGRzRWxFS21NOTUwTmVISndBRHlESzNMYlFxSWxpemF1aHFGLThicmhJSVNVWEtKcmowUQ?oc=5\" target=\"_blank\"&gt;アマゾン（AMZN.US）はInstinctのモデルを複製し、メタ（META.US）およびOpenAIとAIショッピングに関する提携交渉を進める方針です。&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Moomoo&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFMDlRWU8xZzUtcnpfREwteWYwZlFWZzg4NlhXLWZVTGRzRWxFS21NOTUwTmVISndBRHlESzNMYlFxSWxpemF1aHFGLThicmhJSVNVWEtKcmowUQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "テンホウのオリジナルキャラ「てんつるくん」チャーム発売 誕生のヒントは工場見学の小学生",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T02:51:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nOW1mX3FHdzZqNThKaDFQbFF4TmV6aGlmb2NUVFkxVDFPS2NjNDBCTUlreTJoelRGTzFqRDE2QnJWX1lnTUI2aGZ4LXg1TlVBeXIyWkxuYmJ5RjJfdDlyQk5mV21qdlhxUzh0VGFIQUE?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9nOW1mX3FHdzZqNThKaDFQbFF4TmV6aGlmb2NUVFkxVDFPS2NjNDBCTUlreTJoelRGTzFqRDE2QnJWX1lnTUI2aGZ4LXg1TlVBeXIyWkxuYmJ5RjJfdDlyQk5mV21qdlhxUzh0VGFIQUE?oc=5\" target=\"_blank\"&gt;テンホウのオリジナルキャラ「てんつるくん」チャーム発売 誕生のヒントは工場見学の小学生&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nOW1mX3FHdzZqNThKaDFQbFF4TmV6aGlmb2NUVFkxVDFPS2NjNDBCTUlreTJoelRGTzFqRDE2QnJWX1lnTUI2aGZ4LXg1TlVBeXIyWkxuYmJ5RjJfdDlyQk5mV21qdlhxUzh0VGFIQUE?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "フィギュアのタラソワさん死去 浅田真央さん、荒川静香さん指導",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T13:03:54.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHWTFtci1zV3d2NUl5ZVZ5Y0IxeW1BRW5Tb0FtNWNpN1pOMHVMSkdSRFVpQ0ZtQTRnUmRLYV9vMzdtMHVBeWEtbGJ5WUxFZHBwZE5ja1hGZEY2MHNpVHBvQTduQ3pVTkFXU0Qw?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBHWTFtci1zV3d2NUl5ZVZ5Y0IxeW1BRW5Tb0FtNWNpN1pOMHVMSkdSRFVpQ0ZtQTRnUmRLYV9vMzdtMHVBeWEtbGJ5WUxFZHBwZE5ja1hGZEY2MHNpVHBvQTduQ3pVTkFXU0Qw?oc=5\" target=\"_blank\"&gt;フィギュアのタラソワさん死去 浅田真央さん、荒川静香さん指導&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHWTFtci1zV3d2NUl5ZVZ5Y0IxeW1BRW5Tb0FtNWNpN1pOMHVMSkdSRFVpQ0ZtQTRnUmRLYV9vMzdtMHVBeWEtbGJ5WUxFZHBwZE5ja1hGZEY2MHNpVHBvQTduQ3pVTkFXU0Qw?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "地元への就職、家族と話してみて 飯田市で飯伊の103社集まり企業説明会",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T09:55:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoVmNGdUtiUVp0YUxuM3hkZjhlRFFnRnlnVEZqcnVLQmktMkNKd050Q0tldHUyTkUwUlo5NEZPOXI2bVcyOHRkVDlxZzVuQWZlemgzSnpSMjFUVWQyMk9ZdFE2bU5oQ3RSU2hBWkNpZWM?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBoVmNGdUtiUVp0YUxuM3hkZjhlRFFnRnlnVEZqcnVLQmktMkNKd050Q0tldHUyTkUwUlo5NEZPOXI2bVcyOHRkVDlxZzVuQWZlemgzSnpSMjFUVWQyMk9ZdFE2bU5oQ3RSU2hBWkNpZWM?oc=5\" target=\"_blank\"&gt;地元への就職、家族と話してみて 飯田市で飯伊の103社集まり企業説明会&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoVmNGdUtiUVp0YUxuM3hkZjhlRFFnRnlnVEZqcnVLQmktMkNKd050Q0tldHUyTkUwUlo5NEZPOXI2bVcyOHRkVDlxZzVuQWZlemgzSnpSMjFUVWQyMk9ZdFE2bU5oQ3RSU2hBWkNpZWM?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "上田市で約100年前に発祥「自由大学」の現代版開講 連続講座で社会問題に向き合う",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T02:39:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmSzB1WDJFM0tYMjlBcUdHYXJWR3pjQWpFQ3N4T2dvTU5ObnVLSHA5cnQ1QURCYjB5aE5oeC1HSFEwTjVLVThiNkpZMGxPUmhVTEgzakV5X0xSVVVIVDVORXVvYUJ2RmU4YWRMc1l6cTQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBmSzB1WDJFM0tYMjlBcUdHYXJWR3pjQWpFQ3N4T2dvTU5ObnVLSHA5cnQ1QURCYjB5aE5oeC1HSFEwTjVLVThiNkpZMGxPUmhVTEgzakV5X0xSVVVIVDVORXVvYUJ2RmU4YWRMc1l6cTQ?oc=5\" target=\"_blank\"&gt;上田市で約100年前に発祥「自由大学」の現代版開講 連続講座で社会問題に向き合う&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmSzB1WDJFM0tYMjlBcUdHYXJWR3pjQWpFQ3N4T2dvTU5ObnVLSHA5cnQ1QURCYjB5aE5oeC1HSFEwTjVLVThiNkpZMGxPUmhVTEgzakV5X0xSVVVIVDVORXVvYUJ2RmU4YWRMc1l6cTQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "70年前、南極で越冬した猫 懐にくるまり「癒やし」担当",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T06:08:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VZm1DaEFYWlV6MHYwUUVTeXlTOWd1dGY3RjFwa2lQdXk3dTBseHhNQWRSVTgwa2Vpa3RLTWZhQmd6R3FDb1lZdXhrREY4Z3QxaGV2MXZ6NXNQLXY3TTYwNW9qT2J4WF92OEtr?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1VZm1DaEFYWlV6MHYwUUVTeXlTOWd1dGY3RjFwa2lQdXk3dTBseHhNQWRSVTgwa2Vpa3RLTWZhQmd6R3FDb1lZdXhrREY4Z3QxaGV2MXZ6NXNQLXY3TTYwNW9qT2J4WF92OEtr?oc=5\" target=\"_blank\"&gt;70年前、南極で越冬した猫 懐にくるまり「癒やし」担当&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VZm1DaEFYWlV6MHYwUUVTeXlTOWd1dGY3RjFwa2lQdXk3dTBseHhNQWRSVTgwa2Vpa3RLTWZhQmd6R3FDb1lZdXhrREY4Z3QxaGV2MXZ6NXNQLXY3TTYwNW9qT2J4WF92OEtr?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "アレルギー最新治療法を周知へ 厚労省、医療向上図る",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T06:22:25.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCLUJmanpXMTFSdEF2Znk4Z21MdjBldENDcndFS2M5NHNtbnNZQ0RObkFEcnNPRUZPLS0zM09FMVFpNnlkVDNYdjF2UjFmaDdtRHl0cWpEQW9LN3c3Wkx2WndtRnNqTUNIZUtB?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBCLUJmanpXMTFSdEF2Znk4Z21MdjBldENDcndFS2M5NHNtbnNZQ0RObkFEcnNPRUZPLS0zM09FMVFpNnlkVDNYdjF2UjFmaDdtRHl0cWpEQW9LN3c3Wkx2WndtRnNqTUNIZUtB?oc=5\" target=\"_blank\"&gt;アレルギー最新治療法を周知へ 厚労省、医療向上図る&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCLUJmanpXMTFSdEF2Znk4Z21MdjBldENDcndFS2M5NHNtbnNZQ0RObkFEcnNPRUZPLS0zM09FMVFpNnlkVDNYdjF2UjFmaDdtRHl0cWpEQW9LN3c3Wkx2WndtRnNqTUNIZUtB?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "三浦佳生が初V、世界選手権代表 アイスダンス紀平、西山組初優勝",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T12:13:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Za2VUanlIYUtOTTR2QWh2em4tbUhwX0xua05XYi1BbURDdFdiRTF2YTB3S2VIdnJTVk1QOWJRRWtna21PUDVDOTNrT2RHXzAwUlhPYWVLRHVvVlFVNERsZHA2Y0dFZ2ZKZDRV?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5Za2VUanlIYUtOTTR2QWh2em4tbUhwX0xua05XYi1BbURDdFdiRTF2YTB3S2VIdnJTVk1QOWJRRWtna21PUDVDOTNrT2RHXzAwUlhPYWVLRHVvVlFVNERsZHA2Y0dFZ2ZKZDRV?oc=5\" target=\"_blank\"&gt;三浦佳生が初V、世界選手権代表 アイスダンス紀平、西山組初優勝&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Za2VUanlIYUtOTTR2QWh2em4tbUhwX0xua05XYi1BbURDdFdiRTF2YTB3S2VIdnJTVk1QOWJRRWtna21PUDVDOTNrT2RHXzAwUlhPYWVLRHVvVlFVNERsZHA2Y0dFZ2ZKZDRV?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "金井喜久子のオペラ44年ぶり 「沖縄物語」作曲家の出身地で初",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T09:47:12.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PTGhSZXduOUp6STRZaGNURFY3UFBCNk9fYWdIVkthVkVsU1I1cG41Z0RDcW9kUnQ1aGVmdG43VWtjZnVlODZJei1aYTEweVlrMXlVbGRKYkpNX3d3NHdXdi00bjVrd1d3bmJ3?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9PTGhSZXduOUp6STRZaGNURFY3UFBCNk9fYWdIVkthVkVsU1I1cG41Z0RDcW9kUnQ1aGVmdG43VWtjZnVlODZJei1aYTEweVlrMXlVbGRKYkpNX3d3NHdXdi00bjVrd1d3bmJ3?oc=5\" target=\"_blank\"&gt;金井喜久子のオペラ44年ぶり 「沖縄物語」作曲家の出身地で初&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PTGhSZXduOUp6STRZaGNURFY3UFBCNk9fYWdIVkthVkVsU1I1cG41Z0RDcW9kUnQ1aGVmdG43VWtjZnVlODZJei1aYTEweVlrMXlVbGRKYkpNX3d3NHdXdi00bjVrd1d3bmJ3?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "米アマゾン、AI買い物支援で初の提携－新興企業インスティンクトと | TBS CROSS DIG with Bloomberg",
+      "publisherName": "TBS NEWS DIG",
+      "publishedAt": "2026-12-21T16:06:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNF9GMjktbkJUa2hBaHkxc1JVaVdtc2FxMVdqdjhTTmMwN3VLZUc5ZnRSUG5yRi1nakxseW41WjRDdVNDVTRUank4Y2xoS2gzLVQxV3Bmal9TTTR4UzljSHFFeVpzWW8?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNF9GMjktbkJUa2hBaHkxc1JVaVdtc2FxMVdqdjhTTmMwN3VLZUc5ZnRSUG5yRi1nakxseW41WjRDdVNDVTRUank4Y2xoS2gzLVQxV3Bmal9TTTR4UzljSHFFeVpzWW8?oc=5\" target=\"_blank\"&gt;米アマゾン、AI買い物支援で初の提携－新興企業インスティンクトと | TBS CROSS DIG with Bloomberg&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;TBS NEWS DIG&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LNF9GMjktbkJUa2hBaHkxc1JVaVdtc2FxMVdqdjhTTmMwN3VLZUc5ZnRSUG5yRi1nakxseW41WjRDdVNDVTRUank4Y2xoS2gzLVQxV3Bmal9TTTR4UzljSHFFeVpzWW8?oc=5",
       "articleId": ""
     },
     {
@@ -465,23 +495,33 @@
       "articleId": ""
     },
     {
-      "title": "Amazonプライム・ビデオで見逃せない映画30選【2026年最新】",
-      "publisherName": "WIRED.jp",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91R1NQZUlxVEhja2hWaVExVmVtOHNSVUtUdmcxbEtwYUNPd2UzeENpUldaa2lsZzVWbld0M2o1cTBxMS0wUjJ1MEZLc1lFSHduT3p5czFvdmZMQTV6Vnd4eGdPekdMUQ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE91R1NQZUlxVEhja2hWaVExVmVtOHNSVUtUdmcxbEtwYUNPd2UzeENpUldaa2lsZzVWbld0M2o1cTBxMS0wUjJ1MEZLc1lFSHduT3p5czFvdmZMQTV6Vnd4eGdPekdMUQ?oc=5\" target=\"_blank\"&gt;Amazonプライム・ビデオで見逃せない映画30選【2026年最新】&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;WIRED.jp&lt;/font&gt;",
+      "title": "Amazon.co.jp、「Amazonディズニーコーナー」をオープン",
+      "publisherName": "PR TIMES",
+      "publishedAt": "2026-12-22T12:40:40.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdnptdVVxNFBqYmF0T2RhNm4wdl90TXBuS0VUM2VDSmNOd1pvSVlRRXcwdDU5Tkw2WnNIUFNkcHhVUGVZcGNwWFZQOVkyOVJia0tlZ2xzY1NFSDlQOVR5cjBsY0VyQW83b1pn?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdnptdVVxNFBqYmF0T2RhNm4wdl90TXBuS0VUM2VDSmNOd1pvSVlRRXcwdDU5Tkw2WnNIUFNkcHhVUGVZcGNwWFZQOVkyOVJia0tlZ2xzY1NFSDlQOVR5cjBsY0VyQW83b1pn?oc=5\" target=\"_blank\"&gt;Amazon.co.jp、「Amazonディズニーコーナー」をオープン&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;PR TIMES&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91R1NQZUlxVEhja2hWaVExVmVtOHNSVUtUdmcxbEtwYUNPd2UzeENpUldaa2lsZzVWbld0M2o1cTBxMS0wUjJ1MEZLc1lFSHduT3p5czFvdmZMQTV6Vnd4eGdPekdMUQ?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdnptdVVxNFBqYmF0T2RhNm4wdl90TXBuS0VUM2VDSmNOd1pvSVlRRXcwdDU5Tkw2WnNIUFNkcHhVUGVZcGNwWFZQOVkyOVJia0tlZ2xzY1NFSDlQOVR5cjBsY0VyQW83b1pn?oc=5",
       "articleId": ""
     },
     {
-      "title": "アマゾン通販サイトこう変わる 逆に「低価格競争で質低下」の懸念も",
-      "publisherName": "朝日新聞",
-      "publishedAt": "2026-12-21T07:06:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObG1yRTJJX1FEZW9aemdXdGw2TjBJNzZhV2M3TmRpWGd2MzlyQmlFTzk3NlI3QXhMZDhiVUg1VTBoa1RXSndrLWpJRHctUFA0UmpDMDhUaXBvajYta3d0NGRWdmpEeDA1bkhtTC1kam9fblM5TVEzWmc1ejVhSGV2MTFndDlwRm1ZQ1dyWWJMc09xMnN1cVozMVRPLTl1MFhYS1FFWg?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxObG1yRTJJX1FEZW9aemdXdGw2TjBJNzZhV2M3TmRpWGd2MzlyQmlFTzk3NlI3QXhMZDhiVUg1VTBoa1RXSndrLWpJRHctUFA0UmpDMDhUaXBvajYta3d0NGRWdmpEeDA1bkhtTC1kam9fblM5TVEzWmc1ejVhSGV2MTFndDlwRm1ZQ1dyWWJMc09xMnN1cVozMVRPLTl1MFhYS1FFWg?oc=5\" target=\"_blank\"&gt;アマゾン通販サイトこう変わる 逆に「低価格競争で質低下」の懸念も&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;朝日新聞&lt;/font&gt;",
+      "title": "米アマゾン、AI買い物支援で初の提携-新興企業インスティンクトと（TBS CROSS DIG with Bloomberg）",
+      "publisherName": "Yahoo!ニュース",
+      "publishedAt": "2026-12-21T17:02:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cy12QWJhSWphRmE3WEpCQ09DclR6S21DTFVOZExrcFFaeG9OUXRGZVFjZDdMSmFLdjVuWk54b3dYOFhyTHI4RXVJQTNENXN0X0xfdzRSZW5UazI2X1ZNV2pXblFnRWtwb2pDMlc5NmRrbG5xelZEaVBoNnJlZTQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cy12QWJhSWphRmE3WEpCQ09DclR6S21DTFVOZExrcFFaeG9OUXRGZVFjZDdMSmFLdjVuWk54b3dYOFhyTHI4RXVJQTNENXN0X0xfdzRSZW5UazI2X1ZNV2pXblFnRWtwb2pDMlc5NmRrbG5xelZEaVBoNnJlZTQ?oc=5\" target=\"_blank\"&gt;米アマゾン、AI買い物支援で初の提携-新興企業インスティンクトと（TBS CROSS DIG with Bloomberg）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObG1yRTJJX1FEZW9aemdXdGw2TjBJNzZhV2M3TmRpWGd2MzlyQmlFTzk3NlI3QXhMZDhiVUg1VTBoa1RXSndrLWpJRHctUFA0UmpDMDhUaXBvajYta3d0NGRWdmpEeDA1bkhtTC1kam9fblM5TVEzWmc1ejVhSGV2MTFndDlwRm1ZQ1dyWWJMc09xMnN1cVozMVRPLTl1MFhYS1FFWg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3cy12QWJhSWphRmE3WEpCQ09DclR6S21DTFVOZExrcFFaeG9OUXRGZVFjZDdMSmFLdjVuWk54b3dYOFhyTHI4RXVJQTNENXN0X0xfdzRSZW5UazI2X1ZNV2pXblFnRWtwb2pDMlc5NmRrbG5xelZEaVBoNnJlZTQ?oc=5",
+      "articleId": ""
+    },
+    {
+      "title": "プラモファン増やせるか、静岡市 「模型の首都」条例1日施行",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T09:36:39.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX3lfZ3hPMmdBanVHeHZJRGRkSTdYck1MSlZVcUU1Mm1hSWsyN0RYMThaTUlpajFyMk9lRGJYNW1SWDlFQzJid0Ytd2Zpdm9xeWhZR25HOGlGaFJ1MmFmMl83RklvUXlIYnFJ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX3lfZ3hPMmdBanVHeHZJRGRkSTdYck1MSlZVcUU1Mm1hSWsyN0RYMThaTUlpajFyMk9lRGJYNW1SWDlFQzJid0Ytd2Zpdm9xeWhZR25HOGlGaFJ1MmFmMl83RklvUXlIYnFJ?oc=5\" target=\"_blank\"&gt;プラモファン増やせるか、静岡市 「模型の首都」条例1日施行&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "query": "アマゾン",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX3lfZ3hPMmdBanVHeHZJRGRkSTdYck1MSlZVcUU1Mm1hSWsyN0RYMThaTUlpajFyMk9lRGJYNW1SWDlFQzJid0Ytd2Zpdm9xeWhZR25HOGlGaFJ1MmFmMl83RklvUXlIYnFJ?oc=5",
       "articleId": ""
     },
     {
@@ -495,73 +535,53 @@
       "articleId": ""
     },
     {
-      "title": "ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T21:33:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xUUpjaXlHRkVLdnFrUVNDUUdpdUdPaTdPT245MjVJVktxeVNVcFQ3eFNBXzl6ZmtLSXItN0FYUlVzZkZpczdnMFgzVDczZlpCME9RMlQ4WENSaTh0QUMwRUYxUzVTcTRkaUFj?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8xUUpjaXlHRkVLdnFrUVNDUUdpdUdPaTdPT245MjVJVktxeVNVcFQ3eFNBXzl6ZmtLSXItN0FYUlVzZkZpczdnMFgzVDczZlpCME9RMlQ4WENSaTh0QUMwRUYxUzVTcTRkaUFj?oc=5\" target=\"_blank\"&gt;ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "title": "Amazonプライム・ビデオで見逃せない映画30選【2026年最新】",
+      "publisherName": "WIRED.jp",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91R1NQZUlxVEhja2hWaVExVmVtOHNSVUtUdmcxbEtwYUNPd2UzeENpUldaa2lsZzVWbld0M2o1cTBxMS0wUjJ1MEZLc1lFSHduT3p5czFvdmZMQTV6Vnd4eGdPekdMUQ?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE91R1NQZUlxVEhja2hWaVExVmVtOHNSVUtUdmcxbEtwYUNPd2UzeENpUldaa2lsZzVWbld0M2o1cTBxMS0wUjJ1MEZLc1lFSHduT3p5czFvdmZMQTV6Vnd4eGdPekdMUQ?oc=5\" target=\"_blank\"&gt;Amazonプライム・ビデオで見逃せない映画30選【2026年最新】&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;WIRED.jp&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xUUpjaXlHRkVLdnFrUVNDUUdpdUdPaTdPT245MjVJVktxeVNVcFQ3eFNBXzl6ZmtLSXItN0FYUlVzZkZpczdnMFgzVDczZlpCME9RMlQ4WENSaTh0QUMwRUYxUzVTcTRkaUFj?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91R1NQZUlxVEhja2hWaVExVmVtOHNSVUtUdmcxbEtwYUNPd2UzeENpUldaa2lsZzVWbld0M2o1cTBxMS0wUjJ1MEZLc1lFSHduT3p5czFvdmZMQTV6Vnd4eGdPekdMUQ?oc=5",
       "articleId": ""
     },
     {
-      "title": "Amazonの衛星ネット「Amazon Leo」、配備数が450基超に 24基を追加打ち上げ（ケータイ Watch）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-22T07:57:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hTHVTdnVNNlBHVHdXdF9SY01ZOER0blF6WGROVFFia09hMDdFWVpfWXNJNHZnbUc0cUYxMUhOUDdDcFV3UHFHQkZmLVRsSmFrajVKY05zMWlhanNlcm0zNm03SmhhcXpxd29LeDRtYW90ZVJhOXZfN245d3MxLUk?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9hTHVTdnVNNlBHVHdXdF9SY01ZOER0blF6WGROVFFia09hMDdFWVpfWXNJNHZnbUc0cUYxMUhOUDdDcFV3UHFHQkZmLVRsSmFrajVKY05zMWlhanNlcm0zNm03SmhhcXpxd29LeDRtYW90ZVJhOXZfN245d3MxLUk?oc=5\" target=\"_blank\"&gt;Amazonの衛星ネット「Amazon Leo」、配備数が450基超に 24基を追加打ち上げ（ケータイ Watch）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
+      "title": "「Ｖポイント」アマゾンでためやすく、「経済圏」拡大へ三井住友ＦＧが強化策…買い物支払いに充当も",
+      "publisherName": "読売新聞",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XcnRUTGVzandKajFvMDg5a2p2eDZqclRJeXpuSjM3NW5zRktRcEtQN0FtajFhaTR1ZWFjYUgzbkJBMzZXbEg2QmdYdllKa3hyNlFFaklKZHZZaHktZk1uS0VmeWI?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XcnRUTGVzandKajFvMDg5a2p2eDZqclRJeXpuSjM3NW5zRktRcEtQN0FtajFhaTR1ZWFjYUgzbkJBMzZXbEg2QmdYdllKa3hyNlFFaklKZHZZaHktZk1uS0VmeWI?oc=5\" target=\"_blank\"&gt;「Ｖポイント」アマゾンでためやすく、「経済圏」拡大へ三井住友ＦＧが強化策…買い物支払いに充当も&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;読売新聞&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hTHVTdnVNNlBHVHdXdF9SY01ZOER0blF6WGROVFFia09hMDdFWVpfWXNJNHZnbUc0cUYxMUhOUDdDcFV3UHFHQkZmLVRsSmFrajVKY05zMWlhanNlcm0zNm03SmhhcXpxd29LeDRtYW90ZVJhOXZfN245d3MxLUk?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XcnRUTGVzandKajFvMDg5a2p2eDZqclRJeXpuSjM3NW5zRktRcEtQN0FtajFhaTR1ZWFjYUgzbkJBMzZXbEg2QmdYdllKa3hyNlFFaklKZHZZaHktZk1uS0VmeWI?oc=5",
       "articleId": ""
     },
     {
-      "title": "ビストラとＸエナジー、米原発の共同開発契約 アマゾンが電力購入（ロイター）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-22T04:24:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWXRLUXRfcTkyakVGRFJSZF9FUEQ4b0hjQ3NMNWYtdHJtOFB5Q0lOSFpqQm9CNTBTZnZPTlZ2U2s3b0dSWnh6Y0Ixc0pDcFdjMko2NzVYOWh6WmZKRWRwb28yb1Zmb29XX09RYV9CY2ZfOEgwQml5Z3ZrbE5DVEU?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWXRLUXRfcTkyakVGRFJSZF9FUEQ4b0hjQ3NMNWYtdHJtOFB5Q0lOSFpqQm9CNTBTZnZPTlZ2U2s3b0dSWnh6Y0Ixc0pDcFdjMko2NzVYOWh6WmZKRWRwb28yb1Zmb29XX09RYV9CY2ZfOEgwQml5Z3ZrbE5DVEU?oc=5\" target=\"_blank\"&gt;ビストラとＸエナジー、米原発の共同開発契約 アマゾンが電力購入（ロイター）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaWXRLUXRfcTkyakVGRFJSZF9FUEQ4b0hjQ3NMNWYtdHJtOFB5Q0lOSFpqQm9CNTBTZnZPTlZ2U2s3b0dSWnh6Y0Ixc0pDcFdjMko2NzVYOWh6WmZKRWRwb28yb1Zmb29XX09RYV9CY2ZfOEgwQml5Z3ZrbE5DVEU?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "インドネシア移転報道を否定 トルコのロシア製ミサイル",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T09:48:43.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81a0pKaFdsYUxQTHZRaXJYRW1UMUlRZ19CNHhIem91XzBNSE1Ba3JNRTliZk9UVDRLWUZUMWpWY3phVjQtSDFaaTVTV2FqZWx2Q0N0MGt6MHptN3J4WE5NMlZ4N2l6T2RzbGlv?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE81a0pKaFdsYUxQTHZRaXJYRW1UMUlRZ19CNHhIem91XzBNSE1Ba3JNRTliZk9UVDRLWUZUMWpWY3phVjQtSDFaaTVTV2FqZWx2Q0N0MGt6MHptN3J4WE5NMlZ4N2l6T2RzbGlv?oc=5\" target=\"_blank\"&gt;インドネシア移転報道を否定 トルコのロシア製ミサイル&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81a0pKaFdsYUxQTHZRaXJYRW1UMUlRZ19CNHhIem91XzBNSE1Ba3JNRTliZk9UVDRLWUZUMWpWY3phVjQtSDFaaTVTV2FqZWx2Q0N0MGt6MHptN3J4WE5NMlZ4N2l6T2RzbGlv?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "メタのAIショッピングエージェント「Muse」、アマゾンやユナイテッド航空が門を閉ざし小売の壁に直面",
+      "title": "米アマゾン、スタートアップInstinctのAIエージェントにストアを開放 外部ショッピングボット禁止を撤回",
       "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-22T18:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00VEctZWdoRnRvVmc3LVRmcUJ6Rk42QTkwRWxKeUFlSngyM2k4TDN6bW8xT1R1cnUzUkUxaVpuWFBtYlRuT1ZWaUlrVjJzaFg1MHVLMTlLYlVvUGMydjlLLWt6Z2NuRDdhMVR4bFMyclRLQ3NY?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE00VEctZWdoRnRvVmc3LVRmcUJ6Rk42QTkwRWxKeUFlSngyM2k4TDN6bW8xT1R1cnUzUkUxaVpuWFBtYlRuT1ZWaUlrVjJzaFg1MHVLMTlLYlVvUGMydjlLLWt6Z2NuRDdhMVR4bFMyclRLQ3NY?oc=5\" target=\"_blank\"&gt;メタのAIショッピングエージェント「Muse」、アマゾンやユナイテッド航空が門を閉ざし小売の壁に直面&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
+      "publishedAt": "2026-12-21T15:05:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZmxtdVRJRzVwWlllWF8wZzhfYUdEZXVDY3QxcXBUTkZlZk1ieTJGb1FjWnQyMkVpZjFmQnczTHZRc20wZGNXQnhZWGZHaEdjS01NMTRqNEZoSGQ0M2UtZ0VvbFZPQ0FKTEFlZGhjVU1MQ1Rm?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZmxtdVRJRzVwWlllWF8wZzhfYUdEZXVDY3QxcXBUTkZlZk1ieTJGb1FjWnQyMkVpZjFmQnczTHZRc20wZGNXQnhZWGZHaEdjS01NMTRqNEZoSGQ0M2UtZ0VvbFZPQ0FKTEFlZGhjVU1MQ1Rm?oc=5\" target=\"_blank\"&gt;米アマゾン、スタートアップInstinctのAIエージェントにストアを開放 外部ショッピングボット禁止を撤回&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00VEctZWdoRnRvVmc3LVRmcUJ6Rk42QTkwRWxKeUFlSngyM2k4TDN6bW8xT1R1cnUzUkUxaVpuWFBtYlRuT1ZWaUlrVjJzaFg1MHVLMTlLYlVvUGMydjlLLWt6Z2NuRDdhMVR4bFMyclRLQ3NY?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95ZmxtdVRJRzVwWlllWF8wZzhfYUdEZXVDY3QxcXBUTkZlZk1ieTJGb1FjWnQyMkVpZjFmQnczTHZRc20wZGNXQnhZWGZHaEdjS01NMTRqNEZoSGQ0M2UtZ0VvbFZPQ0FKTEFlZGhjVU1MQ1Rm?oc=5",
       "articleId": ""
     },
     {
-      "title": "米アマゾンで2年連続MVPも達成した私の「日本式折衝術」、人事評価と給料は交渉次第（Forbes JAPAN）",
+      "title": "「金庫が空っぽになるまで続ける」…アマゾン創業者ベゾス氏の元妻、再び10億ドル台の寄付（中央日報日本語版）",
       "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-21T05:15:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IekFaQXdkZW1DWjB1QVhKOXQ5VEEtTlA5YjdFS2FkbUNydV9PTllXZUJDUnNQQnZmSzRFQm1XQ2xRLVlWVVJDUHBLcGtQS1hXTkgwSGNONTFFTHNMaHFVQkpZTHBaVWRsanFVTVJSQUJYZThTeng3X1FNSTMwOUk?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1IekFaQXdkZW1DWjB1QVhKOXQ5VEEtTlA5YjdFS2FkbUNydV9PTllXZUJDUnNQQnZmSzRFQm1XQ2xRLVlWVVJDUHBLcGtQS1hXTkgwSGNONTFFTHNMaHFVQkpZTHBaVWRsanFVTVJSQUJYZThTeng3X1FNSTMwOUk?oc=5\" target=\"_blank\"&gt;米アマゾンで2年連続MVPも達成した私の「日本式折衝術」、人事評価と給料は交渉次第（Forbes JAPAN）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ITW8xN2NQRWxURFN6TXotQnVOWm9GWFQyZEVkOHEyTU85cHJXSV9JdGNqYnFRVTNQU2tQM2Q2WkR5QmVPb05XTWpvb3JYYlRUWnZaekxBTXRFTW5MRW9CbldxODFIcF9aeUZDdFM1WEM5TTRRczNrX0IxVWFzMGs?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ITW8xN2NQRWxURFN6TXotQnVOWm9GWFQyZEVkOHEyTU85cHJXSV9JdGNqYnFRVTNQU2tQM2Q2WkR5QmVPb05XTWpvb3JYYlRUWnZaekxBTXRFTW5MRW9CbldxODFIcF9aeUZDdFM1WEM5TTRRczNrX0IxVWFzMGs?oc=5\" target=\"_blank\"&gt;「金庫が空っぽになるまで続ける」…アマゾン創業者ベゾス氏の元妻、再び10億ドル台の寄付（中央日報日本語版）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IekFaQXdkZW1DWjB1QVhKOXQ5VEEtTlA5YjdFS2FkbUNydV9PTllXZUJDUnNQQnZmSzRFQm1XQ2xRLVlWVVJDUHBLcGtQS1hXTkgwSGNONTFFTHNMaHFVQkpZTHBaVWRsanFVTVJSQUJYZThTeng3X1FNSTMwOUk?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ITW8xN2NQRWxURFN6TXotQnVOWm9GWFQyZEVkOHEyTU85cHJXSV9JdGNqYnFRVTNQU2tQM2Q2WkR5QmVPb05XTWpvb3JYYlRUWnZaekxBTXRFTW5MRW9CbldxODFIcF9aeUZDdFM1WEM5TTRRczNrX0IxVWFzMGs?oc=5",
       "articleId": ""
     },
     {
-      "title": "「日本が大好き。ただ…」ロシアの国民的キャスターの娘が東大に留学 「かわいい文化」が政治への関心そらす【『さよなら、私のロシア』監督と娘が語る祖国】",
-      "publisherName": "信濃毎日新聞デジタル",
-      "publishedAt": "2026-12-26T08:00:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fenVCYWE3Z3hiZVJMQlJsam9SbTdGQWFJTGV1X2xySkltOW9Wck40Sjc2R2s3Y1N0UnlEY19IRGlkNk1wZzgycHJsV2RtVlVPa0I5S2lBMW4yNVJRZzJJQkRRYlM5bHh1NWNF?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1fenVCYWE3Z3hiZVJMQlJsam9SbTdGQWFJTGV1X2xySkltOW9Wck40Sjc2R2s3Y1N0UnlEY19IRGlkNk1wZzgycHJsV2RtVlVPa0I5S2lBMW4yNVJRZzJJQkRRYlM5bHh1NWNF?oc=5\" target=\"_blank\"&gt;「日本が大好き。ただ…」ロシアの国民的キャスターの娘が東大に留学 「かわいい文化」が政治への関心そらす【『さよなら、私のロシア』監督と娘が語る祖国】&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
+      "title": "今年もサンタが船でやってきた アマゾンの子どもらにプレゼント（AP通信）",
+      "publisherName": "Yahoo!ニュース",
+      "publishedAt": "2026-12-22T02:50:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNzg4cDFlNUpCRlYwTzBvc3lzbXVFaWhkM0RjdUxOOF9haEk3NG9GR2tvT05fNUhNd3B1ajlEdWRvRU43d2RxeFI5U1NNZGE4TzB2ZmNlakNmc0k2ajJwUVZnTk54aVROX1BERDZRLVFXRDBkVXJ0NHF2d0ZudFU?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNzg4cDFlNUpCRlYwTzBvc3lzbXVFaWhkM0RjdUxOOF9haEk3NG9GR2tvT05fNUhNd3B1ajlEdWRvRU43d2RxeFI5U1NNZGE4TzB2ZmNlakNmc0k2ajJwUVZnTk54aVROX1BERDZRLVFXRDBkVXJ0NHF2d0ZudFU?oc=5\" target=\"_blank\"&gt;今年もサンタが船でやってきた アマゾンの子どもらにプレゼント（AP通信）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fenVCYWE3Z3hiZVJMQlJsam9SbTdGQWFJTGV1X2xySkltOW9Wck40Sjc2R2s3Y1N0UnlEY19IRGlkNk1wZzgycHJsV2RtVlVPa0I5S2lBMW4yNVJRZzJJQkRRYlM5bHh1NWNF?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNzg4cDFlNUpCRlYwTzBvc3lzbXVFaWhkM0RjdUxOOF9haEk3NG9GR2tvT05fNUhNd3B1ajlEdWRvRU43d2RxeFI5U1NNZGE4TzB2ZmNlakNmc0k2ajJwUVZnTk54aVROX1BERDZRLVFXRDBkVXJ0NHF2d0ZudFU?oc=5",
       "articleId": ""
     },
     {
@@ -575,43 +595,13 @@
       "articleId": ""
     },
     {
-      "title": "amazonほしい物リストによる寄附",
-      "publisherName": "札幌市",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDVWhSOVg3VlVBNUljbzFXc3R6TnMwZXdlZm82ekg3d3lxY2g1bHdmMTJZX1hPbHo3VUdROHVIN0xiWXZBUEtJTVBRZk1PVHhDeUxIaHVCdw?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDVWhSOVg3VlVBNUljbzFXc3R6TnMwZXdlZm82ekg3d3lxY2g1bHdmMTJZX1hPbHo3VUdROHVIN0xiWXZBUEtJTVBRZk1PVHhDeUxIaHVCdw?oc=5\" target=\"_blank\"&gt;amazonほしい物リストによる寄附&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;札幌市&lt;/font&gt;",
+      "title": "蔵内前議長、業者の選定関与か 福岡県議会海外視察、宿泊先にも",
+      "publisherName": "信濃毎日新聞デジタル",
+      "publishedAt": "2026-12-27T08:03:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQTZaNFVRck14ZEtjMzJVSFREYWRiamFQSk9ubnVwM01iUHVWSlNLM09ic05PbU5RMmRkWjJBY3MzamppSG93RTY5bjRVWEdPblZNdkdVbWV6MzB4UzVKZnMwWVBGbTBCTC0w?oc=5",
+      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQTZaNFVRck14ZEtjMzJVSFREYWRiamFQSk9ubnVwM01iUHVWSlNLM09ic05PbU5RMmRkWjJBY3MzamppSG93RTY5bjRVWEdPblZNdkdVbWV6MzB4UzVKZnMwWVBGbTBCTC0w?oc=5\" target=\"_blank\"&gt;蔵内前議長、業者の選定関与か 福岡県議会海外視察、宿泊先にも&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;信濃毎日新聞デジタル&lt;/font&gt;",
       "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDVWhSOVg3VlVBNUljbzFXc3R6TnMwZXdlZm82ekg3d3lxY2g1bHdmMTJZX1hPbHo3VUdROHVIN0xiWXZBUEtJTVBRZk1PVHhDeUxIaHVCdw?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "米アマゾン、ビストラ、X-エナジーがペンシルベニア州で960MW小型モジュール炉計画に共同参画",
-      "publisherName": "BigGo ファイナンス",
-      "publishedAt": "2026-12-21T13:55:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ySkpOeWpxRjg0akpSN3pPdGlpcjlRamZRWnpkR2xuOUJhUWtwN3JLbUxuTEpuTmpZUUdVdFcxSVliY0tmMnA4aDF1eUt2T1F3U1ZsZ211ZzZwV25kU1lGaDBwNF9PRjd3WTVFeWpzWXZ1SGhJ?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5ySkpOeWpxRjg0akpSN3pPdGlpcjlRamZRWnpkR2xuOUJhUWtwN3JLbUxuTEpuTmpZUUdVdFcxSVliY0tmMnA4aDF1eUt2T1F3U1ZsZ211ZzZwV25kU1lGaDBwNF9PRjd3WTVFeWpzWXZ1SGhJ?oc=5\" target=\"_blank\"&gt;米アマゾン、ビストラ、X-エナジーがペンシルベニア州で960MW小型モジュール炉計画に共同参画&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;BigGo ファイナンス&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ySkpOeWpxRjg0akpSN3pPdGlpcjlRamZRWnpkR2xuOUJhUWtwN3JLbUxuTEpuTmpZUUdVdFcxSVliY0tmMnA4aDF1eUt2T1F3U1ZsZ211ZzZwV25kU1lGaDBwNF9PRjd3WTVFeWpzWXZ1SGhJ?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "63%オフも！Amazonタイムセールで「寝袋」や「カーサイドテント」が今ならお買い得ですよ",
-      "publisherName": "ROOMIE（ルーミー）",
-      "publishedAt": "2026-12-24T01:00:02.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fWXZuZ1MzakdkUG01bk5xbzhnX3U1TmpuM2NyTjZYUzJWdkcwS19lZUhqN1lCd1hKdk5oX2pIclJ0SEtaeHR2aUVPWFlHOUE?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fWXZuZ1MzakdkUG01bk5xbzhnX3U1TmpuM2NyTjZYUzJWdkcwS19lZUhqN1lCd1hKdk5oX2pIclJ0SEtaeHR2aUVPWFlHOUE?oc=5\" target=\"_blank\"&gt;63%オフも！Amazonタイムセールで「寝袋」や「カーサイドテント」が今ならお買い得ですよ&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;ROOMIE（ルーミー）&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fWXZuZ1MzakdkUG01bk5xbzhnX3U1TmpuM2NyTjZYUzJWdkcwS19lZUhqN1lCd1hKdk5oX2pIclJ0SEtaeHR2aUVPWFlHOUE?oc=5",
-      "articleId": ""
-    },
-    {
-      "title": "アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放（ロイター）",
-      "publisherName": "Yahoo!ニュース",
-      "publishedAt": "2026-12-21T23:56:29.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WaWk3aFh2QzllaEJtN2FURU0tbXExSnV5emxTbVdrV1h3QUZlWGVzN3VyNVJTTDdkVU12dEhYX1N6a1dNRDF3Z0ZlWVp5djd1c1BEUzc3MHQzeHQxNXlPREVjck9IX3pfQlJ3Z3M0bWMwd3ZFT2VGMWtKZDlMOTg?oc=5",
-      "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5WaWk3aFh2QzllaEJtN2FURU0tbXExSnV5emxTbVdrV1h3QUZlWGVzN3VyNVJTTDdkVU12dEhYX1N6a1dNRDF3Z0ZlWVp5djd1c1BEUzc3MHQzeHQxNXlPREVjck9IX3pfQlJ3Z3M0bWMwd3ZFT2VGMWtKZDlMOTg?oc=5\" target=\"_blank\"&gt;アマゾン、買い物支援で外部ＡＩサービスと提携 異例の開放（ロイター）&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
-      "query": "アマゾン",
-      "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WaWk3aFh2QzllaEJtN2FURU0tbXExSnV5emxTbVdrV1h3QUZlWGVzN3VyNVJTTDdkVU12dEhYX1N6a1dNRDF3Z0ZlWVp5djd1c1BEUzc3MHQzeHQxNXlPREVjck9IX3pfQlJ3Z3M0bWMwd3ZFT2VGMWtKZDlMOTg?oc=5",
+      "googleNewsUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQTZaNFVRck14ZEtjMzJVSFREYWRiamFQSk9ubnVwM01iUHVWSlNLM09ic05PbU5RMmRkWjJBY3MzamppSG93RTY5bjRVWEdPblZNdkdVbWV6MzB4UzVKZnMwWVBGbTBCTC0w?oc=5",
       "articleId": ""
     }
   ]
