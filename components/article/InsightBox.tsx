@@ -7,7 +7,7 @@ type Props = {
   body?: string
 }
 
-export function InsightBox({ title = "?? ????", body, children }: Props) {
+export function InsightBox({ title = "실무 인사이트", body, children }: Props) {
   return (
     <ArticleAlert icon={Lightbulb} title={title} tone="brand" body={body}>
       {children}

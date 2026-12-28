@@ -17,7 +17,7 @@ function normalize(stage: Stage) {
   }
 }
 
-export function Funnel({ title = "??? ???? ??", stages = [] }: Props) {
+export function Funnel({ title = "어디서 끊기는지 보기", stages = [] }: Props) {
   return (
     <ArticleBlock tone="default">
       <ArticleTitle>{title}</ArticleTitle>

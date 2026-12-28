@@ -23,7 +23,7 @@ function asCard(card: Card) {
   }
 }
 
-export function InfoCardGrid({ title = "??? ????", cards = [], items = [] }: Props) {
+export function InfoCardGrid({ title = "핵심만 정리하면", cards = [], items = [] }: Props) {
   const list = (cards.length > 0 ? cards : items).map(asCard).filter((card) => card.title || card.body)
 
   return (

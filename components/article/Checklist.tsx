@@ -7,7 +7,7 @@ type Props = {
   items: string[]
 }
 
-export function Checklist({ title = "?? ??? ??", items = [] }: Props) {
+export function Checklist({ title = "바로 확인할 항목", items = [] }: Props) {
   return (
     <ArticleBlock tone="muted">
       <ArticleTitle>{title}</ArticleTitle>

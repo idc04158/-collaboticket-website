@@ -7,13 +7,13 @@ type Props = {
   cons: string[]
 }
 
-export function ProsCons({ title = "??? ???", pros, cons }: Props) {
+export function ProsCons({ title = "장점과 리스크", pros, cons }: Props) {
   return (
     <ArticleBlock tone="default">
       <ArticleTitle>{title}</ArticleTitle>
       <div className={cn("grid sm:grid-cols-2", articleSpaceClass.mt2, articleSpaceClass.gap2)}>
         <ArticleCell className="border-brand/25 bg-brand-light/40 dark:bg-brand/10">
-          <ArticleLabel className="text-brand">??</ArticleLabel>
+          <ArticleLabel className="text-brand">장점</ArticleLabel>
           <ul className={cn("article-list", articleSpaceClass.mt2)}>
             {pros.map((item) => (
               <li key={item} className="article-list-item">
@@ -28,12 +28,12 @@ export function ProsCons({ title = "??? ???", pros, cons }: Props) {
           </ul>
         </ArticleCell>
         <ArticleCell>
-          <ArticleLabel>?? / ???</ArticleLabel>
+          <ArticleLabel>단점 / 리스크</ArticleLabel>
           <ul className={cn("article-list", articleSpaceClass.mt2)}>
             {cons.map((item) => (
               <li key={item} className="article-list-item">
                 <span className="article-list-item__marker text-muted-foreground" aria-hidden="true">
-                  ?
+                  −
                 </span>
                 <div className="article-list-item__body">
                   <p className="article-list-item__title font-normal">{item}</p>

@@ -9,9 +9,9 @@ type Props = {
   action: string
 }
 
-const LABELS = ["??", "??", "??", "??"] as const
+const LABELS = ["문제", "원인", "확인", "실행"] as const
 
-export function Framework({ title = "?? ?? ??", problem, cause, check, action }: Props) {
+export function Framework({ title = "실무 진단 순서", problem, cause, check, action }: Props) {
   const steps = [problem, cause, check, action]
 
   return (

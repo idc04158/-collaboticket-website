@@ -32,7 +32,7 @@ function asText(value: unknown) {
 }
 
 export function CauseEffect({
-  title = "???? ????",
+  title = "원인에서 해결까지",
   cause,
   effect,
   impact,

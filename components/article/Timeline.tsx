@@ -13,7 +13,7 @@ function normalize(item: Item, index: number) {
   return item
 }
 
-export function Timeline({ title = "?? ????", items }: Props) {
+export function Timeline({ title = "진행 타임라인", items }: Props) {
   return (
     <ArticleBlock tone="default">
       <ArticleTitle>{title}</ArticleTitle>

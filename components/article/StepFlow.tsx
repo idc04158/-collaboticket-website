@@ -13,7 +13,7 @@ function normalize(step: Step) {
   return { title: step.title, description: step.description || step.body || step.text }
 }
 
-export function StepFlow({ title = "?? ??", steps = [] }: Props) {
+export function StepFlow({ title = "실행 순서", steps = [] }: Props) {
   return (
     <ArticleBlock tone="default">
       {title ? <ArticleTitle>{title}</ArticleTitle> : null}
