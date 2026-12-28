@@ -11,7 +11,7 @@ function toList(value: string | string[]) {
   return Array.isArray(value) ? value : [value]
 }
 
-export function BeforeAfter({ title = "??? ?? ?", before, after }: Props) {
+export function BeforeAfter({ title = "바꾸기 전과 후", before, after }: Props) {
   const beforeItems = toList(before)
   const afterItems = toList(after)
 
@@ -20,7 +20,7 @@ export function BeforeAfter({ title = "??? ?? ?", before, after }: Props) {
       <ArticleTitle>{title}</ArticleTitle>
       <div className={cn("grid sm:grid-cols-2", articleSpaceClass.mt2, articleSpaceClass.gap2)}>
         <ArticleCell>
-          <ArticleLabel>?? ?</ArticleLabel>
+          <ArticleLabel>변경 전</ArticleLabel>
           <ul className={cn(articleSpaceClass.mt2, articleSpaceClass.stack1)}>
             {beforeItems.map((item) => (
               <li key={item} className={cn(articleTypeClass.caption, "text-foreground/85")}>
@@ -30,7 +30,7 @@ export function BeforeAfter({ title = "??? ?? ?", before, after }: Props) {
           </ul>
         </ArticleCell>
         <ArticleCell className="border-brand/25 bg-brand-light/40 dark:bg-brand/10">
-          <ArticleLabel className="text-brand">?? ?</ArticleLabel>
+          <ArticleLabel className="text-brand">변경 후</ArticleLabel>
           <ul className={cn(articleSpaceClass.mt2, articleSpaceClass.stack1)}>
             {afterItems.map((item) => (
               <li key={item} className={cn(articleTypeClass.caption, "text-foreground/90")}>

@@ -14,7 +14,7 @@ function asBranch(value: Branch) {
   return Array.isArray(value) ? value.filter(Boolean).join(" ") : value
 }
 
-export function DecisionTree({ title = "?? ?????", question, yes, no }: Props) {
+export function DecisionTree({ title = "먼저 확인하세요", question, yes, no }: Props) {
   const yesText = asBranch(yes)
   const noText = asBranch(no)
   return (

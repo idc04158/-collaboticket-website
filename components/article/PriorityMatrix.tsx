@@ -19,12 +19,12 @@ const priorityStyle: Record<string, string> = {
 }
 
 const priorityLabel: Record<string, string> = {
-  high: "??",
-  medium: "??",
-  low: "??",
+  high: "높음",
+  medium: "보통",
+  low: "낮음",
 }
 
-export function PriorityMatrix({ title = "??? ?? ??", items }: Props) {
+export function PriorityMatrix({ title = "무엇을 먼저 할지", items }: Props) {
   return (
     <ArticleBlock tone="muted">
       <ArticleTitle>{title}</ArticleTitle>

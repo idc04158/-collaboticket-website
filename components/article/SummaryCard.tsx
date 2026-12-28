@@ -16,7 +16,7 @@ function asPoint(point: Point) {
   return [point.label, point.body || point.text].filter(Boolean).join(": ")
 }
 
-export function SummaryCard({ title = "? ?? ??", points = [], items = [], body, children }: Props) {
+export function SummaryCard({ title = "이 글의 핵심", points = [], items = [], body, children }: Props) {
   const lines = (points.length > 0 ? points : items).map(asPoint).filter(Boolean)
 
   return (
