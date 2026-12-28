@@ -30,11 +30,12 @@ import { transformInsightFaqToAccordion } from "@/lib/transform-insight-faq"
 import { transformInsightSectionHeadings } from "@/lib/insight-sections"
 import { sanitizeInsightBody } from "@/lib/sanitize-insight-content"
 import { extractInsightTocFromSource } from "@/lib/render-insight-mdx"
-import { renderInsightMarkdown, splitSummaryBullets } from "@/lib/render-insight-markdown"
 import {
-  isInsightChecklistHeading,
-  stripInsightChecklistSection,
-} from "@/lib/strip-insight-checklist-section"
+  isInsightRenderOnlyHeading,
+  stripInsightRenderSections,
+} from "@/lib/strip-insight-render-sections"
+import { renderInsightMarkdown, splitSummaryBullets } from "@/lib/render-insight-markdown"
+import { stripInsightChecklistSection } from "@/lib/strip-insight-checklist-section"
 import { cn } from "@/lib/utils"
 
 type PageProps = {
@@ -70,8 +71,9 @@ function prepareInsightContent(
   body = transformInsightSectionHeadings(body)
   body = transformInsightCasesToComponent(body)
   const { body: withoutReferences, items: references } = extractInsightReferences(body)
+  const strippedBody = stripInsightRenderSections(withoutReferences)
   return {
-    body: ensureInsightMidVisual(transformInsightFaqToAccordion(withoutReferences)),
+    body: ensureInsightMidVisual(transformInsightFaqToAccordion(strippedBody)),
     references,
   }
 }
@@ -136,7 +138,7 @@ export default async function InsightDetailPage({ params }: PageProps) {
     ? extractInsightTocFromSource(renderBody)
     : markdownResult!.toc
   const summaryBullets = splitSummaryBullets(meta.aiSummary)
-  const visibleToc = toc.filter((item) => !isInsightChecklistHeading(item.text))
+  const visibleToc = toc.filter((item) => !isInsightRenderOnlyHeading(item.text))
   const tocItems =
     visibleToc.filter((item) => item.level === 2).length > 0
       ? visibleToc.filter((item) => item.level === 2).slice(0, 8)
