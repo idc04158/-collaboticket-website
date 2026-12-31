@@ -305,7 +305,7 @@ export const serviceComparisonRows: ServiceRow[] = [
 export const japanPlatforms = [
   {
     name: "Qoo10",
-    image: "/platforms/platform-qoo10.png",
+    image: "/platforms/platform-qoo10.webp",
     imageAlt: "Qoo10 일본 오픈마켓 플랫폼",
     category: "오픈마켓",
     paragraphs: [
@@ -316,7 +316,7 @@ export const japanPlatforms = [
   },
   {
     name: "Rakuten",
-    image: "/platforms/platform-rakuten.png",
+    image: "/platforms/platform-rakuten.webp",
     imageAlt: "Rakuten 일본 EC 플랫폼",
     category: "오픈마켓",
     paragraphs: [
@@ -327,7 +327,7 @@ export const japanPlatforms = [
   },
   {
     name: "Amazon Japan",
-    image: "/platforms/platform-amazon-japan.png",
+    image: "/platforms/platform-amazon-japan.webp",
     imageAlt: "Amazon Japan 마켓플레이스",
     category: "오픈마켓",
     paragraphs: [
@@ -338,7 +338,7 @@ export const japanPlatforms = [
   },
   {
     name: "Yahoo Shopping",
-    image: "/platforms/platform-yahoo-shopping.png",
+    image: "/platforms/platform-yahoo-shopping.webp",
     imageAlt: "Yahoo Shopping 일본 EC",
     category: "오픈마켓",
     paragraphs: [
@@ -349,7 +349,7 @@ export const japanPlatforms = [
   },
   {
     name: "TikTok Japan",
-    image: "/platforms/platform-tiktok.png",
+    image: "/platforms/platform-tiktok.webp",
     imageAlt: "TikTok Japan SNS 마케팅",
     category: "SNS",
     paragraphs: [
@@ -360,7 +360,7 @@ export const japanPlatforms = [
   },
   {
     name: "Instagram",
-    image: "/platforms/platform-instagram.png",
+    image: "/platforms/platform-instagram.webp",
     imageAlt: "Instagram 일본 SNS 마케팅",
     category: "SNS",
     paragraphs: [
@@ -371,7 +371,7 @@ export const japanPlatforms = [
   },
   {
     name: "LINE",
-    image: "/platforms/platform-line.png",
+    image: "/platforms/platform-line.webp",
     imageAlt: "LINE 일본 CRM·메신저 마케팅",
     category: "SNS",
     paragraphs: [
@@ -683,6 +683,8 @@ export const footerCompanyInfo = {
   phone: "070-8057-6518",
   email: "partner@collaboticket.com",
   address: "서울특별시 마포구 포은로8길 29, 477",
+  representative: "강지예",
+  businessNumber: "436-36-00682",
 } as const
 
 export const footerServiceLinks = [

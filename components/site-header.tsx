@@ -77,7 +77,7 @@ export function SiteHeader() {
             </div>
             <button
               type="button"
-              className="flex size-10 items-center justify-center rounded-lg border border-border lg:hidden"
+              className="flex size-11 items-center justify-center rounded-lg border border-border lg:hidden"
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav"

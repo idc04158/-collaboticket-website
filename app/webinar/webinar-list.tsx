@@ -74,6 +74,21 @@ export function WebinarList() {
           ))}
         </div>
       </section>
+
+      <section className="rounded-2xl border border-border bg-card p-8">
+        <h2 className="text-xl font-semibold">지난 웨비나 요약과 상담</h2>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          종료된 세션의 요약 자료가 필요하면 상담 폼에 웨비나 이름을 남겨 주세요. 실행 상담도 같은 폼에서 접수됩니다.
+        </p>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <Button asChild className="w-fit bg-[#00B140] text-white transition hover:bg-[#009C38]">
+            <Link href="/contact?topic=webinar">상담 신청하기</Link>
+          </Button>
+          <Button asChild variant="outline" className="w-fit">
+            <Link href="/contact?topic=webinar&source=webinar-materials">지난 웨비나 자료 요청</Link>
+          </Button>
+        </div>
+      </section>
     </div>
   )
 }

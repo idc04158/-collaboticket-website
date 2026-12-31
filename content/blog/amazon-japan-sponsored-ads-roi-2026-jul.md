@@ -1,5 +1,5 @@
 ---
-title: Amazon Japan 광고비는 쓰는데 매출이 안 오를 때 예산 배분 순서
+title: Amazon Japan 광고비가 안 먹으면 예산을 더 넣지 않습니다
 description: 광고비가 안 먹으면 예산을 더 넣지 않는다. Search Term부터 끊고 Products·Brands 순으로 나눈다.
 category: Open Market
 tags:

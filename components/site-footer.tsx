@@ -14,11 +14,11 @@ import {
 const legalLinks = [
   {
     label: "개인정보처리방침",
-    href: "https://docs.google.com/document/d/1m-BzQlt-8e2Uo3htd9P7KiDeuX1w61o2-y2jVOfND2I/view",
+    href: "/privacy",
   },
   {
     label: "이용약관",
-    href: "https://docs.google.com/document/d/1m-BzQlt-8e2Uo3htd9P7KiDeuX1w61o2-y2jVOfND2I/view",
+    href: "/terms",
   },
 ]
 
@@ -111,6 +111,11 @@ export function SiteFooter() {
                 <address className="not-italic leading-relaxed">{footerCompanyInfo.address}</address>
               </li>
             </ul>
+            <p className="text-xs leading-relaxed text-white/45">
+              대표자 {footerCompanyInfo.representative}
+              <br />
+              사업자등록번호 {footerCompanyInfo.businessNumber}
+            </p>
           </div>
 
           {/* 2. 서비스 */}
@@ -133,15 +138,9 @@ export function SiteFooter() {
           <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
             <div className="flex flex-wrap gap-4 text-xs text-white/40">
               {legalLinks.map((link) => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition hover:text-brand"
-                >
+                <Link key={link.label} href={link.href} className="transition hover:text-brand">
                   {link.label}
-                </a>
+                </Link>
               ))}
             </div>
             <p className="text-xs text-white/35">© 2020–2026 CollaboTicket. All rights reserved.</p>

@@ -91,7 +91,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
   }
 
-  const description = toMetaDescription(result.description, result.aiSummary)
+  const rawDescription = toMetaDescription(result.description, result.aiSummary)
+  const description =
+    rawDescription.replace(/\s+/g, "") === result.title.replace(/\s+/g, "")
+      ? toMetaDescription(result.aiSummary, rawDescription)
+      : rawDescription
   const images = result.image ? [{ url: result.image }] : undefined
 
   return {

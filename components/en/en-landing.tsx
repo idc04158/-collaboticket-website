@@ -51,8 +51,16 @@ function EnFooter() {
           </li>
         </ul>
       </div>
-      <div className="mx-auto max-w-7xl border-t border-white/10 px-6 py-6 lg:px-8">
-        <p className="text-xs text-white/35">© 2020–2026 CollaboTicket. All rights reserved.</p>
+      <div className="mx-auto flex max-w-7xl flex-col gap-3 border-t border-white/10 px-6 py-6 text-xs text-white/45 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+        <div className="flex flex-wrap gap-4">
+          <a href="/privacy" className="transition hover:text-brand">
+            Privacy
+          </a>
+          <a href="/terms" className="transition hover:text-brand">
+            Terms
+          </a>
+        </div>
+        <p className="text-white/35">© 2020–2026 CollaboTicket. All rights reserved.</p>
       </div>
     </footer>
   )

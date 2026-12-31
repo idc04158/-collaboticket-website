@@ -32,6 +32,12 @@ export function EnContactForm() {
 
     const form = new FormData(event.currentTarget)
     const value = (key: string) => String(form.get(key) ?? "").trim()
+    const phone = value("phone").replace(/[\s()-]/g, "")
+    if (!/^\+?\d{8,15}$/.test(phone)) {
+      setStatus("error")
+      setErrorMessage("Please enter a reachable phone or WhatsApp number.")
+      return
+    }
 
     setStatus("submitting")
     setErrorMessage("")

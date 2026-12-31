@@ -41,7 +41,7 @@ export function EnHeader() {
           </a>
           <button
             type="button"
-            className="flex size-10 items-center justify-center rounded-lg border border-border lg:hidden"
+            className="flex size-11 items-center justify-center rounded-lg border border-border lg:hidden"
             onClick={() => setMobileOpen((open) => !open)}
             aria-expanded={mobileOpen}
             aria-controls="en-mobile-nav"

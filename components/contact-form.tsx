@@ -96,8 +96,13 @@ export function ContactForm({ onSuccess, submitLabel = "상담 신청하기" }: 
       setInquirySource("newsletter")
       setDetail((prev) => prev || "인사이트 뉴스레터 구독을 신청합니다. 매주 일본 시장 데이터 메일 수신을 원합니다.")
     } else if (topicFromQuery === "webinar") {
-      setInquirySource("webinar")
-      setDetail((prev) => prev || "웨비나 사전 신청을 요청합니다.")
+      setInquirySource(sourceFromQuery || "webinar")
+      setDetail((prev) =>
+        prev ||
+        (sourceFromQuery === "webinar-materials"
+          ? "지난 웨비나 요약 자료를 요청합니다."
+          : "웨비나 사전 신청을 요청합니다."),
+      )
     } else if (topicFromQuery === "insight-mid" || topicFromQuery === "diagnosis" || topicFromQuery === "insight-action") {
       setInquirySource(sourceFromQuery || topicFromQuery)
     } else if (topicFromQuery || sourceFromQuery) {
@@ -119,6 +124,12 @@ export function ContactForm({ onSuccess, submitLabel = "상담 신청하기" }: 
     const services = formData.getAll("services").join(", ")
     if (!services) {
       setFormError("필요한 서비스를 1개 이상 선택해주세요.")
+      return
+    }
+
+    const phone = String(formData.get("phone") || "").replace(/\s+/g, "")
+    if (!/^(?:\+82-?|0)\d{1,2}-?\d{3,4}-?\d{4}$/.test(phone)) {
+      setFormError("연락 가능한 전화번호를 확인해 주세요. 예: 010-1234-5678")
       return
     }
 
@@ -371,7 +382,7 @@ export function ContactForm({ onSuccess, submitLabel = "상담 신청하기" }: 
         <input type="checkbox" name="consent" className="mr-2" />
         개인정보 수집 및 이용에 동의합니다. <span className="font-bold text-[#00B140]">(필수)</span>{" "}
         <a
-          href="https://docs.google.com/document/d/1m-BzQlt-8e2Uo3htd9P7KiDeuX1w61o2-y2jVOfND2I/view"
+          href="/privacy"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#00B140] underline"

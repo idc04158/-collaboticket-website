@@ -1,6 +1,6 @@
 ---
 title: Amazon Japan 광고비는 쓰는데 매출이 안 오를 때 예산 배분 순서
-description: Amazon Japan 광고비는 쓰는데 매출이 안 오를 때 예산 배분 순서
+description: 광고비를 더 쓰기 전에 판매 가능한 상품과 검색어에서 클릭·장바구니·구매가 끊기는 지점을 먼저 봅니다.
 category: Open Market
 tags:
   - Amazon
