@@ -148,7 +148,7 @@ export function EnLanding() {
                 Everything you need to sell in Japan, run by one team
               </h2>
               <p className={typeLead("type-lead--center mt-4 text-muted-foreground")}>
-                Pick a single service or combine them. Most engagements are monthly retainers with fixed pricing.
+                Pick a single service or combine them. Entrance offers show a starting price; other ranges are shared in materials.
               </p>
             </div>
 

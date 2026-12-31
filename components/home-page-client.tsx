@@ -8,6 +8,7 @@ import { ServicesSection } from "@/components/services-section"
 import { InfluencerNetworkSection } from "@/components/influencer-network-section"
 import { StrengthsSection } from "@/components/strengths-section"
 import { OperationProcessSection } from "@/components/operation-process-section"
+import { PricingLeadSection } from "@/components/pricing-lead-section"
 import { SubscriptionSection } from "@/components/subscription-section"
 import { JapanPlatformsSection } from "@/components/japan-platforms-section"
 import { InfluencerDataLabSection } from "@/components/influencer-data-lab-section"
@@ -61,6 +62,7 @@ export function HomePageClient({
         <StrengthsSection />
         <OperationProcessSection />
         <SubscriptionSection />
+        <PricingLeadSection />
         <JapanPlatformsSection />
         <InfluencerDataLabSection />
         <TrustHighlightsSection />

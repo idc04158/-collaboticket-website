@@ -10,7 +10,7 @@ export function CtaSection() {
           일본 실행, 상담으로 시작하세요
         </h2>
         <p className="type-lead mt-5 text-lg text-white/85">
-          채널 진단과 우선순위 설계부터 월 정찰제 운영까지 — 필요한 범위만 제안드립니다.
+          채널 진단과 우선순위 설계부터 운영 범위까지, 필요한 내용은 자료로 안내합니다.
         </p>
 
         <Link

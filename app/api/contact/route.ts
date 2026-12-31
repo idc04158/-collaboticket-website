@@ -70,36 +70,37 @@ function asSelfDiagnosis(value: unknown): SelfDiagnosisInput | undefined {
 }
 
 function validateInquiry(body: Record<string, unknown>): InquiryInput | null {
+  const source = asString(body.source) || "homepage"
+  const isMaterialsRequest = source === "materials-request"
+
   const input: InquiryInput = {
     name: asString(body.name),
     company: asString(body.company),
     email: asString(body.email),
-    phone: asString(body.phone),
-    category: asString(body.category),
+    phone: asString(body.phone) || (isMaterialsRequest ? "-" : ""),
+    category: asString(body.category) || (isMaterialsRequest ? "자료 요청" : ""),
     services: asStringArray(body.services),
-    salesStatus: asString(body.salesStatus),
+    salesStatus: asString(body.salesStatus) || (isMaterialsRequest ? "자료 요청" : ""),
     monthlyRevenue: asString(body.monthlyRevenue),
     budget: asString(body.budget),
     startTiming: asString(body.startTiming),
     channels: asString(body.channels),
-    goal: asString(body.goal),
-    detail: asString(body.detail),
-    source: asString(body.source) || "homepage",
+    goal: asString(body.goal) || (isMaterialsRequest ? "단가표·소개서 요청" : ""),
+    detail: asString(body.detail) || (isMaterialsRequest ? `관심 영역: ${asStringArray(body.services).join(", ")}` : ""),
+    source,
     selfDiagnosis: asSelfDiagnosis(body.selfDiagnosis),
     contentContext: asContentContext(body.contentContext),
   }
 
-  const required = [
-    input.name,
-    input.company,
-    input.email,
-    input.phone,
-    input.category,
-    input.salesStatus,
-    input.goal,
-  ]
+  const required = isMaterialsRequest
+    ? [input.name, input.company, input.email]
+    : [input.name, input.company, input.email, input.phone, input.category, input.salesStatus, input.goal]
 
   if (required.some((item) => !item) || input.services.length === 0) {
+    return null
+  }
+
+  if (isMaterialsRequest && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.email)) {
     return null
   }
 
@@ -274,7 +275,9 @@ export async function POST(request: Request) {
             text: `${inquiryMessage}\n\nCRM ID: ${inquiry.id}`,
           })
         : Promise.resolve(false),
-      sendEmail(buildCustomerConfirmation(inquiryInput, inquiryMessage)),
+      inquiryInput.source === "materials-request"
+        ? Promise.resolve(false)
+        : sendEmail(buildCustomerConfirmation(inquiryInput, inquiryMessage)),
     ])
 
     // Never block the user response on Discord/Resend latency.

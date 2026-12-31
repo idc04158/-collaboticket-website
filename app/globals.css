@@ -262,7 +262,7 @@
   }
 
   .subscription-badge {
-    @apply inline-flex items-center gap-1 rounded-full bg-brand/10 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-brand;
+    @apply inline-flex items-center gap-1 rounded-full bg-brand/10 px-2.5 py-0.5 text-[11px] font-bold leading-snug text-brand;
   }
 
   .type-hero,
