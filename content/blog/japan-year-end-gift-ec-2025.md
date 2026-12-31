@@ -1,6 +1,6 @@
 ---
 title: '일본 연말 선물 EC 2025: 세트구성·배송약속·리뷰 설계'
-description: 2025-12-03 오세이보 수요 실무 가이드 14편
+description: "일본 연말 선물 EC는 오세이보 세트 구성, 도착 약속, 리뷰 요청을 같이 설계해야 선물세트 전환율이 유지됩니다."
 category: Market Analysis
 tags:
   - 연말선물

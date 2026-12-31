@@ -1,6 +1,6 @@
 ---
 title: '11월 인플루언서 기프팅 2025: 리뷰 전환까지 잇는 운영법'
-description: 2025-11-26 연말 전 UGC 확보 실무 가이드 13편
+description: "11월 인플루언서 기프팅은 발송 수로 끝내지 않고, UGC가 리뷰와 상세페이지 전환으로 이어지는지를 추적합니다."
 category: SNS Marketing
 tags:
   - 인플루언서

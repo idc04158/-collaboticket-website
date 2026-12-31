@@ -1,6 +1,6 @@
 ---
 title: '골든위크 재고 운영 2026: 입고·출고·CS 연동 기준'
-description: 2026-04-01 연휴 전 재고 확보 실무 가이드 30편
+description: "골든위크 재고는 연휴 전 입고·출고·CS를 한 캘린더로 묶어야 결품일수가 늘어나지 않습니다."
 category: Logistics
 tags:
   - 골든위크

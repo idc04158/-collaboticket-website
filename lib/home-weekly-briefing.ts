@@ -50,32 +50,37 @@ function postHeadline(post: InsightEnriched) {
   return `${post.slug} ${post.title}`.toLowerCase()
 }
 
+function categoryTagText(post: InsightEnriched) {
+  return [post.category, post.tags.join(" ")].join(" ").toLowerCase()
+}
+
 export function getBriefingBucket(post: InsightEnriched): string {
   const text = postText(post)
   const headline = postHeadline(post)
+  const categoryTags = categoryTagText(post)
 
-  if (post.platforms.includes("Yahoo") || /yahoo|paypay|야후|超paypay/.test(text)) return "yahoo"
-  if (/cosme|@cosme|립스|lips/.test(text)) return "cosme"
-  if (post.platforms.includes("TikTok") || /tiktok|틱톡/.test(text)) return "tiktok"
-  if (post.industries.includes("화장품") || /k-beauty|kbeauty|뷰티|beauty|화장품/.test(text)) return "beauty"
-  if (post.industries.includes("건강기능식품") || /건강|wellness|헬스/.test(text)) return "wellness"
+  if (post.platforms.includes("Yahoo") || /yahoo|paypay|야후|超paypay/.test(headline)) return "yahoo"
+  if (/cosme|@cosme|립스|lips/.test(headline) || /cosme|lips/.test(categoryTags)) return "cosme"
+  if (post.platforms.includes("TikTok") || /tiktok|틱톡/.test(headline)) return "tiktok"
+  if (post.platforms.includes("Rakuten") || /rakuten|라쿠텐|楽天/.test(headline)) return "rakuten"
+  if (post.platforms.includes("Amazon") || /amazon|아마존|fba/.test(headline)) return "amazon"
+  if (post.platforms.includes("LINE") || /\bline\b|라인/.test(headline)) return "line"
+  if (post.platforms.includes("Qoo10") || /qoo10|메가와리|megawari|큐텐/.test(headline)) return "qoo10"
+  if (/k-beauty|kbeauty|뷰티|beauty|화장품/.test(categoryTags)) return "beauty"
+  if (/건강|wellness|헬스/.test(categoryTags)) return "wellness"
   if (
     post.category === "Logistics" ||
     /물류|통관|관세|acp|fulfillment/.test(headline)
   ) {
     return "logistics"
   }
-  if (post.topics.includes("SNS") || post.category === "SNS Marketing" || /\bsns\b|숏폼|ugc/.test(text)) {
+  if (post.topics.includes("SNS") || post.category === "SNS Marketing" || /\bsns\b|숏폼|ugc/.test(headline)) {
     return "sns"
   }
-  if (post.topics.includes("인플루언서") || /influencer|인플루언서/.test(text)) return "influencer"
-  if (post.topics.includes("리뷰") || post.category === "Review Strategy" || /리뷰|review/.test(text)) {
+  if (post.topics.includes("인플루언서") || /influencer|인플루언서/.test(headline)) return "influencer"
+  if (post.category === "Review Strategy" || /리뷰|review/.test(headline)) {
     return "review"
   }
-  if (post.platforms.includes("Rakuten") || /rakuten|라쿠텐|楽天/.test(text)) return "rakuten"
-  if (post.platforms.includes("Amazon") || /amazon|아마존|fba/.test(text)) return "amazon"
-  if (post.platforms.includes("LINE") || /\bline\b|라인/.test(text)) return "line"
-  if (post.platforms.includes("Qoo10") || /qoo10|메가와리|megawari|큐텐/.test(text)) return "qoo10"
   if (post.topics.includes("시장분석") || post.category === "Market Analysis" || /시장|트렌드|keyword|키워드/.test(text)) {
     return "market"
   }

@@ -1,6 +1,6 @@
 ---
 title: 'Meta Ads 일본 Q4 예산 2025: 채널별 배분과 방어 전략'
-description: 2025-09-17 연말 전환 예열 실무 가이드 4편
+description: "일본 Q4 Meta 광고는 예산을 한 채널에 몰기보다 연말 전환 예열 구간의 광고효율을 채널별로 나눠 방어합니다."
 category: Execution Guide
 tags:
   - Meta Ads

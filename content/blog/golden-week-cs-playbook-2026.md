@@ -1,6 +1,6 @@
 ---
 title: '골든위크 CS 플레이북 2026: 문의량 급증 대응 매뉴얼'
-description: 2026-05-06 연휴 직후 문의 실무 가이드 34편
+description: "골든위크 CS는 연휴 직후 문의가 몰립니다. 해결률을 기준으로 템플릿·인력·배송 안내를 미리 고정합니다."
 category: Execution Guide
 tags:
   - 골든위크

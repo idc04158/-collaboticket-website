@@ -1,6 +1,6 @@
 ---
 title: '일본 인보이스 제도 2026: EC 정산·세금 커뮤니케이션 가이드'
-description: 2026-03-25 회계 분기 마감 실무 가이드 29편
+description: "일본 인보이스 제도 대응은 분기 마감 전에 정산 오류율과 세금 안내 문구를 채널별로 맞춰 두는 작업입니다."
 category: Execution Guide
 tags:
   - 인보이스

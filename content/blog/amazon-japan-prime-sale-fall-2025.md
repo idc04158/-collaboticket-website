@@ -1,6 +1,6 @@
 ---
 title: 'Amazon Japan 가을 Prime 세일 2025: 딜 운영과 재고 방어'
-description: 2025-10-08 프라임 이벤트 대응 실무 가이드 7편
+description: "Amazon Japan 가을 Prime 세일은 딜 매출 비중만 키우기보다 핵심 SKU의 혜택·재고·리뷰를 한 보드에서 맞춰야 합니다."
 category: Open Market
 tags:
   - Amazon

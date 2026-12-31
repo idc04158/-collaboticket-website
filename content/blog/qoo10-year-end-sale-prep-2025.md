@@ -1,6 +1,6 @@
 ---
 title: 'Qoo10 연말 세일 준비 2025: 프로모션 슬롯과 재고 전략'
-description: 2025-12-10 12월 세일 파동 실무 가이드 15편
+description: "Qoo10 연말 세일은 프로모션 슬롯과 재고를 먼저 맞춘 뒤 매출 비중을 봅니다. 12월 세일 파동에서 핵심 SKU를 지키는 기준입니다."
 category: Open Market
 tags:
   - Qoo10

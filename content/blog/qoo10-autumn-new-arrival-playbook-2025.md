@@ -1,6 +1,6 @@
 ---
 title: 'Qoo10 가을 신상품 플레이북 2025: 론칭 3주 운영 프레임'
-description: 2025-09-03 가을 신제품 진열 실무 가이드 2편
+description: "Qoo10 가을 신상품은 진열 첫 3주의 초기 CVR이 이후 노출을 가릅니다. 혜택·리뷰·재고를 같은 주에 배치하는 순서를 정리합니다."
 category: Open Market
 tags:
   - Qoo10

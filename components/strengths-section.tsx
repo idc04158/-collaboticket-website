@@ -19,7 +19,7 @@ import { strengthsItems } from "@/lib/aeo-content"
 
 const iconMap: Record<string, LucideIcon> = {
   "2020년부터 일본 시장 운영": Calendar,
-  "2500개 이상 브랜드 리드 확보": Users,
+  "브랜드 상담 데이터 축적": Users,
   "AI 자동화 기반 광고 운영": Bot,
   "Meta 소재 대량 제작": Image,
   "Google 광고 운영": Search,

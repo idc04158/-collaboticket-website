@@ -43,7 +43,9 @@ function FeaturedReportSlide({ report }: { report: InsightEnriched }) {
               {report.title}
             </Link>
           </h3>
-          <p className="mt-4 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{report.aiSummary}</p>
+          <p className="mt-4 line-clamp-3 text-sm leading-relaxed text-muted-foreground">
+            {report.description || report.aiSummary.split("\n")[0]}
+          </p>
 
           <dl className="mt-6 grid gap-3 text-sm sm:grid-cols-2">
             <div className="rounded-xl border bg-background px-4 py-3">

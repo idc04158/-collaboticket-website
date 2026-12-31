@@ -1,5 +1,7 @@
 "use client"
 
+import type { ReactNode } from "react"
+
 import {
   Accordion,
   AccordionContent,
@@ -19,14 +21,62 @@ type Props = {
   items: Item[]
 }
 
-function answerPreview(answer: string) {
-  const cleaned = String(answer || "")
+function stripFaqMarkup(answer: string) {
+  return String(answer || "")
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
     .replace(/\s+/g, " ")
     .trim()
+}
+
+function answerPreview(answer: string) {
+  const cleaned = stripFaqMarkup(answer)
   if (!cleaned) return ""
-  const firstSentence = cleaned.split(/(?<=[.?!??])\s+/)[0] || cleaned
-  if (firstSentence.length <= 72) return firstSentence
-  return `${firstSentence.slice(0, 70).trimEnd()}?`
+
+  const sentence = cleaned.match(/^(.{20,}?[.??])(?:\s+|$)/)
+  const preview = sentence?.[1] || cleaned
+  if (preview.length <= 72) return preview
+  return `${preview.slice(0, 70).trimEnd()}…`
+}
+
+function renderFaqAnswer(answer: string) {
+  const tokens: ReactNode[] = []
+  const pattern = /\[([^\]]+)\]\(([^)]+)\)|`([^`]+)`|\*\*([^*]+)\*\*/g
+  let lastIndex = 0
+  let match: RegExpExecArray | null
+  let key = 0
+
+  while ((match = pattern.exec(answer))) {
+    if (match.index > lastIndex) {
+      tokens.push(answer.slice(lastIndex, match.index))
+    }
+    if (match[1] && match[2]) {
+      tokens.push(
+        <a
+          key={`faq-link-${key++}`}
+          href={match[2]}
+          className="font-medium text-brand underline-offset-4 hover:underline"
+          target={match[2].startsWith("http") ? "_blank" : undefined}
+          rel={match[2].startsWith("http") ? "noopener noreferrer" : undefined}
+        >
+          {match[1]}
+        </a>,
+      )
+    } else if (match[3]) {
+      tokens.push(
+        <code key={`faq-code-${key++}`} className="rounded bg-muted px-1 py-0.5 text-[0.85em]">
+          {match[3]}
+        </code>,
+      )
+    } else if (match[4]) {
+      tokens.push(<strong key={`faq-strong-${key++}`}>{match[4]}</strong>)
+    }
+    lastIndex = match.index + match[0].length
+  }
+
+  if (lastIndex < answer.length) tokens.push(answer.slice(lastIndex))
+  return tokens
 }
 
 export function FAQCard({ title, items = [] }: Props) {
@@ -58,7 +108,7 @@ export function FAQCard({ title, items = [] }: Props) {
                 </span>
               </AccordionTrigger>
               <AccordionContent className={articleAccordionClass.content}>
-                <p className={cn(articleTypeClass.caption, "pb-4 text-muted-foreground")}>{item.answer}</p>
+                <p className={cn(articleTypeClass.caption, "pb-4 text-muted-foreground")}>{renderFaqAnswer(item.answer)}</p>
               </AccordionContent>
             </AccordionItem>
           )

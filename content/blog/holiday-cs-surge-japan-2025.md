@@ -1,6 +1,6 @@
 ---
 title: '연휴 CS 급증 대응 2025: 일본 커머스 문의 폭주 운영표'
-description: 2025-12-24 연휴 전후 문의 급증 실무 가이드 17편
+description: "연휴 CS 급증 구간에서는 응답시간을 고정 지표로 두고, 배송·반품·혜택 문의를 같은 운영표에서 처리합니다."
 category: Execution Guide
 tags:
   - CS

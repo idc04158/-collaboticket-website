@@ -1,6 +1,6 @@
 ---
 title: 'TikTok Live 일본 Q4 2025: 라이브 커머스 운영 스크립트'
-description: 2025-10-22 라이브 연동 판매 실무 가이드 9편
+description: "일본 Q4 TikTok Live는 방송 횟수보다 방송당 매출을 기준으로 스크립트·상품 노출·후속 CRM을 한 흐름으로 묶습니다."
 category: SNS Marketing
 tags:
   - TikTok

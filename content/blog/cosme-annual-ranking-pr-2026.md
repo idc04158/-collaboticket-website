@@ -1,6 +1,6 @@
 ---
 title: '코스메 연간 랭킹 PR 2026: 수상·후기·판매 연계 실행안'
-description: 2026-01-21 랭킹 발표 시즌 실무 가이드 20편
+description: "@cosme 연간 랭킹 PR은 수상 발표 뒤 후기와 판매 페이지를 바로 연결해야 랭킹 유입이 구매로 이어집니다."
 category: Review Strategy
 tags:
   - '@cosme'

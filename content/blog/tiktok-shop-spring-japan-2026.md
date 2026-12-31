@@ -1,6 +1,6 @@
 ---
 title: 'TikTok Shop 봄 일본 전략 2026: 숏폼-상품페이지 연결'
-description: 2026-04-15 봄 콘텐츠 전환 실무 가이드 32편
+description: "TikTok Shop 봄 전략은 숏폼 조회보다 영상에서 상품페이지로 넘어가는 전환율을 기준으로 소재와 상세를 연결합니다."
 category: SNS Marketing
 tags:
   - TikTok Shop

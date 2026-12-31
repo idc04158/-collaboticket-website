@@ -1,6 +1,6 @@
 ---
 title: '어머니날 일본 EC 2026: 감성 카피와 도착보장 운영'
-description: 2026-05-13 5월 선물 피크 실무 가이드 35편
+description: "어머니날 일본 EC는 감성 카피만으로는 부족하고, 도착보장과 선물 포장이 선물구매율을 가릅니다."
 category: Market Analysis
 tags:
   - 어머니날

@@ -1,6 +1,6 @@
 ---
 title: '장마철 곰팡이 케어 2026: 문제해결형 상품 페이지 운영'
-description: 2026-06-03 습기 이슈 급증 실무 가이드 38편
+description: "장마철 곰팡이 케어 상품은 문제해결형 검색 의도에 맞춰 상세페이지를 짜야 검색 전환이 유지됩니다."
 category: Market Analysis
 tags:
   - 장마철

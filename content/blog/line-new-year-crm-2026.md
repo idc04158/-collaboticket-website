@@ -1,6 +1,6 @@
 ---
 title: 'LINE 신년 CRM 2026: 휴면 고객 재활성 14일 시퀀스'
-description: 2026-01-28 신년 쿠폰 반응 실무 가이드 21편
+description: "LINE 신년 CRM은 휴면 고객을 14일 시퀀스로 다시 불러오고, 쿠폰 반응과 재활성율을 일자별로 확인합니다."
 category: SNS Marketing
 tags:
   - LINE

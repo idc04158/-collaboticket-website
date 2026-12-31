@@ -1,6 +1,6 @@
 ---
 title: 'Qoo10 6월 메가와리 준비 2026: 재고·딜·라이브 동기화'
-description: 2026-06-17 6월 메가와리 실무 가이드 40편
+description: "Qoo10 6월 메가와리 준비는 재고·딜·라이브를 한 캘린더로 맞추고, 딜전환율을 주간 평균으로 판단합니다."
 category: Open Market
 tags:
   - Qoo10

@@ -1,6 +1,6 @@
 ---
 title: '발렌타인 일본 EC 2026: 선물 수요 2주 전 당김 전략'
-description: 2026-02-04 2월 초 고조 실무 가이드 22편
+description: "일본 발렌타인 EC는 당일 할인보다 2주 전 선물 수요를 당겨야 합니다. 키트 구성과 배송 마감을 먼저 고정합니다."
 category: Market Analysis
 tags:
   - 발렌타인
