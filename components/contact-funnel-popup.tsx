@@ -40,7 +40,7 @@ export function ContactFunnelPopup({
           </button>
 
           <p className="text-xs font-semibold uppercase tracking-widest text-white/80">무료 실행 진단</p>
-          <DialogTitle className="type-section-title mt-3 text-white">
+          <DialogTitle className="type-section-title mt-3 leading-snug text-white">
             일본 진출 실행 전략, 지금 바로 설계해 보세요
           </DialogTitle>
           <DialogDescription className="mt-3 text-sm leading-relaxed text-white/90">

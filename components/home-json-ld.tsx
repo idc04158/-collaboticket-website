@@ -13,8 +13,8 @@ export function HomeJsonLd() {
     name: "콜라보티켓",
     alternateName: "CollaboTicket",
     url: SITE_URL,
-    logo: `${SITE_URL}/logo.png`,
-    image: `${SITE_URL}/logo.png`,
+    logo: `${SITE_URL}/brand/collaboticket-icon.svg`,
+    image: `${SITE_URL}/brand/collaboticket-icon.svg`,
     description:
       "콜라보티켓은 한국 브랜드의 일본 시장 진출을 A부터 Z까지 실행하는 파트너입니다. 일본 오픈마켓 운영, 일본 SNS·인플루언서·리뷰 마케팅, 일본 광고, 일본 물류, 일본 법인 설립, 일본 상표 등록을 통합 지원하며, 브랜드와 장기 협업 가능한 일본 현지 인플루언서 연결이 핵심 차별점입니다.",
     foundingDate: "2020",

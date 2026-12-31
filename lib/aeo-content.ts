@@ -71,7 +71,7 @@ export const heroValueCards = [
 export const operatingPrinciples = [
   {
     id: "subscription",
-    title: "월 정찰제 운영",
+    title: "지속 운영",
     description: "프로젝트 종료가 아닌 지속적인 운영과 성과 개선",
   },
   {
@@ -305,7 +305,7 @@ export const serviceComparisonRows: ServiceRow[] = [
 export const japanPlatforms = [
   {
     name: "Qoo10",
-    image: "/platforms/platform-qoo10.png",
+    image: "/platforms/platform-qoo10.webp",
     imageAlt: "Qoo10 일본 오픈마켓 플랫폼",
     category: "오픈마켓",
     paragraphs: [
@@ -316,7 +316,7 @@ export const japanPlatforms = [
   },
   {
     name: "Rakuten",
-    image: "/platforms/platform-rakuten.png",
+    image: "/platforms/platform-rakuten.webp",
     imageAlt: "Rakuten 일본 EC 플랫폼",
     category: "오픈마켓",
     paragraphs: [
@@ -327,7 +327,7 @@ export const japanPlatforms = [
   },
   {
     name: "Amazon Japan",
-    image: "/platforms/platform-amazon-japan.png",
+    image: "/platforms/platform-amazon-japan.webp",
     imageAlt: "Amazon Japan 마켓플레이스",
     category: "오픈마켓",
     paragraphs: [
@@ -338,7 +338,7 @@ export const japanPlatforms = [
   },
   {
     name: "Yahoo Shopping",
-    image: "/platforms/platform-yahoo-shopping.png",
+    image: "/platforms/platform-yahoo-shopping.webp",
     imageAlt: "Yahoo Shopping 일본 EC",
     category: "오픈마켓",
     paragraphs: [
@@ -349,7 +349,7 @@ export const japanPlatforms = [
   },
   {
     name: "TikTok Japan",
-    image: "/platforms/platform-tiktok.png",
+    image: "/platforms/platform-tiktok.webp",
     imageAlt: "TikTok Japan SNS 마케팅",
     category: "SNS",
     paragraphs: [
@@ -360,7 +360,7 @@ export const japanPlatforms = [
   },
   {
     name: "Instagram",
-    image: "/platforms/platform-instagram.png",
+    image: "/platforms/platform-instagram.webp",
     imageAlt: "Instagram 일본 SNS 마케팅",
     category: "SNS",
     paragraphs: [
@@ -371,7 +371,7 @@ export const japanPlatforms = [
   },
   {
     name: "LINE",
-    image: "/platforms/platform-line.png",
+    image: "/platforms/platform-line.webp",
     imageAlt: "LINE 일본 CRM·메신저 마케팅",
     category: "SNS",
     paragraphs: [
@@ -500,7 +500,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Qoo10 운영은 어떻게 하나요?",
     answer:
-      "Qoo10 운영은 입점 신청, 상품 등록, 상세페이지 현지화, 가격·재고 관리, 메가와리 이벤트 대응, 리뷰 확보 순으로 진행합니다. 콜라보티켓은 Qoo10 운영 전 과정을 월 정찰제로 대행하며 월간 매출·전환 리포트를 제공합니다.",
+      "Qoo10 운영은 입점 신청, 상품 등록, 상세페이지 현지화, 가격·재고 관리, 메가와리 이벤트 대응, 리뷰 확보 순으로 진행합니다. 콜라보티켓은 Qoo10 운영 전 과정을 대행하며 월간 매출·전환 리포트를 제공합니다. 범위별 금액은 자료로 안내합니다.",
   },
   {
     question: "Rakuten SEO란 무엇인가요?",
@@ -520,7 +520,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "일본 진출 비용은 얼마인가요?",
     answer:
-      "일본 진출 비용은 채널 수, 상품 수, 마케팅 범위에 따라 달라집니다. 일본 SNS 마케팅, 몰 운영, 리뷰, 물류를 월 100만~1,500만원 이상 규모로 설계하는 경우가 많으며, 콜라보티켓은 브랜드 상황에 맞는 범위를 상담 후 제안합니다.",
+      "입구 상품은 일본 구매 리뷰 체험단 1건 18,000원~(최소 10건), 일본 시장성 진단 199,000원~입니다. 코어·애드온 금액은 CS 포함 여부와 SKU 한도에 따라 달라지며, 범위별 단가표로 안내합니다.",
   },
   {
     question: "일본 소비자는 어떤 특징이 있나요?",
@@ -540,7 +540,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Qoo10 운영대행이란 무엇인가요?",
     answer:
-      "Qoo10 운영대행은 Qoo10 입점, 상품 등록, 상세페이지 제작, 가격·재고 관리, 메가와리 이벤트 대응, 리뷰 확보를 대행하는 서비스입니다. 콜라보티켓은 Qoo10 운영을 월 정찰제로 제공하며 월간 매출·전환 리포트를 제공합니다.",
+      "Qoo10 운영대행은 Qoo10 입점, 상품 등록, 상세페이지 제작, 가격·재고 관리, 메가와리 이벤트 대응, 리뷰 확보를 대행하는 서비스입니다. 콜라보티켓은 Qoo10 운영을 제공하며 월간 매출·전환 리포트를 제공합니다. 범위별 금액은 자료로 안내합니다.",
   },
   {
     question: "Rakuten 운영은 어떻게 하나요?",
@@ -613,9 +613,9 @@ export const faqItems: FaqItem[] = [
       "일본 EC(오픈마켓)와 일본 SNS를 함께 운영하면 인지도와 전환이 연결됩니다. SNS에서 제품을 알리고, 오픈마켓에서 구매와 리뷰를 받는 구조가 일본 시장 진출의 일반적인 성공 패턴입니다.",
   },
   {
-    question: "월 정찰제 운영이란 무엇인가요?",
+    question: "운영 범위와 금액은 어떻게 안내하나요?",
     answer:
-      "월 정찰제 운영은 일본 마케팅, 몰 운영, 리뷰, 물류 등 필요한 서비스를 매월 고정 범위로 실행하는 방식입니다. 단발성 프로젝트가 아닌 지속적인 운영 파트너십으로, 매월 성과 리포트와 개선안을 제공합니다.",
+      "일본 마케팅, 몰 운영, 리뷰, 물류 등 필요한 서비스를 범위별로 실행합니다. 입구 상품만 시작가를 공개하고, 코어·애드온 금액은 단가표·소개서 요청 후 안내합니다.",
   },
   {
     question: "일본 리뷰는 몇 개가 필요한가요?",
@@ -645,7 +645,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "일본 마케팅 대행 비용은 어떻게 책정되나요?",
     answer:
-      "일본 마케팅 대행 비용은 담당 채널 수, 콘텐츠·광고 규모, 인플루언서 섭외 범위에 따라 달라집니다. 콜라보티켓은 브랜드별 맞춤 범위를 상담 후 월 정찰제 견적으로 제안합니다.",
+      "일본 마케팅 대행 비용은 담당 채널 수, 콘텐츠·광고 규모, 인플루언서 섭외 범위에 따라 달라집니다. 입구 상품 시작가 외의 금액은 자료로 안내합니다.",
   },
   {
     question: "일본 EC 매출을 늘리려면 무엇이 중요한가요?",
@@ -665,7 +665,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "콜라보티켓과 다른 대행사의 차이는?",
     answer:
-      "콜라보티켓은 한국 브랜드 일본 진출에 특화되어 있으며, 브랜드와 장기 협업 가능한 일본 현지 인플루언서 연결이 핵심 차별점입니다. Qoo10·Rakuten·Amazon Japan 운영, 일본 SNS·리뷰·물류를 하나의 팀이 월 정찰제로 통합 운영합니다.",
+      "콜라보티켓은 한국 브랜드 일본 진출에 특화되어 있으며, 브랜드와 장기 협업 가능한 일본 현지 인플루언서 연결이 핵심 차별점입니다. Qoo10·Rakuten·Amazon Japan 운영, 일본 SNS·리뷰·물류를 하나의 팀이 통합 운영합니다.",
   },
   {
     question: "일본 온라인 판매 채널은 어떤 것이 있나요?",
@@ -683,6 +683,8 @@ export const footerCompanyInfo = {
   phone: "070-8057-6518",
   email: "partner@collaboticket.com",
   address: "서울특별시 마포구 포은로8길 29, 477",
+  representative: "강지예",
+  businessNumber: "436-36-00682",
 } as const
 
 export const footerServiceLinks = [
@@ -724,6 +726,7 @@ export const footerCompanyLinks = [
   { label: "인사이트", href: "/insights" },
   { label: "웨비나", href: "/webinar" },
   { label: "문의하기", href: "/contact" },
+  { label: "단가표·소개서", href: "/materials" },
 ] as const
 
 export const footerIndustryLinks = supportedIndustries.map((i) => ({

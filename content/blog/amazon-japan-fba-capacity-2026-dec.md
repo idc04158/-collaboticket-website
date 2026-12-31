@@ -1,6 +1,6 @@
 ---
 title: Amazon Japan FBA 입고가 막혔을 때 SKU 우선순위를 정하는 법
-description: Amazon Japan FBA 입고가 막혔을 때 SKU 우선순위를 정하는 법
+description: 아마존 물류 입고가 막히면 모든 SKU를 살리기보다 아마존 창고에 남길 상품부터 정해야 합니다.
 category: Logistics
 tags:
   - Amazon

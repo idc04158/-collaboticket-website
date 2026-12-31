@@ -1,5 +1,5 @@
 ---
-title: Amazon Japan 프라임데이 전에 재고·딜·광고를 맞추는 운영 순서
+title: Amazon Japan 프라임데이는 할인보다 재고·딜·광고를 먼저 묶습니다
 description: 프라임데이는 할인 행사가 아니다. 재고·딜 슬롯·광고를 같은 캘린더로 묶어야 한다.
 category: Open Market
 tags:

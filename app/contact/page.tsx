@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 
 import { MarketingShell } from "@/components/marketing-shell"
 import { PageHero } from "@/components/page-hero"
@@ -34,6 +35,13 @@ export default function ContactPage() {
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-2xl px-6">
+          <p className="mb-6 text-sm leading-relaxed text-muted-foreground">
+            단가표와 소개서만 필요하면{" "}
+            <Link href="/materials" className="font-medium text-brand underline-offset-4 hover:underline">
+              자료 요청 폼
+            </Link>
+            을 이용해 주세요.
+          </p>
           <ContactPageContent />
         </div>
       </section>

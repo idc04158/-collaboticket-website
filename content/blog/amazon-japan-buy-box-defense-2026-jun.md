@@ -1,5 +1,5 @@
 ---
-title: Amazon Japan Buy Box를 뺏겼다면 가격보다 먼저 볼 3가지
+title: Amazon Japan Buy Box를 잃으면 할인부터 하지 않습니다
 description: Buy Box를 잃으면 할인부터 하지 않는다. 재고·배송 SLA·실질가 순으로 먼저 본다.
 category: Open Market
 tags:

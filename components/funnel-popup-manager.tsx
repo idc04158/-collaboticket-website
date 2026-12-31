@@ -182,7 +182,7 @@ export function FunnelPopupManager() {
         open={contactOpen}
         onOpenChange={setContactOpen}
         onDismiss={handleContactDismiss}
-        onContinue={() => setContactOpen(false)}
+        onContinue={handleContactDismiss}
         onCtaClick={() => {
           void sendServerTrackEvent({
             visitorId: getOrCreateVisitorId(),

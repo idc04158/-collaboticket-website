@@ -1,6 +1,6 @@
 ---
 title: Amazon Japan Buy Box를 뺏겼다면 가격보다 먼저 볼 3가지
-description: Amazon Japan Buy Box를 뺏겼다면 가격보다 먼저 볼 3가지
+description: 대표 판매자를 뺏기면 가격부터 내리기 전에 가격, 재고, 배송 약속을 한 화면에서 같이 봐야 합니다.
 category: Open Market
 tags:
   - Amazon

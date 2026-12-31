@@ -1,6 +1,6 @@
 ---
 title: Amazon Japan 프라임데이 전에 재고·딜·광고를 맞추는 운영 순서
-description: Amazon Japan 프라임데이 전에 재고·딜·광고를 맞추는 운영 순서
+description: 프라임데이는 할인율만 정하는 행사가 아닙니다. 재고, 딜 조건, 광고 예산, 상품페이지를 같이 맞춰야 합니다.
 category: Open Market
 tags:
   - Amazon

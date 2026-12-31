@@ -119,9 +119,16 @@ export function HeroSection({ totalInsightCount, weeklyNewCount, lastUpdated }: 
           {heroValueCards.map((card) => (
             <li key={card.id}>
               <article className="flex h-full flex-col rounded-xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-brand/30 hover:bg-white/[0.05]">
-                <span className="text-xl" aria-hidden="true">
-                  {card.emoji}
-                </span>
+                {card.id === "reviews" ? (
+                  <svg viewBox="0 0 24 16" className="h-4 w-6" aria-hidden="true">
+                    <rect width="24" height="16" rx="2" fill="#ffffff" />
+                    <circle cx="12" cy="8" r="4.2" fill="#bc002d" />
+                  </svg>
+                ) : (
+                  <span className="text-xl" aria-hidden="true">
+                    {card.emoji}
+                  </span>
+                )}
                 <h3 className={typeCardTitle("mt-3")}>{card.title}</h3>
                 <p className={typeBody("mt-1.5 text-xs text-white/55")}>{card.description}</p>
               </article>

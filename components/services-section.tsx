@@ -12,6 +12,7 @@ import {
 } from "lucide-react"
 
 import { heroDescription } from "@/lib/aeo-content"
+import { materialsBadgeLabel } from "@/lib/pricing-lead"
 import { ServiceComparisonAccordion } from "@/components/service-comparison-accordion"
 
 const services: Array<{
@@ -110,12 +111,10 @@ export function ServicesSection() {
                   service.highlighted ? "border-brand ring-1 ring-brand/20" : "border-border"
                 }`}
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div className="flex size-11 items-center justify-center rounded-xl bg-brand-light text-brand transition group-hover:bg-brand group-hover:text-white">
-                    <service.icon className="size-5" />
-                  </div>
-                  {service.subscription && <span className="subscription-badge">월 정찰제</span>}
+                <div className="flex size-11 items-center justify-center rounded-xl bg-brand-light text-brand transition group-hover:bg-brand group-hover:text-white">
+                  <service.icon className="size-5" />
                 </div>
+                {service.subscription && <span className="subscription-badge mt-3 w-fit">{materialsBadgeLabel}</span>}
                 <h3 className="mt-4 text-lg font-bold">{service.title}</h3>
                 <p className="mt-1 text-xs font-medium text-muted-foreground">{service.subtitle}</p>
                 <ul className="mt-4 flex flex-1 flex-col gap-2">
@@ -134,8 +133,8 @@ export function ServicesSection() {
         <ServiceComparisonAccordion />
 
         <div className="mt-12 text-center">
-          <Link href="/contact" className="btn-brand gap-2 px-8">
-            맞춤 서비스 조합 상담받기
+          <Link href="/materials" className="btn-brand gap-2 px-8">
+            단가표·소개서 받기
             <ArrowRight className="size-4" />
           </Link>
         </div>

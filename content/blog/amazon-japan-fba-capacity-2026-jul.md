@@ -1,5 +1,5 @@
 ---
-title: Amazon Japan FBA 입고가 막혔을 때 SKU 우선순위를 정하는 법
+title: Amazon Japan FBA 입고가 막히면 전 SKU를 밀어 넣지 않습니다
 description: FBA 입고가 막히면 전 SKU를 밀어 넣지 않는다. 매출·광고·재고 일수로 우선순위를 가른다.
 category: Logistics
 tags:

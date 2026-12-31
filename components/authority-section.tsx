@@ -4,7 +4,7 @@ import { ArrowRight, BarChart3, ClipboardCheck, Route, Settings2 } from "lucide-
 const steps = [
   { icon: ClipboardCheck, step: "01", title: "채널 진단", desc: "SNS·몰·리뷰·물류 현황을 데이터로 점검" },
   { icon: Route, step: "02", title: "우선순위 설계", desc: "ROI 기반 실행 순서와 예산 배분 설계" },
-  { icon: Settings2, step: "03", title: "월 정찰제 운영", desc: "SNS, 오픈마켓, 리뷰, 물류를 통합 실행" },
+  { icon: Settings2, step: "03", title: "범위별 운영", desc: "SNS, 오픈마켓, 리뷰, 물류를 통합 실행" },
   { icon: BarChart3, step: "04", title: "데이터 리포트", desc: "월간 성과 분석과 다음 액션 제안" },
 ]
 

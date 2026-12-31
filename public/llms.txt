@@ -1,0 +1,19 @@
+# CollaboTicket
+
+> 한국 브랜드의 일본 시장 진출을 분석하고, EC·콘텐츠·인플루언서 운영까지 실행하는 Japan Commerce Intelligence & Execution Company.
+
+## Pages
+
+- [홈](https://www.collaboticket.com/): 서비스와 일본 시장 인사이트 소개
+- [인사이트](https://www.collaboticket.com/insights): 일본 EC·SNS 운영 리포트
+- [웨비나](https://www.collaboticket.com/webinar): 지난 세션과 상담 안내
+- [상담](https://www.collaboticket.com/contact): 일본 진출 상담 신청
+- [단가표·소개서](https://www.collaboticket.com/materials): 입구 상품 시작가와 자료 요청
+- [이용약관](https://www.collaboticket.com/terms)
+- [개인정보처리방침](https://www.collaboticket.com/privacy)
+- [English](https://www.collaboticket.com/en)
+
+## Contact
+
+- Email: partner@collaboticket.com
+- Phone: 070-8057-6518

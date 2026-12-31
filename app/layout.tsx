@@ -35,9 +35,12 @@ export const metadata: Metadata = {
     description: defaultDescription,
   },
   icons: {
-    icon: [{ url: "/logo.png", type: "image/png", sizes: "117x74" }],
-    shortcut: "/logo.png",
-    apple: "/logo.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/brand/collaboticket-icon.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/brand/collaboticket-icon.svg",
   },
 }
 
