@@ -40,6 +40,14 @@ function answerPreview(answer: string) {
   return `${preview.slice(0, 70).trimEnd()}…`
 }
 
+function safeFaqHref(href: string) {
+  const value = href.trim()
+  if (/^https?:\/\//i.test(value)) return value
+  if (value.startsWith("/") && !value.startsWith("//")) return value
+  if (value.startsWith("./") || value.startsWith("../") || value.startsWith("#")) return value
+  return null
+}
+
 function renderFaqAnswer(answer: string) {
   const tokens: ReactNode[] = []
   const pattern = /\[([^\]]+)\]\(([^)]+)\)|`([^`]+)`|\*\*([^*]+)\*\*/g
@@ -52,16 +60,21 @@ function renderFaqAnswer(answer: string) {
       tokens.push(answer.slice(lastIndex, match.index))
     }
     if (match[1] && match[2]) {
+      const href = safeFaqHref(match[2])
       tokens.push(
-        <a
-          key={`faq-link-${key++}`}
-          href={match[2]}
-          className="font-medium text-brand underline-offset-4 hover:underline"
-          target={match[2].startsWith("http") ? "_blank" : undefined}
-          rel={match[2].startsWith("http") ? "noopener noreferrer" : undefined}
-        >
-          {match[1]}
-        </a>,
+        href ? (
+          <a
+            key={`faq-link-${key++}`}
+            href={href}
+            className="font-medium text-brand underline-offset-4 hover:underline"
+            target={href.startsWith("http") ? "_blank" : undefined}
+            rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+          >
+            {match[1]}
+          </a>
+        ) : (
+          match[1]
+        ),
       )
     } else if (match[3]) {
       tokens.push(
