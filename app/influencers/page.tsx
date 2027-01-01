@@ -56,7 +56,7 @@ export default function InfluencersPage() {
       <PageHero
         label="Influencer Data Lab"
         title="인플루언서 매칭 데모"
-        description="2,400+ 일본 인플루언서 DB를 기반으로 카테고리·참여율·콘텐츠 적합도로 후보를 선별합니다. 실제 리스트는 상담을 통해 공유드립니다."
+        description="일본 인플루언서 DB를 기반으로 카테고리·참여율·콘텐츠 적합도로 후보를 선별합니다. 실제 리스트는 상담을 통해 공유드립니다."
       />
 
       <section className="py-16 lg:py-20">

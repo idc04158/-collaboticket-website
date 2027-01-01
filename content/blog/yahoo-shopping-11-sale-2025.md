@@ -1,6 +1,6 @@
 ---
 title: 'Yahoo 쇼핑 11월 세일 2025: PayPay 혜택 체감 설계'
-description: 2025-11-12 11.11 연계 프로모션 실무 가이드 11편
+description: "Yahoo 쇼핑 11월 세일은 PayPay 혜택이 검색·상세·장바구니에서 같이 보여야 포인트 클릭률이 구매로 이어집니다."
 category: Open Market
 tags:
   - Yahoo

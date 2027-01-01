@@ -1,6 +1,6 @@
 ---
 title: 'LINE 쇼핑 가을 CRM 2025: 재구매 루프 설계 체크리스트'
-description: 2025-09-10 추석 이후 재활성 실무 가이드 3편
+description: "추석 이후 LINE 쇼핑 CRM은 신규 유입보다 휴면 고객 재구매 루프를 먼저 복구합니다. 리텐션을 주간으로 보는 체크리스트입니다."
 category: SNS Marketing
 tags:
   - LINE

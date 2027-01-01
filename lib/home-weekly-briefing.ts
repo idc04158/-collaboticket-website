@@ -40,47 +40,56 @@ const BRIEFING_BUCKET_EMOJI: Record<string, string> = {
   glossary: "📖",
 }
 
-function postText(post: InsightEnriched) {
-  return [post.slug, post.title, post.description, post.tags.join(" "), post.category]
-    .join(" ")
-    .toLowerCase()
-}
-
 function postHeadline(post: InsightEnriched) {
   return `${post.slug} ${post.title}`.toLowerCase()
 }
 
-export function getBriefingBucket(post: InsightEnriched): string {
-  const text = postText(post)
-  const headline = postHeadline(post)
+function categoryTagText(post: InsightEnriched) {
+  return [post.category, post.tags.join(" ")].join(" ").toLowerCase()
+}
 
-  if (post.platforms.includes("Yahoo") || /yahoo|paypay|야후|超paypay/.test(text)) return "yahoo"
-  if (/cosme|@cosme|립스|lips/.test(text)) return "cosme"
-  if (post.platforms.includes("TikTok") || /tiktok|틱톡/.test(text)) return "tiktok"
-  if (post.industries.includes("화장품") || /k-beauty|kbeauty|뷰티|beauty|화장품/.test(text)) return "beauty"
-  if (post.industries.includes("건강기능식품") || /건강|wellness|헬스/.test(text)) return "wellness"
+function briefingSignal(post: InsightEnriched) {
+  return `${postHeadline(post)} ${categoryTagText(post)}`
+}
+
+function hasLineSignal(signal: string) {
+  return /\bline\b/.test(signal) || /(^|[^온])라인/.test(signal)
+}
+
+export function getBriefingBucket(post: InsightEnriched): string {
+  const headline = postHeadline(post)
+  const categoryTags = categoryTagText(post)
+  const signal = briefingSignal(post)
+
+  if (/용어\s*사전|glossary/.test(signal) || post.tags.some((tag) => /용어/.test(tag))) {
+    return "glossary"
+  }
+  if (/yahoo|paypay|야후|超paypay/.test(signal)) return "yahoo"
+  if (/cosme|@cosme|립스|\blips\b/.test(signal)) return "cosme"
+  if (/tiktok|틱톡/.test(signal)) return "tiktok"
+  if (/rakuten|라쿠텐|楽天/.test(signal)) return "rakuten"
+  if (/amazon|아마존|\bfba\b/.test(signal)) return "amazon"
+  if (hasLineSignal(signal)) return "line"
+  if (/qoo10|메가와리|megawari|큐텐/.test(signal)) return "qoo10"
+  if (/k-beauty|kbeauty|뷰티|beauty|화장품/.test(categoryTags)) return "beauty"
+  if (/건강|wellness|헬스/.test(categoryTags)) return "wellness"
   if (
     post.category === "Logistics" ||
     /물류|통관|관세|acp|fulfillment/.test(headline)
   ) {
     return "logistics"
   }
-  if (post.topics.includes("SNS") || post.category === "SNS Marketing" || /\bsns\b|숏폼|ugc/.test(text)) {
+  if (post.category === "SNS Marketing" || /\bsns\b|숏폼|ugc/.test(signal)) {
     return "sns"
   }
-  if (post.topics.includes("인플루언서") || /influencer|인플루언서/.test(text)) return "influencer"
-  if (post.topics.includes("리뷰") || post.category === "Review Strategy" || /리뷰|review/.test(text)) {
+  if (/influencer|인플루언서/.test(signal)) return "influencer"
+  if (post.category === "Review Strategy" || /리뷰|review/.test(headline)) {
     return "review"
   }
-  if (post.platforms.includes("Rakuten") || /rakuten|라쿠텐|楽天/.test(text)) return "rakuten"
-  if (post.platforms.includes("Amazon") || /amazon|아마존|fba/.test(text)) return "amazon"
-  if (post.platforms.includes("LINE") || /\bline\b|라인/.test(text)) return "line"
-  if (post.platforms.includes("Qoo10") || /qoo10|메가와리|megawari|큐텐/.test(text)) return "qoo10"
-  if (post.topics.includes("시장분석") || post.category === "Market Analysis" || /시장|트렌드|keyword|키워드/.test(text)) {
+  if (post.category === "Market Analysis" || /시장|트렌드|keyword|키워드/.test(signal)) {
     return "market"
   }
-  if (/용어\s*사전|glossary/.test(text)) return "glossary"
-  if (post.category === "Strategy" || post.category === "Strategy Guide" || /전략|strategy/.test(text)) {
+  if (post.category === "Strategy" || post.category === "Strategy Guide" || /전략|strategy/.test(signal)) {
     return "strategy"
   }
 
@@ -101,19 +110,42 @@ export function getBriefingEmoji(post: InsightEnriched): string {
   return BRIEFING_BUCKET_EMOJI[bucket] ?? "🇯🇵"
 }
 
+const BRIEFING_RECENCY_DAYS = 45
+
+function isWithinBriefingRecency(post: InsightEnriched, newestDate: string) {
+  const newest = Date.parse(`${newestDate}T00:00:00Z`)
+  const current = Date.parse(`${post.date}T00:00:00Z`)
+  if (Number.isNaN(newest) || Number.isNaN(current)) return post.date === newestDate
+  return newest - current <= BRIEFING_RECENCY_DAYS * 24 * 60 * 60 * 1000
+}
+
 /** Pick latest posts while maximizing category/platform diversity for the home briefing list. */
 export function selectDiverseBriefingPosts(posts: InsightEnriched[], limit = 5): InsightEnriched[] {
   const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date))
+  const newestDate = sorted[0]?.date
   const picked: InsightEnriched[] = []
+  const pickedSlugs = new Set<string>()
   const usedBuckets = new Set<string>()
 
-  for (const post of sorted) {
-    if (picked.length >= limit) break
-    const bucket = getBriefingBucket(post)
-    if (usedBuckets.has(bucket)) continue
-    picked.push(post)
-    usedBuckets.add(bucket)
+  const consider = (candidates: InsightEnriched[], uniqueOnly: boolean) => {
+    for (const post of candidates) {
+      if (picked.length >= limit) break
+      if (pickedSlugs.has(post.slug)) continue
+      const bucket = getBriefingBucket(post)
+      if (uniqueOnly && usedBuckets.has(bucket)) continue
+      picked.push(post)
+      pickedSlugs.add(post.slug)
+      usedBuckets.add(bucket)
+    }
   }
 
-  return picked
+  if (newestDate) {
+    consider(
+      sorted.filter((post) => isWithinBriefingRecency(post, newestDate)),
+      true,
+    )
+  }
+  consider(sorted, false)
+
+  return picked.sort((a, b) => b.date.localeCompare(a.date))
 }

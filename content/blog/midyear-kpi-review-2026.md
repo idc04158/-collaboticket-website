@@ -1,6 +1,6 @@
 ---
 title: '상반기 KPI 리뷰 2026: 채널별 손익과 성장축 재설계'
-description: 2026-05-20 중간점검 실무 가이드 36편
+description: "상반기 KPI 리뷰는 매출보다 채널별 공헌이익률을 먼저 보고, 하반기 성장축을 다시 고릅니다."
 category: Execution Guide
 tags:
   - KPI

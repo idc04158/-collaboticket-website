@@ -11,6 +11,7 @@ import { Framework } from "./Framework"
 import { Funnel } from "./Funnel"
 import { InfoCardGrid } from "./InfoCardGrid"
 import { InsightBox } from "./InsightBox"
+import { InsightLi } from "./InsightLi"
 import { MetricCard } from "./MetricCard"
 import { PriorityMatrix } from "./PriorityMatrix"
 import { ProsCons } from "./ProsCons"
@@ -63,6 +64,7 @@ export const articleMdxComponents = {
   Framework,
   Funnel,
   FAQCard,
+  li: InsightLi,
 } as const satisfies Record<string, ComponentType<any>>
 
 export { ARTICLE_MDX_TAG_NAMES, contentHasArticleComponents } from "@/lib/article-mdx-tags"

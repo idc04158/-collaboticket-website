@@ -1,6 +1,6 @@
 ---
 title: 'Qoo10 3월 메가와리 운영 2026: 전주-본편-종료 3단계'
-description: 2026-03-04 봄 메가와리 실무 가이드 26편
+description: "Qoo10 3월 메가와리는 전주 준비, 본편 운영, 종료 후 회고를 나눠야 기간 매출이 하루 할인에 묶이지 않습니다."
 category: Open Market
 tags:
   - Qoo10

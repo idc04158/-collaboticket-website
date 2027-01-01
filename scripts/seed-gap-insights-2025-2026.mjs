@@ -242,7 +242,9 @@ ${blueprint.faq[3].a}`
 
   return {
     title: polishInsightCopy(blueprint.title),
-    description: polishInsightCopy(padTo110Chars(`${blueprint.date} ${blueprint.seasonalHook} 실무 가이드 ${blueprint.index + 1}편`)),
+    description: polishInsightCopy(
+      `${blueprint.title.split(":").slice(1).join(":").trim() || blueprint.title}. ${blueprint.seasonalHook} 구간에서는 ${blueprint.metricFocus}를 주간 단위로 보고 채널 메시지와 재고를 맞춥니다.`,
+    ),
     category: blueprint.category,
     tags: blueprint.tags,
     date: blueprint.date,

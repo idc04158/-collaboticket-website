@@ -100,7 +100,7 @@ export function ContactForm({ onSuccess, submitLabel = "상담 신청하기" }: 
       setDetail((prev) =>
         prev ||
         (sourceFromQuery === "webinar-materials"
-          ? "지난 웨비나 요약 자료를 요청합니다."
+          ? "지난 웨비나 녹화본과 요약 PDF를 요청합니다."
           : "웨비나 사전 신청을 요청합니다."),
       )
     } else if (topicFromQuery === "insight-mid" || topicFromQuery === "diagnosis" || topicFromQuery === "insight-action") {

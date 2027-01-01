@@ -1,6 +1,6 @@
 ---
 title: 'Amazon Japan 반품 운영 2026: 리뷰 리스크 최소화 프로세스'
-description: 2026-02-25 반품 증가 구간 실무 가이드 25편
+description: "Amazon Japan 반품이 늘면 할인보다 주문별 반품 사유와 리뷰 리스크를 먼저 나눕니다. 반품율을 주간으로 보는 운영 프로세스입니다."
 category: Logistics
 tags:
   - Amazon

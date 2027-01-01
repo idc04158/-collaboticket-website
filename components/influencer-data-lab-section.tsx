@@ -8,51 +8,51 @@ const reels = [
   {
     src: "/influencer/reel-skincare-1.webp",
     alt: "일본 인플루언서 스킨케어 콘텐츠",
-    username: "@tokyo_skin_lab",
+    username: "스킨케어 콘텐츠 예시",
     caption: "朝の保湿にちょうどいい軽さ…🤍 #スキンケア #保湿ケア",
     profile: "/influencer/profile-1.webp",
   },
   {
     src: "/influencer/reel-desk-1.webp",
     alt: "일본 데스크 라이프스타일 콘텐츠",
-    username: "@jp_desk_style",
+    username: "데스크 라이프스타일 예시",
     caption: "仕事中の気分転換にぴったり…☕ #デスク周り #在宅ワーク",
     profile: "/influencer/profile-2.webp",
   },
   {
     src: "/influencer/reel-cafe-1.webp",
     alt: "일본 카페 라이프스타일 콘텐츠",
-    username: "@osaka_cafe_log",
+    username: "카페 라이프스타일 예시",
     caption: "週末カフェに連れて行きたい可愛さ…📸 #カフェ巡り #バッグの中身",
     profile: "/influencer/profile-1.webp",
   },
   {
     src: "/influencer/reel-unboxing-1.webp",
     alt: "일본 제품 언박싱 숏폼",
-    username: "@unbox_japan",
+    username: "언박싱 숏폼 예시",
     caption: "開封した瞬間からテンション上がる…✨ #購入品紹介 #開封動画",
     profile: "/influencer/profile-2.webp",
   },
   {
     src: "/influencer/reel-fitness-1.webp",
     alt: "일본 피트니스 콘텐츠",
-    username: "@fit_tokyo_daily",
+    username: "피트니스 콘텐츠 예시",
     caption: "運動後のリセット時間にちょうどいい…🧘 #ボディケア #習慣化",
     profile: "/influencer/profile-1.webp",
   },
   {
     src: "/influencer/reel-product-1.webp",
     alt: "일본 제품 소개 콘텐츠",
-    username: "@product_focus_jp",
+    username: "제품 소개 콘텐츠 예시",
     caption: "迷った時に見たい比較ポイントまとめ…📝 #レビュー #買う前に見て",
     profile: "/influencer/profile-2.webp",
   },
 ]
 
 const dataMetrics = [
-  { icon: Users, label: "인플루언서 DB", value: "2,400+" },
-  { icon: Eye, label: "평균 참여율", value: "4.2%" },
-  { icon: TrendingUp, label: "캠페인 ROI", value: "3.1x" },
+  { icon: Users, label: "선별 기준", value: "카테고리" },
+  { icon: Eye, label: "확인 지표", value: "참여율" },
+  { icon: TrendingUp, label: "매칭 근거", value: "캠페인" },
 ]
 
 const sliderReels = [...reels, ...reels]

@@ -1,6 +1,6 @@
 ---
 title: '라쿠텐 봄 SEO 리프레시 2026: 제목·속성·리뷰 동시 개선'
-description: 2026-04-08 봄 검색 키워드 실무 가이드 31편
+description: "라쿠텐 봄 SEO는 제목, 속성, 리뷰를 같이 고쳐야 유기노출이 회복됩니다. 봄 검색 키워드 기준으로 SKU를 나눕니다."
 category: Open Market
 tags:
   - 라쿠텐SEO

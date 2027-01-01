@@ -1,6 +1,6 @@
 ---
 title: '화이트데이 EC 전략 2026: 선물 문구·세트·배송 약속'
-description: 2026-03-18 3월 선물 피크 실무 가이드 28편
+description: "화이트데이 EC는 선물 문구, 세트 구성, 배송 약속을 같이 맞춰야 세트 객단가가 유지됩니다."
 category: Market Analysis
 tags:
   - 화이트데이

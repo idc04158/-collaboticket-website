@@ -1,6 +1,6 @@
 ---
 title: '일본 신년 EC 리셋 2026: 1월 실행 우선순위 재정렬'
-description: 2026-01-07 신년 초기화 실무 가이드 18편
+description: "일본 신년 EC는 1월 회복매출을 기준으로 광고·재고·CRM 우선순위를 다시 짭니다. 연말 잔여 운영을 정리하는 체크리스트입니다."
 category: Execution Guide
 tags:
   - 신년

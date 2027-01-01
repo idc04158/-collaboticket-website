@@ -72,11 +72,17 @@ export function WebinarsSection() {
               upcoming.map((webinar) => <WebinarCard key={webinar.id} webinar={webinar} status="upcoming" />)
             ) : (
               <Card className="border-dashed">
-                <CardContent className="p-8 text-center">
-                  <h4 className="font-bold">다음 웨비나를 준비 중입니다</h4>
-                  <p className="mt-2 text-sm text-muted-foreground">
-                    새로운 일정이 확정되면 이 영역에 가장 먼저 공개됩니다.
+                <CardContent className="p-8">
+                  <h4 className="font-bold">지난 웨비나 녹화본·요약 PDF 받기</h4>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    종료된 세션의 요약 자료와 녹화본은 자료 요청으로 보내 드립니다. 새 일정이 확정되면 이 영역에 공개됩니다.
                   </p>
+                  <Button asChild className="mt-5 w-fit rounded-xl bg-brand text-white hover:bg-brand-dark">
+                    <Link href="/contact?topic=webinar&source=webinar-materials">
+                      녹화본·요약 PDF 받기
+                      <ArrowRight className="ml-1 size-4" />
+                    </Link>
+                  </Button>
                 </CardContent>
               </Card>
             )}

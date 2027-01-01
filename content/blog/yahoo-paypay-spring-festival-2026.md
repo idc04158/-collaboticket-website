@@ -1,6 +1,6 @@
 ---
 title: 'Yahoo PayPay 봄 축제 2026: 혜택 커뮤니케이션 최적화'
-description: 2026-05-27 5월 말 프로모션 실무 가이드 37편
+description: "Yahoo PayPay 봄 축제는 혜택이 검색 결과와 상세페이지에서 같이 보여야 노출 클릭이 구매로 이어집니다."
 category: Open Market
 tags:
   - Yahoo

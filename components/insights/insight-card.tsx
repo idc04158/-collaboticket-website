@@ -47,7 +47,7 @@ export function InsightCard({ post, reason }: Props) {
           </h3>
 
           <p className={cn(articleTypeClass.caption, "line-clamp-3 text-muted-foreground")}>
-            {post.aiSummary || post.description}
+            {post.description || post.aiSummary.split("\n")[0]}
           </p>
 
           <dl className="grid grid-cols-2 gap-2 text-[11px] text-muted-foreground">

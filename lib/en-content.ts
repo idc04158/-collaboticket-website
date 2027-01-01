@@ -9,7 +9,7 @@ export const enHero = {
 
 export const enStats = [
   { value: "2020", label: "Operating in the Japan market since" },
-  { value: "2,500+", label: "Brand inquiries from companies exploring Japan" },
+  { value: "Korea", label: "Brands we support for Japan market entry" },
   { value: "8", label: "Service lines run by a single team" },
   { value: "122", label: "In-house Japan market insight reports" },
 ] as const

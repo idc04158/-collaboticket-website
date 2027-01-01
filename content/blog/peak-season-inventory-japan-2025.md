@@ -1,6 +1,6 @@
 ---
 title: '피크 시즌 재고 운영 2025: 일본 판매 채널별 안전재고 기준'
-description: 2025-11-19 11~12월 수요 급증 실무 가이드 12편
+description: "11~12월 피크 시즌에는 채널별 안전재고와 품절률을 따로 봐야 합니다. Qoo10·Rakuten·Amazon 출고 기준을 나눕니다."
 category: Logistics
 tags:
   - 재고

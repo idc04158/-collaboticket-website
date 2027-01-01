@@ -1,6 +1,6 @@
 ---
 title: '일본 봄 신제품 런칭 2026: 테스트 SKU와 풀런칭 분리'
-description: 2026-03-11 춘계 신제품 실무 가이드 27편
+description: "일본 봄 신제품은 테스트 SKU와 풀런칭을 분리합니다. 테스트 통과율을 확인한 뒤에만 광고와 재고를 넓힙니다."
 category: Execution Guide
 tags:
   - 신제품런칭
